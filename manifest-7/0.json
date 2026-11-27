@@ -1,0 +1,139 @@
+{
+"detska-skupina-dubenka-ds11354": [
+{
+"alt": "Máme otevřeno!",
+"barva": "#816546",
+"dh": "0f0c6262cc091812",
+"h": 1200,
+"jistota": 0.98,
+"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAkABQDASIAAhEBAxEB/8QAGgABAAIDAQAAAAAAAAAAAAAAAAMEAQIFBv/EACcQAAIBAwMDAwUAAAAAAAAAAAECAAMEEQUSITFBUQYyciIjUmFx/8QAFwEAAwEAAAAAAAAAAAAAAAAAAgMEAf/EABwRAQEBAAIDAQAAAAAAAAAAAAEAAhMxERIhUf/aAAwDAQACEQMRAD8Aht9Eta35ADrgy0fTNIe2tUH9xIdUZ7OxFam2H3gd+MyGyq3demC9865y3JycCRaNH0asTpKyfTTZ4uGx8YnX0hnexVqrs7EnljzEX76/YvBee1GobuoyUz9tiG+rpkTQ0X2YasgHhVlKkWZgAxJ8AyXed+BuB8GWGBOqU23etNQW3t1pjJx3I6xOGKnHvA+QzEHhzHytTpjC574m+5gDyef3ER8myGI6GIibbf/Z",
+"ms": false,
+"nahled": "1-nahled.webp",
+"soubor": "1.webp",
+"stranka": "https://www.dubenka-osek.cz/",
+"typ": "budova",
+"url": "https://www.dubenka-osek.cz/wp-content/uploads/2026/11/copy_A0AB7262-9933-490F-9243-EB1770C7007B.jpeg",
+"w": 675
+},
+{
+"alt": "img 3213 003",
+"barva": "#9f8b72",
+"dh": "c64cec2e30f40c1f",
+"h": 891,
+"jistota": 0.998,
+"ms": false,
+"soubor": "2.webp",
+"stranka": "https://www.dubenka-osek.cz/",
+"typ": "interier",
+"url": "https://www.dubenka-osek.cz/wp-content/uploads/2026/11/IMG_3213_003-2.png",
+"w": 1200
+}
+],
+"detska-skupina-kotvicka-ds10236": [
+{
+"alt": "IMG_2303.jpeg",
+"barva": "#838582",
+"dh": "98886a305f490007",
+"h": 1200,
+"jistota": 1.0,
+"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD//gA8Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gMTAwCv/bAEMAEgwNEA0LEhAOEBQTEhUbLB0bGBgbNicpICxAOURDPzk+PUdQZldHS2FNPT5ZeVphaW1yc3JFVX2GfG+FZnBybv/bAEMBExQUGxcbNB0dNG5JPklubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubv/AABEIABsAFAMBIgACEQEDEQH/xAAXAAADAQAAAAAAAAAAAAAAAAAABAUD/8QAIhAAAgIBBAIDAQAAAAAAAAAAAQIAAxEEEiExEyIFFEFh/8QAFwEBAQEBAAAAAAAAAAAAAAAAAQIAA//EABkRAQEBAAMAAAAAAAAAAAAAAAABERIhMf/aAAwDAQACEQMRAD8ApjTJRr3Z8BWPK5wDmZanRVJqqjXXtyGJ57kqur7WzT2X2N5X4Bx3jiaV1WUPmq1wyjb7nIEeU8E6q0lQCgYhEaPkFopVHXa2MkdgH+EQmdNTaWQovHsCGDDvP4Yx5SezEl4UYmoPrJybqDPkhEbHYPgHiES//9k=",
+"ms": true,
+"nahled": "1-nahled.webp",
+"soubor": "1.webp",
+"stranka": "https://www.miniskolkajaja.cz/cs/fotogalerie/prostor/",
+"typ": "interier",
+"url": "https://www.miniskolkajaja.cz/upload/miniskolkajaja/images/IMG_2303.jpeg",
+"w": 900
+},
+{
+"alt": "IMG_2310.jpeg",
+"barva": "#868583",
+"dh": "c5e64e747cecbd3d",
+"h": 1200,
+"jistota": 1.0,
+"ms": true,
+"soubor": "2.webp",
+"stranka": "https://www.miniskolkajaja.cz/cs/fotogalerie/prostor/",
+"typ": "interier",
+"url": "https://www.miniskolkajaja.cz/upload/miniskolkajaja/images/IMG_2310.jpeg",
+"w": 900
+}
+],
+"detska-skupina-vazka-ds10683": [
+{
+"alt": "",
+"barva": "#d1bba1",
+"dh": "6b797e1e1a191b03",
+"h": 1200,
+"jistota": 1.0,
+"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAVABQDASIAAhEBAxEB/8QAGQABAAIDAAAAAAAAAAAAAAAAAAMEAQIG/8QAIxAAAgICAQMFAQAAAAAAAAAAAQIAAwQRIRIxQRMiI2Ficf/EABcBAAMBAAAAAAAAAAAAAAAAAAECAwD/xAAZEQEBAQADAAAAAAAAAAAAAAAAARECEjH/2gAMAwEAAhEDEQA/AOssVLqR2O+QZRuDY3yD3KvfnRkWM5WysBHI1okHgc95nJryLGYF0CNsa+vEjqmKrrkXN6lLKqNyARuJJXRdSgQXnj8iJu0NiPGsbqBB1o7/ALLtR2xPk+YiR4W2GnjR2PWYiIRf/9k=",
+"ms": false,
+"nahled": "1-nahled.webp",
+"soubor": "1.webp",
+"stranka": "https://www.dskralupy.cz//",
+"typ": "interier",
+"url": "https://df043ecad5.clvaw-cdnwnd.com/f9c49641818c663b47053cea522b9059/200000235-2888828889/IMG_5606.jpeg?ph=df043ecad5",
+"w": 1169
+}
+],
+"materska-skola-kostelec-nad-cernymi-lesy-663921": [
+{
+"alt": "Mateřská škola Kostelec nad Černými lesy, okres Praha - východ",
+"barva": "#8d98a0",
+"dh": "ff5727685a420b6f",
+"h": 506,
+"jistota": 1.0,
+"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAIABQDASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAAIE/8QAHRAAAgIDAAMAAAAAAAAAAAAAAQIAEQMEEgUUUf/EABYBAQEBAAAAAAAAAAAAAAAAAAMAAv/EABoRAAMBAAMAAAAAAAAAAAAAAAABAgMREjH/2gAMAwEAAhEDEQA/ANGv5XYbXxjNlzFqollBEsb189sjLVklDcRMrSkXRP0j2tck9uqt8CECIiItaDcTyf/Z",
+"ms": true,
+"nahled": "1-nahled.webp",
+"soubor": "1.webp",
+"stranka": "https://www.skolkakostelecncl.cz/",
+"typ": "budova",
+"url": "https://www.skolkakostelecncl.cz/image.php?oid=12575106&nid=21706",
+"w": 1200
+}
+],
+"skolicka-kulisek-detska-skupina-ds01432": [
+{
+"alt": "provozni-rezim",
+"barva": "#b8a086",
+"dh": "073f5fc7ad3dbf0f",
+"h": 800,
+"jistota": 1.0,
+"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAANABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIDBAX/xAAkEAABBAEDAwUAAAAAAAAAAAABAAIDEQQFEiEiMZETFCNhsf/EABYBAQEBAAAAAAAAAAAAAAAAAAMAAf/EABcRAQEBAQAAAAAAAAAAAAAAAAARARL/2gAMAwEAAhEDEQA/AO373FxgGkNLg4bjXax3CSXVGbK9WACuAQeEjIIgD0DkAeFlyNMglc43I1zubDkFPwlJnAPPzR+L/EKEml9ZrJlH0KQsuqP/2Q==",
+"ms": true,
+"nahled": "1-nahled.webp",
+"soubor": "1.webp",
+"stranka": "https://kuliskuvsvet.cz/kulisek/",
+"typ": "interier",
+"url": "https://kuliskuvsvet.cz/assets/images/kulisek/02_5_proc_si_vybrat.jpg",
+"w": 1200
+},
+{
+"alt": "galerie",
+"barva": "#78705a",
+"dh": "0e1f99dd492d2627",
+"h": 720,
+"jistota": 0.917,
+"ms": true,
+"soubor": "2.webp",
+"stranka": "https://kuliskuvsvet.cz/kulisek/",
+"typ": "zahrada",
+"url": "https://kuliskuvsvet.cz/assets/images/kulisek/galerie/galerie01.jpg",
+"w": 1080
+},
+{
+"alt": "provozni-rezim",
+"barva": "#b59781",
+"dh": "4f6a3a8ab2211903",
+"h": 720,
+"jistota": 1.0,
+"ms": true,
+"soubor": "3.webp",
+"stranka": "https://kuliskuvsvet.cz/kulisek/",
+"typ": "interier",
+"url": "https://kuliskuvsvet.cz/assets/images/kulisek/03_jak-se-prihlasit.jpg",
+"w": 1080
+}
+]
+}
