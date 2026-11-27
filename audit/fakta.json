@@ -1,0 +1,3626 @@
+{
+ "materska-skola-borsov-nad-vltavou-103321": {
+  "url": "https://www.msborsov.cz/pro-rodice/aktuality/louceni-s-predskolaky-372cs.html",
+  "cena": null,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "materska-skola-libnic-072823": {
+  "url": "https://www.skolka-libnic.cz/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "materska-skola-pistin-prisp-org-083990": {
+  "url": "https://www.mspistin.cz/",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "materska-skola-zliv-531356": {
+  "url": "https://www.mszliv.cz/o-ms/smernice-o-skolnim-stravovani-a-zavodnim-stravovani",
+  "cena": null,
+  "od": "6:00",
+  "do": "14:30"
+ },
+ "materska-skola-ceske-budejovice-530252": {
+  "url": "https://www.ms-pittera.cz/a-1559-zdrazeni-skolneho-od-1-9-2025.html",
+  "cena": 600,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-ceske-budejovice-531372": {
+  "url": "https://www.msopletala.cz/",
+  "cena": null,
+  "od": "6:00",
+  "do": "17:00"
+ },
+ "materska-skola-ceske-budejovice-530279": {
+  "url": "https://www.msneplachova.cz/",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "materska-skola-ceske-budejovice-077077": {
+  "url": "https://www.mspapirenska.cz",
+  "cena": null,
+  "od": "6:00",
+  "do": "18:00"
+ },
+ "ms-mladosovice-097877": {
+  "url": "https://www.msmladosovice.cz/informace-pro-rodice-nejen-nove-nastupujicich-deti-stravne-skolne-zakladni-info/",
+  "cena": 400,
+  "od": "6:15",
+  "do": "16:15"
+ },
+ "zakladni-skola-a-materska-skola-dubne-530481": {
+  "url": "https://www.zsdubne.cz/stranky/informace-pro-rodice",
+  "cena": 500,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-kamenny-ujezd-530589": {
+  "url": "https://www.zsku.cz/materska-skola/",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "zakladni-skola-a-materska-skola-srubec-530830": {
+  "url": "https://www.skolasrubec.cz/platby",
+  "cena": 600,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-ceske-budejovice-201391": {
+  "url": "https://www.zsmlade.cz/index.php/materska-skola/obecne-informace",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "zs-a-ms-sindlovy-dvory-530643": {
+  "url": "https://zssindlovydvory.cz/pro-rodice/uplaty/",
+  "cena": 400,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-chvalsiny-531640": {
+  "url": "https://www.zschvalsiny.cz/stranky/informace-pro-rodice",
+  "cena": 350,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "zakladni-skola-a-materska-skola-kajov-531739": {
+  "url": "http://www.zskajov.cz/index.php?page=provoz",
+  "cena": 200,
+  "od": "6:15",
+  "do": "16:45"
+ },
+ "zakladni-skola-a-materska-skola-v-horicich-na-sumave-531976": {
+  "url": "https://www.zshoricenasumave.cz/cs/materska-skola/informace/ceny-stravneho-a-uplaty-za-predskolni-vzdelavani/",
+  "cena": 300,
+  "od": null,
+  "do": null
+ },
+ "zs-a-ms-rozmital-na-sumave-531879": {
+  "url": "https://www.zsmsrozmital.cz/ms-100/aktuality/stanoveni-uplaty-za-predskolni-vzdelavani-241cs.html",
+  "cena": 250,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "zs-mikolase-alse-a-ms-053407": {
+  "url": "https://www.zsmirotice.cz/inpage/skolka-864/",
+  "cena": null,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "zs-tomase-sobra-a-ms-pisek-sobrova-2070-053571": {
+  "url": "https://www.zstsobra.cz/12-materska-skola/o-skolce",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "materska-skola-vimperk-534347": {
+  "url": "https://www.msvimperk.cz/kopie-z-provoz-skoly/",
+  "cena": 700,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "materska-skola-volyne-535017": {
+  "url": "https://www.msvolyne.cz/o-nas",
+  "cena": null,
+  "od": "6:15",
+  "do": "16:45"
+ },
+ "zs-a-ms-cehnice-800278": {
+  "url": "https://www.zscehnice.cz/materska-skola/",
+  "cena": null,
+  "od": "6:15",
+  "do": "16:45"
+ },
+ "materska-skola-jahudka-535173": {
+  "url": "https://www.msjahudka.cz/info-pro-rodice/doporucena-literatura/",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:15"
+ },
+ "zakladni-skola-a-materska-skola-sezimovo-usti-535351": {
+  "url": "https://zs9kvetna.cz/materska-skola/",
+  "cena": 450,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "lesni-materska-skola-jelinek-086662": {
+  "url": "https://www.lsjelinek.cz/zakladni-informace/",
+  "cena": null,
+  "od": "7:30",
+  "do": "15:30"
+ },
+ "materska-skola-boskovice-600901": {
+  "url": "https://www.msboskovice.cz/skolne",
+  "cena": 1000,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "materska-skola-suchy-600561": {
+  "url": "https://mssuchy.cz/informace-pro-rodice/",
+  "cena": null,
+  "od": "6:25",
+  "do": "16:00"
+ },
+ "zakladni-skola-a-materska-skola-blansko-012871": {
+  "url": "https://zsdvorska.cz/provoz-ms/",
+  "cena": 700,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-krtiny-600242": {
+  "url": "https://www.zskrtiny.cz/rezim-dne",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "zakladni-skola-a-materska-skola-rajec-jestrebi-600421": {
+  "url": "https://www.zs-rajec.cz/materska-skola/i-materska-skola/pro-rodice/",
+  "cena": 500,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-breclav-605261": {
+  "url": "https://www.okruzni7.cz/o-nasi-skolce",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:00"
+ },
+ "materska-skola-mikulov-604680": {
+  "url": "https://www.msmikulov.cz/pro-rodice",
+  "cena": null,
+  "od": "6:15",
+  "do": "16:15"
+ },
+ "materska-skola-novosedly-604736": {
+  "url": "https://www.msnovosedly.cz/cz/kontakt",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:00"
+ },
+ "zakladni-skola-a-materska-skola-dolni-dunajovice-604523": {
+  "url": "https://www.zs-dd.cz/zakladni-informace-ms",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "akademia-gy-zs-a-ms-048647": {
+  "url": "https://www.akademy.cz/materska-skola/skolne/",
+  "cena": 7000,
+  "od": "7:00",
+  "do": "18:00"
+ },
+ "lesni-materska-skola-divocina-121689": {
+  "url": "https://www.divocinalisen.cz/pro-rodice/faq",
+  "cena": null,
+  "od": "7:30",
+  "do": "16:30"
+ },
+ "masarykova-zakladni-skola-a-ms-602326": {
+  "url": "https://www.maskola.cz/",
+  "cena": 1000,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "materska-skola-beruska-601893": {
+  "url": "https://ms-beruska.com/pro-rodice/",
+  "cena": 1000,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-brno-556234": {
+  "url": "https://www.skolkaboza.cz/skolne-a-stravne",
+  "cena": 1000,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-brno-602415": {
+  "url": "https://www.chodska15.cz/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "materska-skola-brno-602466": {
+  "url": "https://www.mselisky.cz/vseobecne-informace",
+  "cena": 800,
+  "od": "6:15",
+  "do": "16:45"
+ },
+ "materska-skola-brno-601231": {
+  "url": "https://www.msfrancouzska.cz/",
+  "cena": null,
+  "od": "6:45",
+  "do": "16:00"
+ },
+ "materska-skola-brno-601559": {
+  "url": "http://www.mskohoutova.cz/",
+  "cena": 1000,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "materska-skola-brno-601711": {
+  "url": "https://www.msmm.cz/o-skolce/poplatky/",
+  "cena": 1000,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "materska-skola-brno-601915": {
+  "url": "https://mspsenik.cz/platby/",
+  "cena": 1000,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-brno-603012": {
+  "url": "https://www.msslavickova.cz/aktuality/2026/07/uplata-za-predskolni-vzdelavani-pro-skolni-rok-2026-2027/",
+  "cena": 1000,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-brno-602792": {
+  "url": "https://www.mssoukenicka.cz/",
+  "cena": 1000,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-brno-466828": {
+  "url": "https://www.mssynkova.cz/zapis-do-ms/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "materska-skola-brno-603080": {
+  "url": "https://msveslarska.cz/",
+  "cena": 1000,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-brno-602270": {
+  "url": "https://www.vsetickova-brno.cz/skolne.html",
+  "cena": 1000,
+  "od": "7:00",
+  "do": "15:30"
+ },
+ "materska-skola-brno-602881": {
+  "url": "https://www.msudolni68.cz/",
+  "cena": null,
+  "od": "6:45",
+  "do": "16:45"
+ },
+ "materska-skola-brno-601940": {
+  "url": "https://www.rezacova.cz/o-nas",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "materska-skola-brno-602831": {
+  "url": "https://www.msstolcova21.cz/o-nas/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "materska-skola-radost-466801": {
+  "url": "https://msradost.eu/provozni-doba-ms/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "montessori-institut-zs-a-ms-110512": {
+  "url": "https://www.mintbrno.cz/zakladni-skola/skolne-zs/",
+  "cena": 9000,
+  "od": null,
+  "do": null
+ },
+ "montessori-ms-klicek-024055": {
+  "url": "https://www.msklicek.org/pro-rodice/dochazka-a-skolne/",
+  "cena": 8170,
+  "od": "7:30",
+  "do": "16:30"
+ },
+ "soukroma-materska-skola-a-zakladni-skola-brno-042880": {
+  "url": "https://www.rozmarynova.cz/",
+  "cena": 6500,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-hvezdicka-603837": {
+  "url": "https://www.hvezdicka-slapanice.cz/skolne/",
+  "cena": 800,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-moravany-002621": {
+  "url": "https://www.msmoravanek.cz/o-nas",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "materska-skola-opatovice-603756": {
+  "url": "https://www.msopatovice.eu/index.php/o-nas/uplata-za-vzdelavani/",
+  "cena": 900,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "materska-skola-pohadka-borac-615533": {
+  "url": "https://www.borac.cz/obec/ms-pohadka-borac/uplata/",
+  "cena": 500,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-sokolnice-603896": {
+  "url": "https://mssokolnice.eu/o-skolce/tridy/",
+  "cena": null,
+  "od": "7:00",
+  "do": "16:30"
+ },
+ "materska-skola-tisnov-603993": {
+  "url": "https://www.msuhumpolky.cz/provoz-ms",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:15"
+ },
+ "materska-skola-velatice-604094": {
+  "url": "https://msvelatice.cz/platba-skolne/",
+  "cena": 900,
+  "od": "6:45",
+  "do": "16:15"
+ },
+ "materska-skola-ujezd-u-brna-604108": {
+  "url": "https://msujezdubrna.cz/platby/",
+  "cena": 700,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-ceska-603161": {
+  "url": "https://msceska.cz/ceny-stravneho/",
+  "cena": null,
+  "od": "7:00",
+  "do": "16:30"
+ },
+ "ms-rebesovice-032112": {
+  "url": "https://www.msrebesovice.cz/pro-rodice",
+  "cena": null,
+  "od": "6:45",
+  "do": "16:45"
+ },
+ "zakladni-skola-a-materska-skola-deblin-603187": {
+  "url": "https://www.zs-deblin.cz/skolka/o-skolce/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "zakladni-skola-a-materska-skola-predklasteri-604035": {
+  "url": "https://zspredklasteri.cz/uplata-za-skolni-druzinu",
+  "cena": 200,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-sivice-603691": {
+  "url": "https://www.skolasivice.cz/rezim-dne",
+  "cena": null,
+  "od": "6:30",
+  "do": "15:00"
+ },
+ "zakladni-skola-a-materska-skola-strelice-603900": {
+  "url": "https://www.skolastrelice.cz/materska-skola-2/informace-o-ms/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:45"
+ },
+ "zakladni-skola-a-materska-skola-vysoke-popovice-102908": {
+  "url": "https://www.vysokepopovice.cz/zakladni-informace",
+  "cena": null,
+  "od": "7:00",
+  "do": "16:30"
+ },
+ "zakladni-skola-a-materska-skola-zakrany-604272": {
+  "url": "https://www.zszakrany.cz/",
+  "cena": null,
+  "od": "6:45",
+  "do": "16:15"
+ },
+ "zakladni-skola-a-materska-skola-zabcice-604175": {
+  "url": "https://skolazabcice.cz/zakladni-informace-ms/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "materska-skola-hodonin-606933": {
+  "url": "https://mssidlistni.cz/o-nas/",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "materska-skola-za-stadionem-607883": {
+  "url": "https://www.ms-zastadionem.cz/",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "zakladni-skola-a-materska-skola-milotice-607107": {
+  "url": "https://www.zsmilotice.cz/cs/informace-ms",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:00"
+ },
+ "zakladni-skola-a-materska-skola-prusanky-607581": {
+  "url": "https://www.zakladniskolaprusanky.cz/skolka/info-o-skolce/",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "materska-skola-bucovice-613964": {
+  "url": "https://www.msbucovice.cz/",
+  "cena": null,
+  "od": "6:15",
+  "do": "16:15"
+ },
+ "materska-skola-ivanovice-na-hane-613832": {
+  "url": "https://www.msivanovicenahane.cz/o-skole/pro-rodice/skolne-a-stravne/",
+  "cena": 600,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-tucapy-613476": {
+  "url": "https://www.zsmstucapy.cz/skolka/informace-pro-rodice/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "materska-skola-dyjakovice-615126": {
+  "url": "https://www.msdyjakovice.cz/poplatky.php",
+  "cena": 300,
+  "od": "6:30",
+  "do": "16:00"
+ },
+ "materska-skola-moravsky-krumlov-614413": {
+  "url": "https://www.msmk.cz/o-skole/informace-pro-rodice/",
+  "cena": 600,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "materska-skola-pastelka-615193": {
+  "url": "https://www.skolka-pastelka.cz/dulezite-info/platba-skolneho/",
+  "cena": 650,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "materska-skola-a-zakladni-skola-vedrovice-614634": {
+  "url": "https://www.zsvedrovice.cz/",
+  "cena": null,
+  "od": "6:15",
+  "do": "16:15"
+ },
+ "zakladni-skola-a-materska-skola-brezany-615100": {
+  "url": "https://www.zsbrezany.cz/ms/uplata-v-ms/",
+  "cena": 300,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-vrbovec-614693": {
+  "url": "https://zsmsvrbovec.cz/o-nas/",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "zs-judr-josefa-marese-a-ms-071647": {
+  "url": "https://www.evokace.cz/materske-skoly-informace",
+  "cena": 350,
+  "od": null,
+  "do": null
+ },
+ "zs-prokopa-divise-a-ms-071582": {
+  "url": "https://www.zsprim.cz/",
+  "cena": 2000,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "waldorfska-zs-a-ms-cheb-122936": {
+  "url": "https://waldorfcheb.cz/skolka/",
+  "cena": null,
+  "od": "7:15",
+  "do": "16:00"
+ },
+ "zakladni-skola-a-materska-skola-lazne-kynzvart-541271": {
+  "url": "https://www.zslk.cz/ms/zakladni-informace/",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "zs-a-ms-novy-kostel-541076": {
+  "url": "https://www.skola-nk.cz/o-nas-ms",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "materska-skola-ostrov-753533": {
+  "url": "https://www.mspalackeho.cz",
+  "cena": 600,
+  "od": null,
+  "do": null
+ },
+ "soukroma-materska-skola-benedikt-012162": {
+  "url": "https://msbenedikt.cz/cenik/",
+  "cena": 1830,
+  "od": null,
+  "do": null
+ },
+ "waldorf-zs-ms-a-lyceum-wlastovka-kv-069997": {
+  "url": "https://wlastovka.cz/materska-skola/o-skolce/",
+  "cena": null,
+  "od": "7:30",
+  "do": "16:30"
+ },
+ "zakladni-skola-a-materska-skola-touzim-200673": {
+  "url": "https://www.zsamstouzim.cz/cs/skolne-stravne",
+  "cena": 200,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-utvina-542137": {
+  "url": "https://www.zsutvina.cz/cs/platby-v-ms",
+  "cena": 150,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-chodov-546159": {
+  "url": "https://mschodov.cz/platby/",
+  "cena": 500,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-krajkova-545900": {
+  "url": "https://www.skola-krajkova.cz/ms/platby",
+  "cena": 400,
+  "od": "5:30",
+  "do": "16:00"
+ },
+ "lesni-materska-skola-lesokruh-118068": {
+  "url": "https://www.lesokruh.cz/zakladni-informace/",
+  "cena": null,
+  "od": "7:15",
+  "do": "16:15"
+ },
+ "materska-skola-klicek-581868": {
+  "url": "https://www.msklicekhk.cz/ms/provozni-informace",
+  "cena": 600,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-podzamci-050412": {
+  "url": "https://www.mspodzamci.cz/skolne-a-stravne/",
+  "cena": 600,
+  "od": "6:15",
+  "do": "16:45"
+ },
+ "materska-skola-u-zamku-581566": {
+  "url": "https://www.msuzamku.cz/aktuality/stanoveni-vyse-uplaty-pro-predskolni-vzdelavani-ditete-2026-2027/",
+  "cena": 500,
+  "od": null,
+  "do": null
+ },
+ "prointepo-ss-zs-a-ms-032349": {
+  "url": "https://www.prointepo.org/zakladni-informace",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:00"
+ },
+ "zakladni-skola-a-materska-skola-hradec-kralove-007880": {
+  "url": "https://zs-malsovalhota.cz/provozni-info",
+  "cena": 600,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-hradec-kralove-581035": {
+  "url": "https://zskukleny.cz/materska-skola-markova/dokumenty/platba-skolneho/",
+  "cena": 600,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-skrivany-581817": {
+  "url": "https://www.zsskrivany.cz/materska-skola/zakladni-informace/provoz-ms/",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "zakladni-skola-a-materska-skola-smidary-581370": {
+  "url": "https://zssmidary.cz/rezim-dne-skolka/",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "2-materska-skola-nova-paka-582953": {
+  "url": "https://www.ms-novapaka.cz/o-nas/rezim-dne/",
+  "cena": null,
+  "od": "6:30",
+  "do": "15:30"
+ },
+ "materska-skola-jicin-582767": {
+  "url": "https://2ms.jicin.cz/platby",
+  "cena": 600,
+  "od": null,
+  "do": null
+ },
+ "soukroma-materska-skola-pastelka-085712": {
+  "url": "https://skolkapastelka.cz/ms-jicin/cenik-skolka/",
+  "cena": 3500,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-broumov-583411": {
+  "url": "https://www.skolkabroumov.cz/cs/pricna-227/o-nas",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:00"
+ },
+ "materska-skola-nove-mesto-nad-metuji-583712": {
+  "url": "https://www.msfrantisek.cz/provoz-a-dokumenty.html",
+  "cena": 500,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "materska-skola-velke-porici-000083": {
+  "url": "https://www.msvelkeporici.cz/zapis-deti-do-ms/",
+  "cena": 700,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "zakladni-skola-a-materska-skola-jasenna-583631": {
+  "url": "https://www.zsjasenna.cz/skolka/o-nas/",
+  "cena": null,
+  "od": "6:15",
+  "do": "16:15"
+ },
+ "zakladni-skola-a-materska-skola-velke-petrovice-583992": {
+  "url": "https://www.zspolice.cz/zs-ms/ms-ceska-metuje/zakladni-informace",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "materska-skola-u-dubu-585791": {
+  "url": "https://msudubu.cz/pro-rodice/platba-skolneho/",
+  "cena": null,
+  "od": "6:15",
+  "do": "16:15"
+ },
+ "materska-skola-velrybka-133661": {
+  "url": "https://www.msvelrybka.cz/skolne",
+  "cena": 1500,
+  "od": "7:00",
+  "do": "16:00"
+ },
+ "able-ms-a-znalecka-a-realitni-048566": {
+  "url": "https://www.ablems.cz/",
+  "cena": null,
+  "od": "7:00",
+  "do": "18:00"
+ },
+ "materska-skola-choustnikovo-hradiste-588722": {
+  "url": "https://www.mschoustnikovohradiste.cz/aktuality/informace-pro-rodice-docasne-problemy-s-vytapenim-ms",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:00"
+ },
+ "materska-skola-dvur-kralove-nad-labem-588013": {
+  "url": "https://www.msdrtinova.cz/ms-drtinova-platby",
+  "cena": 900,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-dvur-kralove-nad-labem-588978": {
+  "url": "https://www.mskrasnohorske.cz/skola/desatero-pro-rodice",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "zs-a-ms-j-a-komenskeho-588587": {
+  "url": "https://www.zsvlcice.cz/materska-skola/zakladni-informace/",
+  "cena": null,
+  "od": "6:20",
+  "do": "16:50"
+ },
+ "materska-skola-klicek-560453": {
+  "url": "https://www.msklicek.cz/zvyseni-skolneho-2025",
+  "cena": 700,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-blizevedly-560011": {
+  "url": "https://www.msblizevedly.cz/materska-skola/o-nas/",
+  "cena": null,
+  "od": "6:00",
+  "do": "15:30"
+ },
+ "materska-skola-doksy-prazska-836-560232": {
+  "url": "https://msprazskadoksy.cz/pro-rodice/jidelna/",
+  "cena": 600,
+  "od": "6:00",
+  "do": "17:00"
+ },
+ "materska-skola-horni-police-560283": {
+  "url": "https://www.mshornipolice.cz/jidelna/platby-omlouvani",
+  "cena": 1232,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-polevsko-560542": {
+  "url": "https://www.skolapolevsko.cz/materska-skola/",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "zakladni-skola-a-materska-skola-straz-pod-ralskem-020538": {
+  "url": "https://zsstraz.org/kindergarten",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "lesni-materska-skola-jablonec-nad-nisou-prosec-nad-nisou-007371": {
+  "url": "https://www.skolkavenku.cz/stanoveni-uplaty-za-predskolni-vzdelavani-v-materske-skole-v-roce-2026-2027/",
+  "cena": 1600,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-jablonec-nad-nisou-jablonecke-paseky-015153": {
+  "url": "https://mspohoda.cz/materska-skola/o-nas/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "materska-skola-jenisovice-563339": {
+  "url": "https://www.ms-jenisovice.cz/ms_jenisovice_kontakt/",
+  "cena": null,
+  "od": "6:15",
+  "do": "16:15"
+ },
+ "materska-skola-marsovice-81-563355": {
+  "url": "https://www.skolka-marsovice.cz/skolne-a-stravne/",
+  "cena": 500,
+  "od": null,
+  "do": null
+ },
+ "krestanska-zs-a-ms-j-a-komenskeho-018150": {
+  "url": "https://www.sjak.cz/cs/informace-pro-rodice",
+  "cena": null,
+  "od": "6:45",
+  "do": "16:30"
+ },
+ "materska-skola-praminek-564220": {
+  "url": "https://www.skolkapraminek.cz/kontakty",
+  "cena": null,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "materska-skola-domino-025469": {
+  "url": "https://www.ms-domino.eu/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "materska-skola-hodkovice-nad-mohelkou-564050": {
+  "url": "https://www.ms-hodkovice.cz/cs/pro-rodice/platby-stravneho-a-skolneho.html",
+  "cena": 800,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "materska-skola-liberec-564301": {
+  "url": "https://msklasterni.cz/denni-rezim/",
+  "cena": null,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "materska-skola-mysicky-066459": {
+  "url": "https://www.ms-mysicky.cz/",
+  "cena": null,
+  "od": "7:00",
+  "do": "16:30"
+ },
+ "materska-skola-cesky-dub-563835": {
+  "url": "https://www.mscdub.cz/skolni-jidelna/skolne-a-stravne/",
+  "cena": 500,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "zakladni-skola-a-materska-skola-pencin-564734": {
+  "url": "https://www.zs-pencin.cz/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:00"
+ },
+ "materska-skola-klubicko-586592": {
+  "url": "https://msklubicko.cz/skola/informace/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "materska-skola-treperka-586703": {
+  "url": "https://mspodvartou.cz/uprava-zaloh-na-stravne-a-skolne-od-1-9-2022/",
+  "cena": 500,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-vichova-nad-jizerou-586410": {
+  "url": "https://www.msvichova.cz/",
+  "cena": 400,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "materska-skola-slunecnice-620332": {
+  "url": "https://ms-slunecnice.info/",
+  "cena": null,
+  "od": "5:30",
+  "do": "16:30"
+ },
+ "materska-skola-svetla-hora-501759": {
+  "url": "https://mssvetlahora.cz/dokumenty.html",
+  "cena": 500,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "jubilejni-masarykova-zakladni-skola-a-ms-622220": {
+  "url": "https://www.skola-sedliste.cz/prispevky/uplata-za-vzdelavani-v-materske-skole-od-192026-2323",
+  "cena": 700,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "materska-skola-barevny-svet-621606": {
+  "url": "https://ms-barevnysvet.cz/kontakty/",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "materska-skola-jablunkov-621860": {
+  "url": "https://www.ms-jablunkovskolni.cz/",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "materska-skola-materidouska-046091": {
+  "url": "https://www.msmateridouska.cz/stravne-a-skolne",
+  "cena": 900,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "zakladni-skola-a-materska-skola-baska-621304": {
+  "url": "https://www.skolabaska.cz/druzina/uplata/",
+  "cena": 300,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-dolni-domaslavice-621479": {
+  "url": "https://zsddomaslavice.cz/provoz-ms/",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "zakladni-skola-a-materska-skola-pisek-621843": {
+  "url": "https://www.zspisek.cz/cs/informace-o-ms",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "zakladni-skola-a-materska-skola-staric-622335": {
+  "url": "https://www.zsstaric.cz/zakladni-informace",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "zakladni-skola-a-materska-skola-trinec-622866": {
+  "url": "https://www.zstrikop.cz/platby",
+  "cena": 550,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "zakladni-skola-a-materska-skola-zaben-622351": {
+  "url": "https://www.skolazaben.cz/provoz-ms/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "materska-skola-materinka-970561": {
+  "url": "https://www.materinka.info/platby",
+  "cena": 2500,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "stredni-skola-havirov-300297": {
+  "url": "https://szmkarvina.cz/specialne-pedagogicke-centrum/",
+  "cena": null,
+  "od": "7:00",
+  "do": "14:30"
+ },
+ "zakladni-skola-a-materska-skola-chotebuz-623129": {
+  "url": "https://www.zschotebuz.cz/o-skolce",
+  "cena": 500,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-kamarad-626152": {
+  "url": "https://www.skolka-pribor.cz/o-skole/organizace-skoly/informace-o-ms/",
+  "cena": null,
+  "od": "6:15",
+  "do": "16:15"
+ },
+ "materska-skola-orlicek-125871": {
+  "url": "https://skolkaorlicek.cz/skolne-a-stravne/",
+  "cena": 5100,
+  "od": "6:00",
+  "do": "17:00"
+ },
+ "materska-skola-ctyrlistek-625989": {
+  "url": "https://www.ctyrlistekodry.cz/uplata-za-preskolni-vzdelavani",
+  "cena": 700,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-bernartice-nad-odrou-625164": {
+  "url": "https://www.skolabno.cz/o-nas/projekty/",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "zakladni-skola-a-materska-skola-hostasovice-800934": {
+  "url": "https://www.skolahostasovice.cz/materska-skola/dokumenty-skoly/",
+  "cena": 400,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-koprivnice-027607": {
+  "url": "https://www.zskop17.cz/skolni-jidelna/cena-a-platba-stravneho/",
+  "cena": null,
+  "od": "6:00",
+  "do": "14:30"
+ },
+ "zakladni-skola-a-materska-skola-suchdol-nad-odrou-625636": {
+  "url": "https://www.skolasuchdol.cz/skolni-jidelna/cena-a-platba-stravneho/",
+  "cena": null,
+  "od": "5:45",
+  "do": "16:15"
+ },
+ "materska-skola-kravare-628414": {
+  "url": "https://www.mskravare.cz/kontakty",
+  "cena": null,
+  "od": "6:15",
+  "do": "16:15"
+ },
+ "materska-skola-kravare-kouty-628406": {
+  "url": "https://www.mskravarekouty.cz/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:00"
+ },
+ "materska-skola-liscata-041171": {
+  "url": "https://www.skolka-liscata.cz/cenik/",
+  "cena": 4000,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-opava-628783": {
+  "url": "https://www.msskritekopava.cz/o-nas/",
+  "cena": null,
+  "od": "6:15",
+  "do": "16:45"
+ },
+ "materska-skola-vitkov-629127": {
+  "url": "https://www.vitkovms.cz/informace-pro-rodice-nove-nastupujicich-deti",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "zakladni-skola-a-materska-skola-hlucin-darkovicky-628287": {
+  "url": "https://www.zsdarkovicky.cz/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "zakladni-skola-a-materska-skola-ludgerovice-628520": {
+  "url": "https://www.zsludgerovice.cz/kontakty/s-48",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "zakladni-skola-a-materska-skola-pusta-polom-629267": {
+  "url": "https://www.zsppolom.cz/zakladni-informace-sj",
+  "cena": null,
+  "od": "6:00",
+  "do": "14:30"
+ },
+ "zakladni-skola-a-materska-skola-pist-629259": {
+  "url": "https://www.skolapist.cz/cs/materska-skola/o-nas/a-634/",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "zakladni-skola-a-materska-skola-vresina-629151": {
+  "url": "https://www.skola-vresina.cz/materska-skola/aktuality-ms/stanoveni-uplaty-za-predskolni-vzdelavani-na-sk-rok-2026-2027-4363cs.html",
+  "cena": 500,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-silherovice-034695": {
+  "url": "https://www.skolasilherovice.cz/informace-pro-rodice",
+  "cena": 300,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-zimrovice-033640": {
+  "url": "https://www.zszimrovice.cz/materska-skola/",
+  "cena": 500,
+  "od": null,
+  "do": null
+ },
+ "firemni-skolka-mesta-ostravy-064448": {
+  "url": "https://skolka.ostrava.cz/skolka/provozni-informace/",
+  "cena": 1600,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-dolni-lhota-628201": {
+  "url": "http://www.msdolnilhota.cz/pro-rodice",
+  "cena": 500,
+  "od": "6:15",
+  "do": "16:15"
+ },
+ "materska-skola-ostrava-629950": {
+  "url": "https://www.msdvorni.cz/informace-o-stravovani/s",
+  "cena": 750,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-ostrava-630354": {
+  "url": "https://mskrizikova.cz/o-nas/",
+  "cena": null,
+  "od": "6:00",
+  "do": "17:00"
+ },
+ "materska-skola-ostrava-630800": {
+  "url": "https://msukrajinska.cz/skolne-a-stravne/",
+  "cena": 750,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-ostrava-630095": {
+  "url": "https://www.mssafarikova.eu/informace/platby-v-ms/14",
+  "cena": 1000,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-ostrava-bartovice-630851": {
+  "url": "https://www.mszajesterkou.cz/informace/cenik/",
+  "cena": 600,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-ostrava-hrabuvka-630443": {
+  "url": "https://www.msadamusova.cz/",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "materska-skola-ostrava-nova-bela-629861": {
+  "url": "https://www.msnovabela.cz/skolne/",
+  "cena": 600,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "materska-skola-ostrava-vitkovice-630206": {
+  "url": "https://www.msprokopavelikeho.cz/",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "materska-skola-ostrava-zabreh-630923": {
+  "url": "https://ms-volgogradska.cz/info-pro-rodice/organizace-ms-gurtjevova/",
+  "cena": 1000,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "materska-skola-u-dvoru-024920": {
+  "url": "https://www.msudvoru.cz/cs/o-nas/a-77/",
+  "cena": 600,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "materska-skola-logopedicka-ostrava-630770": {
+  "url": "https://www.robinsonka.cz/dokumenty-skolky/stravne/",
+  "cena": 286,
+  "od": null,
+  "do": null
+ },
+ "mrnouskova-materska-skola-046806": {
+  "url": "https://mujmrnousek.cz/2026/09/09/akcni-nabidka-skolne-detske-skupiny/",
+  "cena": 3999,
+  "od": null,
+  "do": null
+ },
+ "ss-zs-a-ms-monty-school-035944": {
+  "url": "https://montyskola.cz/zapis-a-skolne/",
+  "cena": 17000,
+  "od": "7:30",
+  "do": "17:30"
+ },
+ "waldorfska-zakladni-skola-a-materska-skola-ostrava-048230": {
+  "url": "https://www.zswaldorfostrava.cz/rozvrzeni-dne/",
+  "cena": 1000,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-ostrava-zabreh-630273": {
+  "url": "https://zskosmonautu.cz/vizitka-materske-skoly/informace-pro-rodice/",
+  "cena": 1000,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "zakladni-skola-a-materska-skola-polanka-nad-odrou-630737": {
+  "url": "https://www.zspolanka.cz/ms/aktualni-informace",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "zs-a-ms-montessori-ostrava-047527": {
+  "url": "https://www.montessoriostrava.cz/lyceum/informace-o-skolnem/",
+  "cena": 5950,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-jesenik-632357": {
+  "url": "https://msjiraskova.cz/informace-o-skolce/26-maly-skolni-manual.html",
+  "cena": 1000,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-kobyla-nad-vidnavkou-010583": {
+  "url": "https://www.skola-kobyla.cz/cs/skola/pro-rodice/dokumenty-ke-stazeni/a-6/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:00"
+ },
+ "cirkevni-materska-skola-ovecka-023288": {
+  "url": "https://cms-ovecka.cz/kontakt.html",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "materska-skola-svetlov-098644": {
+  "url": "https://www.ms-svetlov.cz/o-skole/aktuality/vyse-uplaty-pro-obdobi-od-01092026-do-31-8-2027-795cs.html",
+  "cena": 800,
+  "od": null,
+  "do": null
+ },
+ "waldorfska-zakladni-skola-a-materska-skola-olomouc-019728": {
+  "url": "https://waldorf-olomouc.cz/materska-skola/kontakt-ms/",
+  "cena": null,
+  "od": "6:30",
+  "do": "17:15"
+ },
+ "zakladni-skola-a-materska-skola-jivova-626560": {
+  "url": "https://www.skolajivova.cz/zakladni-skola/aktuality/informace-pro-stravniky-zmene-ceny-obeda-pro-cizi-stravniky-279cs.html",
+  "cena": null,
+  "od": "6:15",
+  "do": "16:00"
+ },
+ "zakladni-skola-a-materska-skola-naklo-626772": {
+  "url": "https://www.zsnaklo.cz/materska-skola/skolne/",
+  "cena": 400,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-olomouc-626608": {
+  "url": "https://www.zskopecek.cz/clanek?nazev=zakladni-informace&id=110",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:15"
+ },
+ "zakladni-skola-a-materska-skola-prikazy-627299": {
+  "url": "https://www.zsprikazy.org/skolne",
+  "cena": 400,
+  "od": "5:30",
+  "do": "14:30"
+ },
+ "zakladni-skola-materska-skola-sj-a-sd-626241": {
+  "url": "https://www.zsbouzov.cz/materska-skola-informace/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:00"
+ },
+ "cirkevni-materska-skola-v-prerove-017296": {
+  "url": "https://cms-prerov.cz/pro-rodice/otazky-a-odpovedi/",
+  "cena": 700,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-brodek-u-prerova-630974": {
+  "url": "https://www.msbrodekuprerova.cz/pro-rodice",
+  "cena": null,
+  "od": "6:15",
+  "do": "16:15"
+ },
+ "materska-skola-kojetin-631199": {
+  "url": "https://ms.kojetin.cz/uplata-za-predskolni-vzdelavani.html",
+  "cena": 400,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-praminek-080800": {
+  "url": "https://www.teplicenb.cz/materska-skola/dokumenty-ms/provozni-rad/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "materska-skola-prerov-631539": {
+  "url": "https://www.msutenisu.cz/pro-rodice/",
+  "cena": 600,
+  "od": null,
+  "do": null
+ },
+ "prima-materska-skola-631091": {
+  "url": "https://www.prima-skolka.cz/zakladni-informace/cenik/",
+  "cena": null,
+  "od": "7:00",
+  "do": "16:30"
+ },
+ "stredni-skola-lipnik-nad-becvou-104521": {
+  "url": "https://www.zslipnik.cz/o-nas/materska-skola/",
+  "cena": null,
+  "od": "7:30",
+  "do": "15:30"
+ },
+ "zakladni-skola-a-materska-skola-horni-mostenice-001373": {
+  "url": "https://www.zshornimostenice.cz/skolka/pro-rodice",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "zakladni-skola-a-materska-skola-partutovice-631776": {
+  "url": "https://www.zsmspartutovice.cz/ms/rezim-dne-v-ms/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "zakladni-skola-a-materska-skola-potstat-631377": {
+  "url": "https://www.zs-potstat.cz/skolka/informace-k-platbam/",
+  "cena": 500,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "materska-skola-biskupice-40-610817": {
+  "url": "https://www.msbiskupice.cz/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:00"
+ },
+ "materska-skola-drzovice-103088": {
+  "url": "https://msdrzovice.cz/platby-v-ms/",
+  "cena": 360,
+  "od": "6:15",
+  "do": "16:15"
+ },
+ "materska-skola-pivin-610299": {
+  "url": "https://www.mspivin.cz/kontakt/napiste-nam/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "zakladni-skola-a-materska-skola-kostelec-na-hane-610141": {
+  "url": "https://www.skolakostelec.cz/aktuality-ms/stanoveni-uplaty-na-skolni-rok-202526",
+  "cena": 500,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-vrchoslavice-610230": {
+  "url": "https://www.zsamsvrchoslavice.cz/materska-skola/o-skolce/",
+  "cena": null,
+  "od": "6:15",
+  "do": "16:15"
+ },
+ "materska-skola-boruvka-054701": {
+  "url": "https://www.skolkasumperk.cz/skolka/cenik-skolka/",
+  "cena": 2900,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-busin-632764": {
+  "url": "https://www.zsbusin.cz/materska-skola/zakladni-informace/",
+  "cena": null,
+  "od": "6:15",
+  "do": "16:15"
+ },
+ "zakladni-skola-a-materska-skola-hanusovice-005814": {
+  "url": "https://www.zshanusovice.cz/informace-pro-rodice-SD",
+  "cena": 120,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-jindrichov-632438": {
+  "url": "https://skolajindrichov.cz/",
+  "cena": null,
+  "od": "7:00",
+  "do": "16:00"
+ },
+ "zakladni-skola-a-materska-skola-olsany-632748": {
+  "url": "https://www.skola-olsany.cz/informace-pro-rodice",
+  "cena": null,
+  "od": "6:15",
+  "do": "16:15"
+ },
+ "zakladni-skola-a-materska-skola-rajec-633353": {
+  "url": "https://www.zsmsrajec.cz/clanky/materska-skola/o-nas/",
+  "cena": null,
+  "od": "6:15",
+  "do": "15:45"
+ },
+ "materska-skola-bitovany-582457": {
+  "url": "https://skolka-bitovany.webnode.cz/cenik-skolneho/",
+  "cena": 400,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-chrudim-582651": {
+  "url": "https://www.msstrojaru.cz/pro-rodice/provoz-skolky/",
+  "cena": null,
+  "od": "6:15",
+  "do": "16:45"
+ },
+ "materska-skola-chrudim-581957": {
+  "url": "https://www.msvaly.cz/skolne",
+  "cena": 800,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-chrudim-581965": {
+  "url": "https://www.msmalika.cz/www/item/10",
+  "cena": null,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "ms-rozhovice-007061": {
+  "url": "https://www.msrozhovice.cz/platby-pro-skolni-rok-20262027",
+  "cena": 700,
+  "od": "6:15",
+  "do": "16:15"
+ },
+ "zakladni-skola-a-materska-skola-kamenicky-010613": {
+  "url": "https://www.zskamenicky.cz/informace-pro-rodice",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "zakladni-skola-a-materska-skola-morasice-019647": {
+  "url": "https://www.skola-morasice.cz/provozni-informace",
+  "cena": null,
+  "od": "7:20",
+  "do": "16:00"
+ },
+ "zakladni-skola-a-materska-skola-svratouch-010745": {
+  "url": "https://www.svratouch.cz/zivot-v-obci/dum-klidneho-stari-a-pecovatelska-sluzba/zakladni-informace-ps/",
+  "cena": null,
+  "od": "7:00",
+  "do": "15:30"
+ },
+ "materska-skola-doubek-pardubice-svitkov-a-lany-na-dulku-584832": {
+  "url": "https://www.msdoubek.cz/platby-pro-skolni-rok-2026-2027",
+  "cena": 830,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-duha-pardubice-popkovice-a-stare-civice-584778": {
+  "url": "https://msduha.eu/ms-popkovice/",
+  "cena": null,
+  "od": "6:00",
+  "do": "17:00"
+ },
+ "materska-skola-kaminek-pardubice-159090": {
+  "url": "https://www.mskaminek.cz/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "materska-skola-kyticka-pardubice-585383": {
+  "url": "https://www.msgebauerova.cz/skolni-jidelna/poplatky-skolne-stravne.html",
+  "cena": 830,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-pardubice-157321": {
+  "url": "https://www.mskpolabinam.cz/kontakt",
+  "cena": null,
+  "od": "6:00",
+  "do": "17:00"
+ },
+ "materska-skola-pardubice-157313": {
+  "url": "https://www.mspospisilovo.cz/skolne-a-stravne-v-ms/",
+  "cena": 830,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-pardubice-157259": {
+  "url": "https://www.mspcewintrova.cz/platby",
+  "cena": 830,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "materska-skola-pardubice-584671": {
+  "url": "https://msvisnovka.cz/uplata-za-predskolni-vzdelavani-a-stravne/",
+  "cena": 830,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "materska-skola-pardubice-drazkovice-146-585138": {
+  "url": "https://www.msdrazkovice.cz/o-skole",
+  "cena": 830,
+  "od": "6:30",
+  "do": "16:15"
+ },
+ "materska-skola-pardubice-dubina-159197": {
+  "url": "https://www.msekostala.cz/kontakty",
+  "cena": null,
+  "od": "6:15",
+  "do": "16:45"
+ },
+ "materska-skola-pardubice-jesnicanky-585154": {
+  "url": "https://msraisova.cz/stravovani-a-platby/",
+  "cena": 830,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-pardubice-polabiny-584760": {
+  "url": "https://www.ms-mladych.cz/informace-pro-rodice",
+  "cena": null,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "materska-skola-srdicko-157275": {
+  "url": "https://www.ms-srdicko.cz/provoz-platby",
+  "cena": 830,
+  "od": "6:15",
+  "do": "16:45"
+ },
+ "materska-skola-stare-hradiste-157488": {
+  "url": "https://www.msstarehradiste.cz/kopie-z-o-nas/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "materska-skola-zvonecek-585359": {
+  "url": "https://www.ms-slunecni.cz/o-skole/provozni-ms/",
+  "cena": null,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "ms-pardubice-ohrazenice-158964": {
+  "url": "https://www.msohrazenice.cz/poplatky-jidelna",
+  "cena": 830,
+  "od": null,
+  "do": null
+ },
+ "ms-cerna-u-bohdance-020599": {
+  "url": "https://www.mscerna.cz/platby",
+  "cena": 750,
+  "od": null,
+  "do": null
+ },
+ "noe-krestanska-zs-a-ms-v-pardubicich-034701": {
+  "url": "https://skola-noe.cz/materska-skolka/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "materska-skola-brezina-586809": {
+  "url": "https://www.ms-brezina.cz/o-nas",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "zakladni-skola-a-materska-skola-hradec-nad-svitavou-587309": {
+  "url": "https://www.skolahradecns.cz/rezim-dne-a-provoz-ms/",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "zs-a-ms-krenov-587635": {
+  "url": "https://www.zsamskrenov.cz/materska-skola-2/rezim-dne-2/",
+  "cena": null,
+  "od": "6:30",
+  "do": "15:30"
+ },
+ "zs-a-ms-svitavy-sokolovska-1-prispev-organizace-587376": {
+  "url": "https://www.zs5.svitavy.cz/cs/informace-682.html",
+  "cena": 900,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "materska-skola-letohrad-589516": {
+  "url": "https://www.tauslovka.cz/o-skolce/provoz-skolky-1/provozni-doba/",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "materska-skola-letohrad-590191": {
+  "url": "https://www.msudvora.cz/platby-a-ceny",
+  "cena": 500,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "materska-skola-petrovice-589991": {
+  "url": "https://www.ms-petrovice.cz/uplata-za-predskolni-vzdelavani",
+  "cena": 350,
+  "od": "6:30",
+  "do": "16:00"
+ },
+ "materska-skola-slunicko-589842": {
+  "url": "https://www.msslunickozamberk.cz/o-skolce/o-nas",
+  "cena": null,
+  "od": "6:15",
+  "do": "16:45"
+ },
+ "zakladni-skola-a-materska-skola-nove-hrady-010648": {
+  "url": "https://www.zsnovehrady.cz/materska-skola-1/provoz-ms/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:00"
+ },
+ "zakladni-skola-a-materska-skola-repniky-582287": {
+  "url": "https://www.zsmsrepniky.cz/rezim-dne/",
+  "cena": null,
+  "od": "6:30",
+  "do": "15:30"
+ },
+ "ms-domazlice-000291": {
+  "url": "https://www.skolkydomazlice.cz/platby/",
+  "cena": 500,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "zakladni-skola-a-materska-skola-osvracin-540380": {
+  "url": "https://www.zsosvracin.cz/index.php/skolni-druzina/zakladni-informace-sd",
+  "cena": 500,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-susice-542862": {
+  "url": "https://www.mstylova.cz/aktualita/uplata-za-predskolni-vzdelavani",
+  "cena": 750,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "zakladni-skola-a-materska-skola-dlouha-ves-542439": {
+  "url": "https://www.zsdlouhaves.cz/zsdlouhaves/zs.asp",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:00"
+ },
+ "zakladni-skola-a-materska-skola-strazov-542838": {
+  "url": "https://www.skolastrazov.cz/materska-skola/zakladni-informace",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "25-materska-skola-plzen-543419": {
+  "url": "https://ms25.plzen.eu/",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "38-materska-skola-plzen-764093": {
+  "url": "https://ms38.plzen-edu.cz/o-skolce/platby-v-ms/",
+  "cena": 700,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "5-materska-skola-plzen-543508": {
+  "url": "https://ms5.plzen-edu.cz/o-nas/aktuality/oznameni-o-vysi-uplaty-za-predskolni-vzdelavani-a-informace-k-prominuti-uplaty-pro-skolni-rok-2026-2027/",
+  "cena": 700,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "50-materska-skola-plzen-543184": {
+  "url": "https://ms50.plzen-edu.cz/",
+  "cena": null,
+  "od": "6:00",
+  "do": "17:00"
+ },
+ "51-materska-skola-plzen-005427": {
+  "url": "https://ms51.plzen-edu.cz/sjid/informace/skolni-jidelna/",
+  "cena": 700,
+  "od": null,
+  "do": null
+ },
+ "57-materska-skola-plzen-543796": {
+  "url": "https://ms57.plzen-edu.cz/o-nas/",
+  "cena": null,
+  "od": "6:00",
+  "do": "17:00"
+ },
+ "61-materska-skola-plzen-543800": {
+  "url": "https://ms61.plzen-edu.cz/info-pro-rodice/",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "7-materska-skola-plzen-543753": {
+  "url": "https://ms7.plzen-edu.cz/kontakt-a-informace/",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "80-materska-skola-plzen-543613": {
+  "url": "https://ms80.plzen.eu/aktualne/zmena-vyse-uplaty-za-predskolni-vzdelavani/",
+  "cena": 700,
+  "od": null,
+  "do": null
+ },
+ "91-materska-skola-plzen-543737": {
+  "url": "https://ms91.plzen-edu.cz/aktualne/uplata-za-predskolni-vzdelavani-ve-skolnim-roce-2024-2025/",
+  "cena": 700,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-drobecek-015013": {
+  "url": "https://www.skolkadrobecek.cz/",
+  "cena": null,
+  "od": "7:00",
+  "do": "17:00"
+ },
+ "materska-skola-klubicko-047306": {
+  "url": "https://www.ms-klubicko.cz/materska-skola-klubicko/skolne",
+  "cena": 4500,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-letkov-088789": {
+  "url": "https://www.msletkov.cz/platby",
+  "cena": 800,
+  "od": "6:45",
+  "do": "16:15"
+ },
+ "materska-skola-stary-plzenec-544342": {
+  "url": "https://msstaryplzenec.cz/skolne",
+  "cena": 700,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "ms-maly-svet-059053": {
+  "url": "https://ms-plzen.cz/kontakt/",
+  "cena": null,
+  "od": "6:15",
+  "do": "16:15"
+ },
+ "odborna-skola-zaklad-skola-a-mater-skola-035405": {
+  "url": "https://www.skolymach.cz/materska-skola/o-nasi-ms/",
+  "cena": 450,
+  "od": null,
+  "do": null
+ },
+ "zs-a-ms-generala-pattona-dysina-011794": {
+  "url": "https://www.zsdysina.cz/materska-skola/informace-o-ms/o-nas/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "materska-skola-kralovice-545055": {
+  "url": "https://skolkakralovice.cz/uplata-za-vzdelani/",
+  "cena": 450,
+  "od": "7:30",
+  "do": "15:30"
+ },
+ "materska-skola-tremosna-000488": {
+  "url": "https://mstremosna.cz/o-nas-pro-vas/",
+  "cena": 700,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-vejprnice-544857": {
+  "url": "https://zsvejprnice.cz/materska-skola/uplata-za-predskolni-vzdelavani/",
+  "cena": 600,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-radnice-000356": {
+  "url": "https://www.skolaradnice.cz/materska-skola/pro-rodice/",
+  "cena": 350,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-konstantinovy-lazne-546311": {
+  "url": "https://www.zsmskl.cz/materska-skola/informace-o-materske-skole/provoz-a-uplata/",
+  "cena": 500,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "materska-skola-sv-vorsily-v-praze-625918": {
+  "url": "https://mssvvorsily.cz/o-nas/",
+  "cena": null,
+  "od": "7:00",
+  "do": "17:00"
+ },
+ "ms-revolucni-500141": {
+  "url": "https://www.msrevolucni.cz/kontakt/",
+  "cena": null,
+  "od": "7:00",
+  "do": "17:30"
+ },
+ "lesni-materska-skola-soovicka-z-u-137933": {
+  "url": "https://www.skolkasoovicka.cz/homepage/pro-uchazece/",
+  "cena": 7100,
+  "od": "8:00",
+  "do": "15:30"
+ },
+ "materska-skola-benesovska-504294": {
+  "url": "https://www.msbenesovska.cz/kontakty/",
+  "cena": null,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "materska-skola-chmelova-504260": {
+  "url": "https://www.mszahradnipraha10.cz/platby",
+  "cena": 1500,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-dolni-mecholupy-504405": {
+  "url": "https://www.ms-dm.cz/kontakt/",
+  "cena": null,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "materska-skola-horolezecka-504421": {
+  "url": "https://mshorolezecka.cz/platby",
+  "cena": 1200,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-kodanska-504316": {
+  "url": "https://www.mskodanska.cz/platby",
+  "cena": 1500,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-kosticky-504251": {
+  "url": "https://www.msrohacovky.cz/stranka-pro-rodice-33",
+  "cena": 1500,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "materska-skola-masinka-069661": {
+  "url": "https://skolkamasinka.cz/cenik-masinky/",
+  "cena": 14900,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-milanska-610158": {
+  "url": "https://www.ms-skolahrou.cz/pro-rodice/uhrada-stravneho/",
+  "cena": 1200,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-nedvezska-504197": {
+  "url": "https://www.msnucicka.cz/pro-rodice/platby/",
+  "cena": 1500,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "materska-skola-nas-svet-504448": {
+  "url": "https://msmagnitogorska.cz/pro-rodice/souhrnne-informace-pro-rodice/",
+  "cena": null,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "materska-skola-parmska-610174": {
+  "url": "http://www.kytickova-materinka.cz/",
+  "cena": 1200,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "materska-skola-pretlucka-504189": {
+  "url": "https://www.mspretlucka.cz/platby/",
+  "cena": 1500,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-tuchorazska-504111": {
+  "url": "https://mstuchorazska.cz/o-skolce/skolne/",
+  "cena": 1500,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "materska-skola-u-vrsovickeho-nadrazi-504006": {
+  "url": "http://uvrsnadrazi.cz",
+  "cena": 1500,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "materska-skola-ve-stinu-504235": {
+  "url": "https://www.msvestinu.cz/stranka-clanek-13",
+  "cena": 1500,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-vetrnik-611740": {
+  "url": "https://www.vladivostocka.cz/",
+  "cena": 1500,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-za-nadymacem-248273": {
+  "url": "https://www.msuhrineves.cz/clanek?nazev=platby-pro-skolni-rok-2026-27&id=37",
+  "cena": 1500,
+  "od": null,
+  "do": null
+ },
+ "ms-sterboholy-117533": {
+  "url": "https://www.mssterboholy.cz/o-nas",
+  "cena": null,
+  "od": "7:00",
+  "do": "17:00"
+ },
+ "trebesin-materska-skola-071657": {
+  "url": "https://jazykovaskolka.cz/cs",
+  "cena": null,
+  "od": "8:00",
+  "do": "17:30"
+ },
+ "lauderova-ms-zs-a-gymnazium-pri-zid-obci-380347": {
+  "url": "https://www.lauder.cz/materska-skola/poplatky-a-platby",
+  "cena": 6000,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-ctyrlistek-500272": {
+  "url": "https://www.ctyrlistek.biz/platby",
+  "cena": 1200,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-sumavska-500302": {
+  "url": "http://www.sumavska37.cz/stravovani/platby.html",
+  "cena": 1200,
+  "od": "7:00",
+  "do": "17:30"
+ },
+ "ms-happy-child-102328": {
+  "url": "https://www.happychild.cz/cs/pricing",
+  "cena": null,
+  "od": null,
+  "do": null
+ },
+ "ms-s-internatni-peci-500396": {
+  "url": "https://www.msspanelska.cz/zmeny-informace",
+  "cena": 1500,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-jeseniova-500531": {
+  "url": "https://www.msjeseniova4.cz/skolne-a-stravne/",
+  "cena": 1500,
+  "od": "7:00",
+  "do": "17:00"
+ },
+ "materska-skola-libicka-500469": {
+  "url": "https://www.mslibicka.cz/informace/",
+  "cena": 1500,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-na-balkane-500493": {
+  "url": "https://msnabalkane.cz/informace-o-skole/zakladni-informace/",
+  "cena": 1500,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-na-vrcholu-796641": {
+  "url": "https://www.msnavrcholu.cz/pro-rodice/skolne/",
+  "cena": 1500,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-prazacka-500507": {
+  "url": "https://www.msprazacka.cz/provoz-ms",
+  "cena": null,
+  "od": "7:00",
+  "do": "17:30"
+ },
+ "materska-skola-sudomerska-504537": {
+  "url": "https://www.ms-sudomerska.cz/provoz-ms/",
+  "cena": 1500,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-u-veverek-500582": {
+  "url": "https://msuveverek.cz/index.php/platby/",
+  "cena": 1500,
+  "od": "7:00",
+  "do": "17:30"
+ },
+ "materska-skola-u-zasobni-zahrady-500621": {
+  "url": "https://zasobnizahrada.cz/index.php/kontakt/",
+  "cena": 1500,
+  "od": "7:00",
+  "do": "17:00"
+ },
+ "materska-skola-vozova-500566": {
+  "url": "https://www.vozova5.cz/cz/informace",
+  "cena": 1500,
+  "od": "7:00",
+  "do": "17:30"
+ },
+ "materska-skola-nam-jiriho-z-lobkovic-500426": {
+  "url": "https://mslobkovicovo.cz/o-skolce/",
+  "cena": 1500,
+  "od": "7:00",
+  "do": "17:30"
+ },
+ "ms-milicuv-dum-134791": {
+  "url": "https://milicuvdum.cz/o-nas/",
+  "cena": 1500,
+  "od": null,
+  "do": null
+ },
+ "waldorfska-ms-000028": {
+  "url": "https://www.waldorfskaskolka.cz/prijimani-deti",
+  "cena": 1500,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-jarov-068397": {
+  "url": "https://www.zsjarov.cz/materska-skola/",
+  "cena": 1500,
+  "od": null,
+  "do": null
+ },
+ "internatni-ms-500736": {
+  "url": "https://www.msstachova.cz/clanek?nazev=kontakt&id=28",
+  "cena": null,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "materska-skola-atomik-027640": {
+  "url": "https://www.msakademieved.cz/prihlaska-a-prihlaska/",
+  "cena": null,
+  "od": "7:30",
+  "do": "17:30"
+ },
+ "materska-skola-blatenska-537437": {
+  "url": "https://ms-blatenska.cz/platby/",
+  "cena": 1650,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-bota-611669": {
+  "url": "https://www.msboleslavova.cz/informace-a-platby",
+  "cena": 1500,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "materska-skola-housenka-058430": {
+  "url": "https://www.mshousenka.cz/cenik/",
+  "cena": 23930,
+  "od": "7:30",
+  "do": "18:00"
+ },
+ "materska-skola-jilovska-500655": {
+  "url": "https://www.msjilovska.cz/platby-skolne",
+  "cena": 1500,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-kunratice-501139": {
+  "url": "https://www.mskunratice.cz/informace-pro-rodice",
+  "cena": 1353,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "materska-skola-little-fox-112604": {
+  "url": "https://www.littlefoxkunratice.cz/cenik/",
+  "cena": 20700,
+  "od": "8:00",
+  "do": "17:30"
+ },
+ "materska-skola-lojovicka-501155": {
+  "url": "https://www.mslojovicka.cz/platba-skolne",
+  "cena": 1200,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-mama-049368": {
+  "url": "https://skolka-mama.cz/platby-cislo-uctu/",
+  "cena": 10000,
+  "od": "7:00",
+  "do": "18:00"
+ },
+ "materska-skola-markusova-500973": {
+  "url": "https://www.msmarkusova.cz/informace-o-stravovani",
+  "cena": 1650,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "materska-skola-mezi-domy-401551": {
+  "url": "https://www.msmezidomy.cz/clanek?nazev=platby&id=6",
+  "cena": 1200,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-na-chodovci-501601": {
+  "url": "https://www.msnachodovci.cz/platby/",
+  "cena": 1500,
+  "od": "7:00",
+  "do": "17:00"
+ },
+ "materska-skola-na-zvonicce-501511": {
+  "url": "https://msnazvonicce.cz/platby",
+  "cena": 1500,
+  "od": "6:45",
+  "do": "17:00"
+ },
+ "materska-skola-v-benatkach-611596": {
+  "url": "https://www.ms-benatky.cz/kontakty-a-platby",
+  "cena": 1650,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-v-zapoli-501287": {
+  "url": "https://www.msvzapoli.cz/zapis-do-materske-skoly",
+  "cena": 1500,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "materska-skola-voracovska-501546": {
+  "url": "https://www.msvoracovska.cz/finance",
+  "cena": 1500,
+  "od": "7:00",
+  "do": "17:00"
+ },
+ "ms-jahudka-v-praze-12-501333": {
+  "url": "https://www.mskrouzova.cz/o-nas/informace-pro-rodice/",
+  "cena": 1200,
+  "od": null,
+  "do": null
+ },
+ "ms-mydlinky-v-praze-12-prispev-org-132460": {
+  "url": "https://msmydlinky.cz/nase-ms/",
+  "cena": 1200,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "ms-oaza-v-praze-12-135542": {
+  "url": "https://www.msoaza.cz/kontakt/",
+  "cena": null,
+  "od": "6:30",
+  "do": "17:30"
+ },
+ "ms-pastelka-v-praze-12-401527": {
+  "url": "https://www.pastelkams.cz/sazby-skolneho/",
+  "cena": 1130,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "ms-pohadka-v-praze-12-504545": {
+  "url": "https://www.mspohadka.cz/aktuality/238-uplata-za-predskolni-vzd-3",
+  "cena": 1200,
+  "od": null,
+  "do": null
+ },
+ "ms-vetrnicek-v-praze-12-501198": {
+  "url": "https://www.msvetrnicek.cz/platba-skolneho-a-stravneho/",
+  "cena": 1200,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "zakladni-skola-a-materska-skola-indigo-kids-v-o-s-069962": {
+  "url": "https://www.indigo-kids.cz/cenik-2/",
+  "cena": 24800,
+  "od": "7:30",
+  "do": "17:30"
+ },
+ "zakladni-skola-a-materska-skola-sdruzeni-501422": {
+  "url": "https://www.zssdruzeni.cz/stranka/platby-55",
+  "cena": 1500,
+  "od": null,
+  "do": null
+ },
+ "fakult-zs-a-ms-barrandov-ii-pri-pedf-uk-161771": {
+  "url": "https://www.fzsbarr.cz/skolni-jidelna/cenik-a-platby/",
+  "cena": null,
+  "od": null,
+  "do": null
+ },
+ "fms-slunicko-pod-strechou-401675": {
+  "url": "https://www.slunickofms.cz/informace-k-platbam",
+  "cena": 900,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-slunecko-501783": {
+  "url": "https://www.msslunecko.cz/pro-rodice/platby/",
+  "cena": 1400,
+  "od": "7:00",
+  "do": "17:00"
+ },
+ "materska-skola-domecek-033178": {
+  "url": "https://www.msdomecek.cz/cenik",
+  "cena": 18000,
+  "od": "8:00",
+  "do": "17:00"
+ },
+ "materska-skola-flowergarten-077647": {
+  "url": "https://flowergarten.cz/wp-content/uploads/2025/06/Cenik_2025-26.pdf",
+  "cena": 16200,
+  "od": "7:30",
+  "do": "17:00"
+ },
+ "materska-skola-kurandove-001537": {
+  "url": "https://www.mskurandove.cz/pro-rodice/skolne-a-stravne/",
+  "cena": 1400,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "materska-skola-nad-palatou-501996": {
+  "url": "https://msnadpalatou.cz/informace-pro-rodice/cenik-a-platby/",
+  "cena": 1400,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-ovci-hajek-381560": {
+  "url": "https://www.msovcihajek.cz/skolne-stravne/",
+  "cena": null,
+  "od": "6:30",
+  "do": "17:30"
+ },
+ "materska-skola-peroutkova-502160": {
+  "url": "https://www.msperoutkova.cz/skolne-2/",
+  "cena": 1400,
+  "od": "7:00",
+  "do": "17:00"
+ },
+ "materska-skola-radotin-537267": {
+  "url": "https://msradotin.cz/o-nas/platby/",
+  "cena": 900,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-treglova-400485": {
+  "url": "https://www.ms-treglova.cz/informace-pro-rodice/",
+  "cena": null,
+  "od": "6:45",
+  "do": "17:00"
+ },
+ "materska-skola-svestka-011701": {
+  "url": "https://www.mssvestka.cz/cenik-skolneho/",
+  "cena": 900,
+  "od": null,
+  "do": null
+ },
+ "montessori-skoly-andilek-ms-a-zs-045168": {
+  "url": "https://montessoriandilek.cz/montessori-materska-skolka/zapis-do-ms/",
+  "cena": 19000,
+  "od": null,
+  "do": null
+ },
+ "ms-u-bobrika-401616": {
+  "url": "https://www.mspodperova.cz/pro-rodice/platby/",
+  "cena": 900,
+  "od": null,
+  "do": null
+ },
+ "ms-v-uvalu-072767": {
+  "url": "https://www.skolkavuvalu.cz/cenik.php",
+  "cena": 9000,
+  "od": "6:30",
+  "do": "18:00"
+ },
+ "soukroma-ms-koralek-020766": {
+  "url": "https://www.koralek-skolka.cz/clanek?nazev=cenik-zmena-od-1-9-2026&id=6",
+  "cena": 5200,
+  "od": null,
+  "do": null
+ },
+ "ss-zs-a-ms-pro-sluchove-postizene-011015": {
+  "url": "https://www.vymolova.cz/clanek?nazev=platby&id=497",
+  "cena": null,
+  "od": null,
+  "do": null
+ },
+ "vesela-skolka-ms-stodulky-044820": {
+  "url": "https://www.veselaskolka.cz/dulezite-informace",
+  "cena": null,
+  "od": "7:30",
+  "do": "18:00"
+ },
+ "zakladni-skola-a-materska-skola-korenskeho-502208": {
+  "url": "https://www.zskorenskeho.cz/ms/informace/",
+  "cena": 1400,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-sobin-400442": {
+  "url": "https://zsamszlicin.edupage.org/a/skolne-1",
+  "cena": 1450,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-weberova-050901": {
+  "url": "https://www.zsweberova.cz/platba-za-predskolni-vzdelavani",
+  "cena": 1400,
+  "od": null,
+  "do": null
+ },
+ "chytra-ms-a-jesle-smartkids-091496": {
+  "url": "https://www.smartkidsvelkeprilepy.cz/cenik",
+  "cena": 14638,
+  "od": "7:00",
+  "do": "17:00"
+ },
+ "lesni-ms-hvezdy-v-lese-119226": {
+  "url": "https://hvezdyvlese.cz/?page_id=138",
+  "cena": 9300,
+  "od": "8:45",
+  "do": "15:30"
+ },
+ "materska-skola-bambino-015595": {
+  "url": "https://www.skolkabambino.cz/cenik-bambino",
+  "cena": 26900,
+  "od": "7:30",
+  "do": "18:00"
+ },
+ "materska-skola-hvezda-045257": {
+  "url": "https://www.skolkahvezda.cz/cenik/",
+  "cena": 13600,
+  "od": "8:00",
+  "do": "17:00"
+ },
+ "materska-skola-laudova-502569": {
+  "url": "https://www.mslaudova.cz/dokumenty/",
+  "cena": 990,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-na-okraji-502518": {
+  "url": "https://msnaokraji.cz/",
+  "cena": 1400,
+  "od": "6:45",
+  "do": "17:00"
+ },
+ "materska-skola-parlerova-502411": {
+  "url": "https://www.msparlerova.cz/platby/",
+  "cena": 1400,
+  "od": "6:45",
+  "do": "17:15"
+ },
+ "materska-skola-sochanova-537402": {
+  "url": "https://www.ms-sochanova.cz/platby/",
+  "cena": 990,
+  "od": "6:30",
+  "do": "17:30"
+ },
+ "materska-skola-velvarska-502755": {
+  "url": "https://www.msvelvarska.cz/o-skole/zakladni-informace",
+  "cena": 1400,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-vokovicka-502739": {
+  "url": "https://www.msvokovicka.cz/kontakty",
+  "cena": null,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "materska-skola-b-fresh-015561": {
+  "url": "https://bfresh.cz/cenik",
+  "cena": 19500,
+  "od": "7:45",
+  "do": "17:15"
+ },
+ "zakladni-skola-a-materska-skola-nebusice-502470": {
+  "url": "https://www.skolanebusice.cz/cs/platby",
+  "cena": 1100,
+  "od": null,
+  "do": null
+ },
+ "zs-a-ms-emy-destinnove-064057": {
+  "url": "https://www.zsemydestinnove.cz/stranky/souhrnne-informace_2",
+  "cena": 1400,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-mufankov-044544": {
+  "url": "https://www.mufankov.cz/cenik-a-poplatky/",
+  "cena": 11999,
+  "od": "8:00",
+  "do": "17:00"
+ },
+ "ms-smiling-baby-school-089254": {
+  "url": "http://www.smilingbabyschool.cz/skolne-a-prihlaska/",
+  "cena": 15000,
+  "od": "8:00",
+  "do": "18:00"
+ },
+ "opalinka-materska-skola-a-jesle-069776": {
+  "url": "https://www.opalinka.cz/flora/cenik-a-prihlaska-anglicky-program/",
+  "cena": 18990,
+  "od": "8:00",
+  "do": "18:00"
+ },
+ "kralovska-ms-a-zs-034417": {
+  "url": "https://www.skolkakobylisy.cz/cena-skolneho/",
+  "cena": 16700,
+  "od": "7:00",
+  "do": "18:00"
+ },
+ "malvina-umelecka-materska-skola-077990": {
+  "url": "https://www.malvina.school/ceniky/",
+  "cena": 21000,
+  "od": "8:00",
+  "do": "18:00"
+ },
+ "materska-skola-beranov-092212": {
+  "url": "https://www.ms-beranov.cz/platby/",
+  "cena": 1500,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-bojasova-503247": {
+  "url": "https://www.msbojasova.cz/platby-za-predskolni-vzdelavani/",
+  "cena": 1500,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-klicanska-503255": {
+  "url": "https://www.ms-klicanska.cz/platby-stravneho/",
+  "cena": null,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "materska-skola-korycanska-503077": {
+  "url": "https://www.mskorycanska.cz/platby/",
+  "cena": 1500,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-kotlaska-503298": {
+  "url": "https://mskotlaska.cz/skolne-ve-skolnim-roce-2026-2027/",
+  "cena": 1500,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "materska-skola-lesenska-503344": {
+  "url": "https://www.mslesenska.cz/platba-skolne/",
+  "cena": 1500,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-na-pesinach-503395": {
+  "url": "https://www.msnapesinach.cz/",
+  "cena": 1500,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-na-presypu-503352": {
+  "url": "https://www.msnapresypu.cz/informace",
+  "cena": 1500,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "materska-skola-sokolovska-503310": {
+  "url": "https://mssokolovska.cz/je-to-poprve/",
+  "cena": 1500,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "materska-skola-u-sluncove-503417": {
+  "url": "https://www.msusluncove.cz/platby/",
+  "cena": 1500,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "materska-skola-resovska-503042": {
+  "url": "https://www.msresovska.cz/informace-pro-rodice/skolne/",
+  "cena": 1500,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-simunkova-503263": {
+  "url": "https://www.ms-simunkova.cz/platby/",
+  "cena": 1500,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-siskova-503191": {
+  "url": "https://www.mssiskova.cz/platby/",
+  "cena": 1500,
+  "od": null,
+  "do": null
+ },
+ "zs-a-ms-petra-strozziho-503174": {
+  "url": "https://www.zs-strozziho.cz/2026/07/02/3137/",
+  "cena": 1500,
+  "od": null,
+  "do": null
+ },
+ "1-materska-skola-centicka-371665": {
+  "url": "https://mscenticka.cz/",
+  "cena": null,
+  "od": "6:30",
+  "do": "17:30"
+ },
+ "materska-skola-albrechticka-078660": {
+  "url": "https://www.ms-albrechticka.cz/pro-rodice/platby/",
+  "cena": 1500,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-be-happy-034107": {
+  "url": "https://www.be-happy.cz/",
+  "cena": 15500,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-chodovicka-503531": {
+  "url": "https://ms-chodovicka.cz/o-nas/skolne-a-stravne/",
+  "cena": 1170,
+  "od": "6:30",
+  "do": "17:30"
+ },
+ "materska-skola-chytracek-042452": {
+  "url": "https://www.iq-school.cz/skolka/cenik",
+  "cena": 9900,
+  "od": "7:30",
+  "do": "17:30"
+ },
+ "materska-skola-letcu-503581": {
+  "url": "https://msletcu.cz/info-o-ms/platby/",
+  "cena": 1500,
+  "od": "6:00",
+  "do": "17:00"
+ },
+ "materska-skola-u-vysocanskeho-pivovaru-503930": {
+  "url": "https://msupivovaru.cz/platby/",
+  "cena": 1500,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-sluknovska-503727": {
+  "url": "https://www.mssluknovska.cz/sekce?nazev=provoz-a-platby",
+  "cena": 1500,
+  "od": null,
+  "do": null
+ },
+ "ms-klanovice-503590": {
+  "url": "https://www.msklanovice.cz/kontakt-a-platby",
+  "cena": 1300,
+  "od": null,
+  "do": null
+ },
+ "zs-a-ms-elektra-142473": {
+  "url": "https://www.zselektra.cz/platby",
+  "cena": 1500,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-u-kohoutka-sedmipirka-benesov-510588": {
+  "url": "https://www.mskohoutek.cz/kontakty-a-mapa/",
+  "cena": null,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "materska-skola-bystrice-510481": {
+  "url": "https://www.msbystrice.cz/pro-rodice/platby-1/",
+  "cena": 900,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-cercany-510073": {
+  "url": "https://www.mscercany.cz/ForParents",
+  "cena": 800,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-lesany-516802": {
+  "url": "https://www.zsmslesany.cz/top-o-skolce-29",
+  "cena": null,
+  "od": "6:15",
+  "do": "16:45"
+ },
+ "zakladni-skola-a-materska-skola-olbramovice-510278": {
+  "url": "https://www.zsolbramovice.cz/skolni-jidelna/my-a-nasi-stravnici/",
+  "cena": null,
+  "od": "6:30",
+  "do": "15:00"
+ },
+ "zakladni-skola-a-materska-skola-porici-nad-sazavou-510294": {
+  "url": "https://www.zsporicins.cz/materska-skola/prakticke-informace/",
+  "cena": 450,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "zs-josefa-suka-a-ms-510162": {
+  "url": "https://www.krecovice.cz/skolni-jidelna/informace-pro-stravniky/",
+  "cena": null,
+  "od": "6:30",
+  "do": "14:30"
+ },
+ "katolicka-materska-skola-012747": {
+  "url": "https://www.kmsberoun.cz/financovani-provozu",
+  "cena": 1800,
+  "od": "7:00",
+  "do": "16:30"
+ },
+ "masarykova-zs-a-ms-510951": {
+  "url": "https://www.mazs.cz/materska-skola/platby-a-provoz-ms/",
+  "cena": 800,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "materska-skola-kastanek-048418": {
+  "url": "https://www.kastanek-trubin.cz/prakticke-informace/ceny.html",
+  "cena": 5000,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-slunicko-beroun-511124": {
+  "url": "https://ms-slunicko-beroun.cz/",
+  "cena": null,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "materska-skola-svinare-510969": {
+  "url": "https://www.mssvinare.cz/kontakty/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "materska-skola-zelezna-120909": {
+  "url": "https://www.mszelezna.cz/informace-pro-rodice",
+  "cena": 800,
+  "od": "7:00",
+  "do": "16:30"
+ },
+ "zakladni-skola-a-materska-skola-kraluv-dvur-pocaply-tyrsova-136-511108": {
+  "url": "https://www.zspocaply.eu/ms/o-nas/informace/",
+  "cena": 1000,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "zakladni-skola-a-materska-skola-zadni-treban-511027": {
+  "url": "https://skola-zadnitreban.cz/platby/",
+  "cena": 1000,
+  "od": null,
+  "do": null
+ },
+ "cirkevni-ms-radost-002497": {
+  "url": "https://www.cms-radost.cz/kontakty/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "materska-skola-kladno-511371": {
+  "url": "https://mskladnovrchlickeho.cz/uplata-za-vzdelavani/",
+  "cena": 960,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "materska-skola-kralovice-097354": {
+  "url": "https://mskralovice.cz/informace-pro-rodice/platby-v-ms-skolne-a-stravne/",
+  "cena": 810,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-lidice-511576": {
+  "url": "https://www.ms-lidice.cz/co-sebou-do-skolky/",
+  "cena": null,
+  "od": "6:45",
+  "do": "16:30"
+ },
+ "materska-skola-pchery-511606": {
+  "url": "https://www.mspchery.cz/o-skolce/uplata-za-vzdelavani-a-stravne/",
+  "cena": 850,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-slunicko-511525": {
+  "url": "https://ms-slunickokladno.cz/4-stravovani",
+  "cena": 960,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-tuchlovice-512041": {
+  "url": "https://www.skolkatuchlovice.cz/pro-rodice/platby-v-ms-skolne-stravne/",
+  "cena": 600,
+  "od": null,
+  "do": null
+ },
+ "ms-a-zs-duhovy-svet-039877": {
+  "url": "https://www.msduhovysvet.cz/pro-rodice/skolne-a-platby/",
+  "cena": 9900,
+  "od": null,
+  "do": null
+ },
+ "specialni-zakladni-skola-a-materska-skola-kladno-512076": {
+  "url": "https://www.koralekkladno.cz/provoz-a-platby/",
+  "cena": 720,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-kladno-511983": {
+  "url": "https://www.zsmsjiraskova.cz/cs/platby-za-skolne-stravne-v-ms",
+  "cena": 960,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-masinka-831122": {
+  "url": "https://www.msmasinkapecky.cz/o-skolce/uredni-deska/uplata/",
+  "cena": 550,
+  "od": "6:10",
+  "do": "16:40"
+ },
+ "materska-skola-zizelice-512546": {
+  "url": "https://www.mszizelice.cz/platby-v-ms/",
+  "cena": 200,
+  "od": "6:30",
+  "do": "16:00"
+ },
+ "zakladni-skola-a-materska-skola-aba-094371": {
+  "url": "https://abaskolka.cz/materska-skola-materialy/",
+  "cena": 13000,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-zehun-515539": {
+  "url": "https://www.zszehun.cz/stranka-zakladni-informace-o-ms-32",
+  "cena": 500,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "zakladni-skola-a-materska-skola-krchleby-512815": {
+  "url": "https://www.zskrchleby.cz/materska-skola/provozni-doba-a-uplata/",
+  "cena": 500,
+  "od": "6:30",
+  "do": "16:00"
+ },
+ "zakladni-skola-a-materska-skola-chlumin-500408": {
+  "url": "https://www.skolachlumin.cz/materska-skola/zakladni-informace/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "zakladni-skola-a-materska-skola-citov-064403": {
+  "url": "https://www.zscitov.cz/index.php?page=dokumenty-ms",
+  "cena": 1000,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-horni-pocaply-513978": {
+  "url": "https://www.zshornipocaply.cz/materska-skola/usporadani-dne-rezim-ms",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "zakladni-skola-a-materska-skola-kralupy-nad-vltavou-006111": {
+  "url": "https://www.trebizskeho.cz/skolka/provozni-rad.html",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "zakladni-skola-a-materska-skola-maly-ujezd-513803": {
+  "url": "https://www.zsmsmu.cz/materska-skola/zakladni-informace.html",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "zakladni-skola-a-materska-skola-melnicke-vtelno-513587": {
+  "url": "https://www.zsvtelno.cz/materska-skola/zakladni-informace/",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "materska-skola-bela-pod-bezdezem-514851": {
+  "url": "https://www.msbela.cz/pro-rodice/",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "materska-skola-laurinka-514583": {
+  "url": "https://www.mslaurinka.cz/informace/",
+  "cena": null,
+  "od": "6:00",
+  "do": "17:00"
+ },
+ "materska-skola-pampeliska-514630": {
+  "url": "https://www.ms-pampeliska.cz/stranka-o-nas-ms-pampeliska-2",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "materska-skola-rohatsko-021943": {
+  "url": "https://msrohatsko.cz/",
+  "cena": 650,
+  "od": "6:30",
+  "do": "16:00"
+ },
+ "soukroma-ms-sedmikraska-022757": {
+  "url": "https://www.skolkasedmikraska.cz/skolne",
+  "cena": 4400,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-dobrovice-514389": {
+  "url": "https://www.zsdobrovice.cz/materska-skola",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "zakladni-skola-a-materska-skola-skalsko-047011": {
+  "url": "https://www.zsskalsko.cz/uplata/",
+  "cena": 750,
+  "od": null,
+  "do": null
+ },
+ "zs-ss-a-ms-v-obore-132991": {
+  "url": "http://www.zsvobore.cz/zakladni-skola/skolne",
+  "cena": 5500,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-cipiskova-049031": {
+  "url": "https://www.mscipiskova.cz/pro-rodice/platby/",
+  "cena": 600,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-pampeliska-515679": {
+  "url": "https://www.mspampeliska.cz/informace-pro-rodice/",
+  "cena": 900,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-sany-515512": {
+  "url": "https://www.mssany.cz/zapis-deti-do-ms/dokumenty-ke-stazeni/",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "ms-sokolec-515342": {
+  "url": "https://www.ms-sokolec.cz/category/informace-pro-rodice/",
+  "cena": 1664,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-loucen-515091": {
+  "url": "https://www.zs-loucen.cz/cs/skolne-stravne-ms",
+  "cena": 500,
+  "od": null,
+  "do": null
+ },
+ "zs-a-ms-g-a-lindnera-040491": {
+  "url": "https://www.zs-rozdalovice.cz/materska-skola/platby/",
+  "cena": 300,
+  "od": null,
+  "do": null
+ },
+ "magic-hill-materska-skola-005565": {
+  "url": "https://www.magic-hill.cz/zakladni-skola/pro-zajemce-zs/cenik-2/",
+  "cena": 21000,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-astra-103664": {
+  "url": "https://msastra.cz/cenik/",
+  "cena": 12500,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-brandys-n-l-stara-boleslav-052885": {
+  "url": "https://msprazska.cz/cs/zapis-do-ms",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "materska-skola-dracek-babice-060442": {
+  "url": "https://www.msbabice.cz/pro-rodice",
+  "cena": null,
+  "od": "7:00",
+  "do": "17:00"
+ },
+ "materska-skola-herink-113856": {
+  "url": "https://www.msherink.cz/informace-pro-rodice",
+  "cena": null,
+  "od": "6:45",
+  "do": "17:15"
+ },
+ "materska-skola-kuratko-112710": {
+  "url": "https://www.mskuratko.ricany.cz/pro-rodice",
+  "cena": 1600,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "materska-skola-karany-037971": {
+  "url": "https://www.mskarany.cz/pro-rodice/denni-rezim/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "materska-skola-mochov-516420": {
+  "url": "https://msmochov.cz/informace-pro-rodice",
+  "cena": null,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "materska-skola-mratin-515989": {
+  "url": "https://www.msmratin.cz/stranka-informace-24",
+  "cena": 1400,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-mesice-515946": {
+  "url": "https://www.msmesice.cz/kontakty-a12",
+  "cena": null,
+  "od": "7:00",
+  "do": "17:00"
+ },
+ "materska-skola-ondrejov-516071": {
+  "url": "https://www.msobecondrejov.cz/o-nas",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "materska-skola-tehovec-022508": {
+  "url": "https://www.mstehovec.cz/o-skole/aktuality/skolne-pro-skolni-rok-2026-2027-777cs.html",
+  "cena": 1700,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-velke-popovice-516497": {
+  "url": "https://www.msvelkepopovice.cz/skolne-a-stravne/",
+  "cena": 1100,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-uvaly-516543": {
+  "url": "https://msuvaly.cz/zmena-vyse-skolneho-2/",
+  "cena": 1400,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "materska-skola-doubek-109042": {
+  "url": "https://ms-doubek.cz/",
+  "cena": null,
+  "od": "7:00",
+  "do": "17:00"
+ },
+ "zakladni-skola-a-materska-skola-klecany-515903": {
+  "url": "https://www.zsmsklecany.cz/cs/skolne-stravne",
+  "cena": 900,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-modletice-516250": {
+  "url": "https://www.skolamodletice.cz/informace-pro-rodice",
+  "cena": null,
+  "od": "7:00",
+  "do": "17:00"
+ },
+ "zakladni-skola-a-materska-skola-nehvizdy-013132": {
+  "url": "https://www.skolanehvizdy.cz/materska-skola/o-skolce/platby/",
+  "cena": 1000,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-sibrina-516152": {
+  "url": "https://skolasibrina.cz/ms/informace/",
+  "cena": 900,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "zakladni-skola-a-materska-skola-sluhy-516012": {
+  "url": "https://www.zsmssluhy.cz/platby/informace-o-platbach/",
+  "cena": 950,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-dolni-brezany-111764": {
+  "url": "https://www.msbrezany.cz/",
+  "cena": null,
+  "od": "7:30",
+  "do": "16:30"
+ },
+ "materska-skola-horomerice-516659": {
+  "url": "https://www.mshoromerice.cz/predstaveni-skolky/impressum",
+  "cena": null,
+  "od": "7:00",
+  "do": "17:00"
+ },
+ "materska-skola-hradistko-517116": {
+  "url": "https://www.mshradistko.cz/aktuality?id=1184721&action=detail&oid=10480384&nid=21030",
+  "cena": 1100,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-jesenice-075679": {
+  "url": "https://www.msjesenice.cz/inpage/skolne/",
+  "cena": 1200,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-jilove-u-prahy-638420": {
+  "url": "https://msjilove.cz/",
+  "cena": null,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "materska-skola-kosik-091038": {
+  "url": "https://mskosik.cz/o-skolce/rezim-dne/",
+  "cena": null,
+  "od": "7:30",
+  "do": "18:00"
+ },
+ "materska-skola-ptice-069032": {
+  "url": "https://msptice.cz/",
+  "cena": null,
+  "od": "7:00",
+  "do": "16:30"
+ },
+ "materska-skola-sportik-049678": {
+  "url": "https://www.sportikbaby.cz/cz/faq/",
+  "cena": null,
+  "od": "7:15",
+  "do": "17:30"
+ },
+ "materska-skola-stredokluky-516942": {
+  "url": "https://www.msstredokluky.cz/informace-pro-rodice/provozni-doba/",
+  "cena": null,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "materska-skola-zvole-107325": {
+  "url": "https://www.mszvole.cz/informace-pro-rodice-na-skolni-rok-2020-21/",
+  "cena": 1000,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "zakladni-skola-a-materska-skola-nucice-516811": {
+  "url": "https://www.zs-nucice.cz/materska-skola/o-nas/",
+  "cena": null,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "zs-a-lesni-ms-na-dvorecku-087693": {
+  "url": "https://www.jedenstrom.cz/zs-na-dvorecku",
+  "cena": null,
+  "od": "7:30",
+  "do": "17:00"
+ },
+ "2-materska-skola-dobris-000140": {
+  "url": "https://www.msdobris.cz/platby-v-ms/",
+  "cena": 900,
+  "od": "6:00",
+  "do": "17:00"
+ },
+ "all-stars-school-ms-a-zs-122138": {
+  "url": "https://allstarsschool.cz/stredni-skola/prijimaci-rizeni/",
+  "cena": 9800,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-klickova-vila-000778": {
+  "url": "https://klickovavila.cz/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "materska-skola-klubicko-000786": {
+  "url": "https://www.msklubickopb.cz/cs/pro-rodice/platby/a-108/",
+  "cena": 800,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-laz-000492": {
+  "url": "https://mslaz.cz/?page_id=47",
+  "cena": 500,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "materska-skola-pribram-000816": {
+  "url": "https://www.msbc.cz/rodice.html",
+  "cena": 800,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-pribram-000867": {
+  "url": "https://msjungmannovapb.cz/platby/",
+  "cena": 800,
+  "od": "6:15",
+  "do": "16:30"
+ },
+ "materska-skola-pribram-000859": {
+  "url": "https://msjanadrdy.cz/stravovani/termin-vybirani-stravneho-a-uplaty/",
+  "cena": 800,
+  "od": "6:15",
+  "do": "16:45"
+ },
+ "materska-skola-sedlcany-001031": {
+  "url": "https://www.ms-sedlcany.cz/pro-rodice/platby-ms/",
+  "cena": 700,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "zakladni-skola-a-materska-skola-chrastice-000131": {
+  "url": "https://www.zschrastice.cz/materska-skola/informace-pro-rodice/uplaty-za-predskolni-vzdelavani-a-stravne/",
+  "cena": 800,
+  "od": "6:00",
+  "do": "17:00"
+ },
+ "zakladni-skola-a-materska-skola-jesenice-u-sedlcan-000328": {
+  "url": "https://www.zs-jesenice.cz/materska-skola/o-nas/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:00"
+ },
+ "zakladni-skola-a-materska-skola-krasna-hora-n-vlt-044437": {
+  "url": "https://www.skolahora.cz/platba-ms",
+  "cena": 500,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-vysoky-chlumec-001219": {
+  "url": "https://www.zsamsvysokychlumec.cz/provozni-informace3/",
+  "cena": null,
+  "od": "7:30",
+  "do": "16:00"
+ },
+ "materska-skola-vsetaty-518236": {
+  "url": "https://www.msvsetaty.cz/dite-jde-do-ms/",
+  "cena": null,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "zakladni-skola-a-materska-skola-jesenice-518023": {
+  "url": "https://zsjesenice.cz/139-uplata-za-sd",
+  "cena": 100,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-knezeves-518031": {
+  "url": "https://www.zsknezeves.cz/materska-skola/o-nas/zakladni-informace/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:00"
+ },
+ "zakladni-skola-a-materska-skola-kolesovice-518040": {
+  "url": "https://zskolesovice.cz/materska-skola/zakladni-informace/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:00"
+ },
+ "zakladni-skola-a-materska-skola-senomaty-518376": {
+  "url": "https://zssenomaty.cz/48-ms-informace-pro-rodice",
+  "cena": 600,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-revnicov-075806": {
+  "url": "https://www.skolarevnicov.cz/materska-skola/pro-rodice/organizacni-informace/",
+  "cena": null,
+  "od": "6:00",
+  "do": "17:00"
+ },
+ "materska-skola-jirkov-000370": {
+  "url": "https://www.msjirkov.cz/ms-ctyrlistek/jidelnicek/stravne-a-skolne/",
+  "cena": 400,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-klasterec-nad-ohri-565546": {
+  "url": "https://www.ms-klasterec.cz/",
+  "cena": 500,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-nezabylice-200537": {
+  "url": "https://www.nezabylice.cz/obec/materska-skola/informace-pro-rodice-1/",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "zakladni-skola-specialni-a-materska-skola-chomutov-562987": {
+  "url": "https://www.specialni-skola.cz/zss-1/provoz/",
+  "cena": null,
+  "od": "7:00",
+  "do": "15:30"
+ },
+ "zs-a-ms-duhova-cesta-037688": {
+  "url": "https://zsduhovacesta.cz/o-nas/skolne/",
+  "cena": 2500,
+  "od": null,
+  "do": null
+ },
+ "cirkevni-materska-skola-klicek-048345": {
+  "url": "https://klicekrumburk.cz/informace-pro-rodice/",
+  "cena": 1000,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-horni-habartice-6-561026": {
+  "url": "https://www.mshornihabartice.cz/pro-rodice/platby",
+  "cena": 400,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-valkerice-561646": {
+  "url": "https://www.ms-valkerice.cz/platby",
+  "cena": 360,
+  "od": "6:00",
+  "do": "15:30"
+ },
+ "materska-skola-varnsdorf-561727": {
+  "url": "https://www.mszahradkavdf.cz/cz/",
+  "cena": null,
+  "od": "6:15",
+  "do": "16:15"
+ },
+ "materska-skola-velky-senov-561743": {
+  "url": "https://www.msvelkysenov.cz/onas",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "zakladni-skola-a-materska-skola-benesov-nad-ploucnici-562090": {
+  "url": "https://www.zsbnpl.cz/zs/informace-o-zakladni-skole",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "zakladni-skola-a-materska-skola-varnsdorf-034841": {
+  "url": "https://www.zsms-bratislavska.cz/cz/materska-skola/zakladni-informace/",
+  "cena": 600,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "materska-skola-doksany-565234": {
+  "url": "https://www.ms-doksany.cz/pro-rodice/",
+  "cena": 600,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "zakladni-skola-a-materska-skola-polepy-565650": {
+  "url": "https://www.skolapolepy.cz/o-skolce/",
+  "cena": 400,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-louny-791128": {
+  "url": "https://www.mssafarikova.cz/platby/",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "zakladni-skola-a-materska-skola-citoliby-101826": {
+  "url": "https://www.zscitoliby.eu/ms-12/poplatky-v-ms/",
+  "cena": 700,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-lenesice-566354": {
+  "url": "https://www.zsmslenesice.cz/cs/platby-za-ms-0",
+  "cena": 600,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "1-materska-skola-most-125226": {
+  "url": "https://www.1msmost.cz/reditelstvi-1/poplatky",
+  "cena": 700,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-litvinov-700271": {
+  "url": "https://zs.zsruska.cz/",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "fakultni-zakladni-skola-a-materska-skola-teplice-035987": {
+  "url": "https://www.zskopernikova.cz/sk-informace-pro-rodice",
+  "cena": 300,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-dubanek-567962": {
+  "url": "https://www.msdubanek.cz/",
+  "cena": 800,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-na-kopecku-568454": {
+  "url": "https://skolka-nakopecku.cz/informace-pro-rodice/",
+  "cena": 650,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "materska-skola-teplice-568764": {
+  "url": "https://www.mscapkova.cz/pro-rodice/",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "materska-skola-u-kremilka-567997": {
+  "url": "https://msukremilka.cz/",
+  "cena": 800,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-u-kocicek-094541": {
+  "url": "https://www.msukocicek.cz/provoz-a-skolne",
+  "cena": null,
+  "od": "7:00",
+  "do": "16:30"
+ },
+ "aestus-montessori-materska-skola-usti-nad-labem-141621": {
+  "url": "https://www.amsmontessori.cz/cenik",
+  "cena": null,
+  "od": "6:30",
+  "do": "17:00"
+ },
+ "materska-skola-kamenacek-569086": {
+  "url": "https://www.mskamenacek.cz/platby",
+  "cena": 650,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-pastelka-789291": {
+  "url": "https://www.mspastelka-ul.cz/stranka-uzitecne-informace-26",
+  "cena": 330,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-pisnicka-569485": {
+  "url": "https://www.mspisnicka.cz/kontakty.php",
+  "cena": null,
+  "od": "6:00",
+  "do": "17:00"
+ },
+ "materska-skola-vyhlidka-765561": {
+  "url": "https://msvyhlidka.cz/o-nas/uredni-deska",
+  "cena": 650,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-usti-nad-labem-568985": {
+  "url": "https://www.msedestinove.cz/provoz-ms/",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "materska-skola-usti-nad-labem-569027": {
+  "url": "https://www.msvinarskaul.cz/",
+  "cena": 850,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "materska-skola-usti-nad-labem-569264": {
+  "url": "https://www.msvojanova.cz/skolka/platby",
+  "cena": 650,
+  "od": null,
+  "do": null
+ },
+ "ms-u-plavecke-haly-569167": {
+  "url": "https://msuplavhaly.eu/kontakty/",
+  "cena": null,
+  "od": "6:00",
+  "do": "17:00"
+ },
+ "zakladni-skola-a-materska-skola-usti-nad-labem-568772": {
+  "url": "https://www.zsamsbrna.cz/cz/skolka/informace-pro-rodice",
+  "cena": 700,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-habry-580098": {
+  "url": "https://zshabry.cz/materska-skola/informace-pro-rodice/",
+  "cena": 500,
+  "od": "6:15",
+  "do": "16:00"
+ },
+ "zakladni-skola-a-materska-skola-sazavka-580390": {
+  "url": "https://www.zssazavka.cz/uplata-za-ms/",
+  "cena": 300,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-mozaika-jihlava-608162": {
+  "url": "https://www.msmozaikaji.cz/odloucena-pracoviste/ms-erbenova-julianka/o-nas/informace-pro-rodice/",
+  "cena": 800,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "meruzalka-montessori-ms-a-zs-036576": {
+  "url": "https://www.meruzalka.cz/cenik-msjihlava",
+  "cena": 4100,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-kostelec-608260": {
+  "url": "https://www.skola-kostelec.cz/informace-pro-rodice/s",
+  "cena": 470,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "cirkevni-materska-skola-jonas-109044": {
+  "url": "https://www.cmsjonas.cz/pro-rodice/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "materska-skola-senozaty-533316": {
+  "url": "https://www.ms-senozaty.cz/provoz-ms/",
+  "cena": 300,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "zakladni-skola-a-materska-skola-horepnik-013108": {
+  "url": "https://www.zshorepnik.cz/zakladni-informace/",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "zakladni-skola-a-materska-skola-lukavec-014121": {
+  "url": "https://www.zslukavec.cz/o-skolce/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ },
+ "zakladni-skola-a-materska-skola-olesna-533260": {
+  "url": "https://www.zsolesna.cz/informace-o-ms",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "materska-skola-jaromerice-nad-rokytnou-611201": {
+  "url": "https://www.ms-jaromerice.cz/o-nas/",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "zakladni-skola-a-materska-skola-blatnice-611198": {
+  "url": "https://www.zsamsblatnice.cz/materska-skola/informace-pro-rodice/platby/",
+  "cena": 400,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-trebic-001683": {
+  "url": "https://www.zskopce.cz/platby-2024-2025/",
+  "cena": 1000,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-zeletava-014279": {
+  "url": "https://www.zszeletava.cz/rezim-dne",
+  "cena": null,
+  "od": "6:15",
+  "do": "16:15"
+ },
+ "materska-skola-dolni-libochova-616262": {
+  "url": "https://msdolnilibochova.cz/info-pro-rodice/",
+  "cena": null,
+  "od": "6:30",
+  "do": "15:00"
+ },
+ "ms-merin-615592": {
+  "url": "https://www.msmerin.cz/o-nas",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "zakladni-skola-a-materska-skola-bohdalov-616084": {
+  "url": "https://www.zsbohdalov.cz/o-skolce/",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "zakladni-skola-a-materska-skola-stepanov-nad-svratkou-615771": {
+  "url": "https://www.zsstep.cz/skolni-druzina/",
+  "cena": null,
+  "od": "6:15",
+  "do": "16:15"
+ },
+ "materska-skola-kyselovice-609304": {
+  "url": "https://www.mskyselovice.cz/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:00"
+ },
+ "zakladni-skola-a-materska-skola-kromeriz-022807": {
+  "url": "https://msazskm.cz/o-specialne-pedagogickem-centru/",
+  "cena": null,
+  "od": "7:00",
+  "do": "15:30"
+ },
+ "zakladni-skola-a-materska-skola-rymice-609053": {
+  "url": "https://www.skolarymice.cz/provozni-doba-a-organizace-dne-pastelky",
+  "cena": 500,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "zakladni-skola-a-materska-skola-zalkovice-609509": {
+  "url": "https://zszalkovice.cz/informace-o-skolni-druzine/",
+  "cena": 100,
+  "od": null,
+  "do": null
+ },
+ "zs-a-ms-jana-bezdeka-martinice-021122": {
+  "url": "https://www.zsmartinice.cz/provozni-doba",
+  "cena": null,
+  "od": "6:15",
+  "do": "16:00"
+ },
+ "materska-skola-babice-612208": {
+  "url": "https://www.msbabice.eu/pro-rodice/uplata-za-predskolni-vzdelavani/",
+  "cena": 600,
+  "od": "6:15",
+  "do": "16:15"
+ },
+ "materska-skola-hradcovice-612411": {
+  "url": "https://mshradcovice.cz/uplata/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:00"
+ },
+ "materska-skola-uhersky-brod-613123": {
+  "url": "https://msmarub.cz/rezim-dne/",
+  "cena": null,
+  "od": "6:15",
+  "do": "16:15"
+ },
+ "materska-skola-uhersky-brod-613131": {
+  "url": "https://www.mscechaub.cz",
+  "cena": 800,
+  "od": "6:15",
+  "do": "16:15"
+ },
+ "materska-skola-uhersky-brod-613140": {
+  "url": "https://www.mstesov.cz/o-skolce/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:00"
+ },
+ "materska-skola-uhersky-ostroh-613158": {
+  "url": "https://msuho.cz/cz/index.php/pro-rodice/ceny-a-platby",
+  "cena": 500,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-velehrad-612852": {
+  "url": "https://msvelehrad.cz/o-skolce/",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:15"
+ },
+ "zakladni-skola-a-materska-skola-bilovice-612232": {
+  "url": "https://zs-bilovice.cz/default/default/20945_o-nasi-ms",
+  "cena": null,
+  "od": "6:15",
+  "do": "16:15"
+ },
+ "zakladni-skola-a-materska-skola-kudlovice-612887": {
+  "url": "https://www.zsmskudlovice.cz/uplata-za-predskolni-vzdelavani",
+  "cena": 500,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-ruzdka-634198": {
+  "url": "https://www.msruzdka.cz/o-nas/",
+  "cena": null,
+  "od": "6:15",
+  "do": "15:45"
+ },
+ "materska-skola-valasske-mezirici-863765": {
+  "url": "https://www.skolkavyhlidka.cz/kontakt",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "materska-skola-valasske-mezirici-863757": {
+  "url": "https://www.mskraiczova.cz/kontakt",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "materska-skola-vsetin-042371": {
+  "url": "https://www.msrokytnice.cz/kontakt/",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "materska-skola-usti-634490": {
+  "url": "http://www.msusti.cz/index.php/kontakt",
+  "cena": 400,
+  "od": "6:15",
+  "do": "15:30"
+ },
+ "montessori-skola-na-vlne-ms-a-zs-120763": {
+  "url": "https://www.skolkanavlne.cz/cenik/",
+  "cena": 8250,
+  "od": null,
+  "do": null
+ },
+ "roznovska-lesni-materska-skola-086361": {
+  "url": "https://lsroznov.cz/provoz/",
+  "cena": null,
+  "od": "7:30",
+  "do": "16:00"
+ },
+ "zakladni-skola-a-materska-skola-branky-006870": {
+  "url": "https://www.zsbranky.cz/materska-skola/uplata-za-dochazku/",
+  "cena": 400,
+  "od": null,
+  "do": null
+ },
+ "jinotaj-zs-ms-zlin-140535": {
+  "url": "https://www.skolajinotaj.cz/index.php/kontakty/",
+  "cena": null,
+  "od": "7:30",
+  "do": "16:00"
+ },
+ "materska-skola-luhacovice-605791": {
+  "url": "https://www.msluhacovice.cz/25090-uplata-za-predskolni-vzdelavani",
+  "cena": 500,
+  "od": null,
+  "do": null
+ },
+ "materska-skola-napajedla-606615": {
+  "url": "https://www.msnapajedla.cz/skola/informace-pro-rodice/",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "materska-skola-otrokovice-019634": {
+  "url": "https://msotr.cz/stanoveni-vyse-uplaty-za-predskolni-vzdelavani-pro-skolni-rok-2026-2027/",
+  "cena": null,
+  "od": "6:00",
+  "do": "16:30"
+ },
+ "materska-skola-slavicin-606739": {
+  "url": "https://www.msslavicin.cz/redakce/index.php?clanek=371828&lanG=cs&slozka=371352",
+  "cena": 500,
+  "od": "6:00",
+  "do": "16:00"
+ },
+ "materska-skola-vizovice-606224": {
+  "url": "https://www.msvizovice.cz/skolne-a-stravne.htm",
+  "cena": null,
+  "od": "6:05",
+  "do": "16:35"
+ },
+ "materska-skola-zlin-606500": {
+  "url": "https://mskolektivnidum.cz/o-skolce/stravovani-a-platby/",
+  "cena": 600,
+  "od": null,
+  "do": null
+ },
+ "zakladni-skola-a-materska-skola-ludkovice-605333": {
+  "url": "https://zsamsludkovice.cz/kontakt",
+  "cena": null,
+  "od": "6:30",
+  "do": "16:30"
+ }
+}

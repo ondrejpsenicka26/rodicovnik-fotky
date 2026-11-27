@@ -1,0 +1,36 @@
+# Kontrola ceny a provozní doby na zdrojové stránce (scripts/over_fakta.py).
+name: Ověření ceny a provozu
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "audit/fakta.json"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  over:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            scripts
+            audit
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 scripts/over_fakta.py
+      - name: Uložit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898729+github-actions[bot]@users.noreply.github.com"
+          git add --sparse audit/fakta-vysledek.json
+          git commit -q -m "Ověření ceny a provozu ($(date -u +%Y-%m-%dT%H:%MZ))" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep 7; done
+          exit 1
