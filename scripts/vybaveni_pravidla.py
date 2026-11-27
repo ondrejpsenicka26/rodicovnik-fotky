@@ -13,8 +13,8 @@ PRAVIDLA = [
     ("plav", "plavani", r"predplaveck|plaveck\w* (vycvik|kurz|vychov|vyuk)|kurz\w* plavani|vyuk\w* plavani|plavani (v bazenu|deti|pro deti|predskolak)|chodime plavat|jezdime plavat|jezdime na plavani|chodime na plavani"),
     ("vylet", "vylety", r"skol[ayu] v prirode|vylet[yu]? (do|na|za|s )|vyletujeme|jezdime na vylet|poradame vylet"),
     ("bezbar", "bezbarierovy", r"bezbarierov\w* (pristup|vstup|budov|zazemi|prostor|trid)|budova je bezbarierov|bezbarierovy|bezbarierova|plosin\w* pro (vozick|imobil)"),
-    ("adaptac", "adaptace-s-rodicem", r"adaptac[^.]{0,120}(?<!spolupraci )(?<!komunikaci )(s rodicem|spolecne s rodic|v doprovodu rodic|pritomnost\w* rodic|rodic\w* (muze|mohou|muzou|smi) (zustat|byt (pritom|s ditetem|ve tride|pritomn))|rodic\w* (pritomen|pritomni|zustava|zustavaji))|(pobyt\w* (ditete )?s rodicem|rodic\w* (muze|mohou|muzou|smi) (zustat|byt (pritom|s ditetem|ve tride|pritomn))|pritomnost\w* rodic)[^.]{0,120}adaptac"),
-    ("celorocni", "celorocni-provoz", r"celorocn\w* provoz|provoz (je )?(i|take|rovnez) (o|pres) (letni\w* |vsech )?prazdnin|otevren\w* (i )?(o|pres) (letni\w* |vsech )?prazdnin|bez letniho preruseni|neprerusuj\w* provoz|v provozu cel[yo] rok|otevreno cely rok|celorocne otevren"),
+    ("adaptac", "adaptace-s-rodicem", r"adaptac[^.]{0,120}(?<!spolupraci )(?<!komunikaci )(s rodicem|v doprovodu rodic|pritomnost\w* rodic|rodic\w* (muze|mohou|muzou|smi) (zustat|byt (pritom|s ditetem|ve tride|pritomn))|rodic\w* (pritomen|pritomni|zustava|zustavaji))|(pobyt\w* (ditete )?s rodicem|rodic\w* (muze|mohou|muzou|smi) (zustat|byt (pritom|s ditetem|ve tride|pritomn))|pritomnost\w* rodic)[^.]{0,120}adaptac"),
+    ("celorocni", "celorocni-provoz", r"celorocn\w* provoz(?!n|ov)|provoz (je )?(i|take|rovnez) (o|pres) (letni\w* |vsech )?prazdnin|otevren\w* (i )?(o|pres) (letni\w* |vsech )?prazdnin|bez letniho preruseni|neprerusuj\w* provoz|v provozu cel[yo] rok|otevreno cely rok|celorocne otevren"),
     ("jurta", "jurta", r"\bjurt[aeuy]?\b|\bjurte\b|maringotk"),
     ("solna", "solna-jeskyne", r"soln[aeyou] (jeskyn|mistnost|komor)"),
     ("sauna", "sauna", r"saunov|\bsaun[aeu]\b|do sauny"),
@@ -29,9 +29,15 @@ PRAVIDLA = [(k, v, re.compile(r)) for k, v, r in PRAVIDLA]
 NEGACE = re.compile(r"(\btemer\b|\bcastecn\w*|\bne\b|\bneni\b|\bnejsou\b|\bnemame\b|\bnema\b|\bnemaji\b|\bnenabiz\w*|\bnelze\b|\bbohuzel\b|\bchybi\b|\bzakaz\w*|\bbez\b|\bzatim\b|\bnebude\b|\bneposkyt\w*|\bnezajist\w*|\bnebyl\w*)[^.!?]{0,45}$")
 MS = re.compile(r"\bms\b|matersk|skolk|predskol|dets\w* skupin|\bds\b")
 # úryvky, které nejsou o školce samotné (nabídky okolí, zprávy obce, pozvánky jiných)
-CIZI = re.compile(r"obecni urad|zastupitel|usneseni|svoz odpadu|pronajem|inzer|prodam|koupim")
+CIZI = re.compile(r"obecni urad|zastupitel|usneseni|svoz odpadu|pronajem|inzer|prodam|koupim|"
+                  r"ubytovan|ubytovac|archeolog|pro turisty|turistick\w* (informac|cil)|tipy na (vylet|pesi)|cyklostez")
 
 
+# zápor za nálezem („Bezbariérový přístup: ne“, „adaptace probíhá bez přítomnosti rodičů“,
+# „výjezdy se letos neuskuteční“, „bývalá sauna“)
+PO_ZAPOR = re.compile(r"^[^.!?]{0,30}(:\s*ne\b|\bbez pritomnost|neuskutecn|\bnebud|\bnelze)|bez pritomnost|byval")
+# bezbariérové něco jiného než budova školky (byty, WC, sprcha, pergola, mapa, ubytování)
+BEZBAR_CIZI = re.compile(r"\bbyt\w*|\bwc\b|sprchov|pergol|mapa|ubytov|pokoj|nemocnic|dilnu|dilna|nejsme|\bje barierov")
 HISTORIE = re.compile(r"histori|kronik")
 ZS_URL = re.compile(r"/zakladni-skol|/zs(/|-|$)|/zs\b|/druhy-stupen|/prvni-stupen|/zaci|/pro-zaky")
 NA_AKCI = re.compile(r"bezbarierov\w* vstup na akci|vstup na akci")
@@ -61,6 +67,10 @@ def vyhodnot(rec, zs):
             for m in rx.finditer(b):
                 pred = b[max(0, m.start() - 60):m.start()]
                 if NEGACE.search(pred):
+                    continue
+                if PO_ZAPOR.search(b[m.start():m.end() + 40]) or re.search(r"byval\w*\s*$", pred):
+                    continue
+                if vlast == "bezbarierovy" and BEZBAR_CIZI.search(b[max(0, m.start() - 40):m.end() + 40]):
                     continue
                 # sdružená ZŠ a MŠ: buď stránka školky, nebo zmínka o školce těsně u nálezu
                 # a ne v menu (menu ZŠ a MŠ mívá „kroužky“ i „MŠ“ vedle sebe)
