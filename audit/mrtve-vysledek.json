@@ -1,0 +1,746 @@
+{
+ "http://msvranca.cz": [
+  {
+   "varianta": "http://msvranca.cz",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "https://msvranca.cz/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "https://www.msvranca.cz/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "http://www.msvranca.cz/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  }
+ ],
+ "http://www.ctyrlistek-ms.cz": [
+  {
+   "varianta": "http://www.ctyrlistek-ms.cz",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "https://ctyrlistek-ms.cz/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "https://www.ctyrlistek-ms.cz/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "http://ctyrlistek-ms.cz/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  }
+ ],
+ "http://www.detizklicku.cz": [
+  {
+   "varianta": "http://www.detizklicku.cz",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "https://detizklicku.cz/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "https://www.detizklicku.cz/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "http://detizklicku.cz/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  }
+ ],
+ "http://www.ms-markvartovice.eu": [
+  {
+   "varianta": "http://www.ms-markvartovice.eu",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "https://ms-markvartovice.eu/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "https://www.ms-markvartovice.eu/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "http://ms-markvartovice.eu/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  }
+ ],
+ "http://www.ms-pistalkakladno.cz": [
+  {
+   "varianta": "http://www.ms-pistalkakladno.cz",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "https://ms-pistalkakladno.cz/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "https://www.ms-pistalkakladno.cz/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "http://ms-pistalkakladno.cz/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  }
+ ],
+ "http://www.mslesetinska.cz": [
+  {
+   "varianta": "http://www.mslesetinska.cz",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "https://mslesetinska.cz/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "https://www.mslesetinska.cz/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "http://mslesetinska.cz/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  }
+ ],
+ "http://www.mslostice.cz": [
+  {
+   "varianta": "http://www.mslostice.cz",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "https://mslostice.cz/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "https://www.mslostice.cz/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "http://mslostice.cz/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  }
+ ],
+ "http://www.msmoravska.estranky.cz": [
+  {
+   "varianta": "http://www.msmoravska.estranky.cz",
+   "stav": "HTTP Error 404: Not Found"
+  },
+  {
+   "varianta": "https://msmoravska.estranky.cz/",
+   "stav": "HTTP Error 404: Not Found"
+  },
+  {
+   "varianta": "https://www.msmoravska.estranky.cz/",
+   "stav": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "varianta": "http://msmoravska.estranky.cz/",
+   "stav": "HTTP Error 404: Not Found"
+  }
+ ],
+ "http://www.msomska.cz": [
+  {
+   "varianta": "http://www.msomska.cz",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "https://msomska.cz/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "https://www.msomska.cz/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "http://msomska.cz/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  }
+ ],
+ "http://www.msrezkova.cz": [
+  {
+   "varianta": "http://www.msrezkova.cz",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "https://msrezkova.cz/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "https://www.msrezkova.cz/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "http://msrezkova.cz/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  }
+ ],
+ "http://www.mssezdravotnickoupeci.cz": [
+  {
+   "varianta": "http://www.mssezdravotnickoupeci.cz",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "https://mssezdravotnickoupeci.cz/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "https://www.mssezdravotnickoupeci.cz/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "http://mssezdravotnickoupeci.cz/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  }
+ ],
+ "http://www.mssvycarska.eu": [
+  {
+   "varianta": "http://www.mssvycarska.eu",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "https://mssvycarska.eu/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "https://www.mssvycarska.eu/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "http://mssvycarska.eu/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  }
+ ],
+ "http://www.skola-chodova-plana.com": [
+  {
+   "varianta": "http://www.skola-chodova-plana.com",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "https://skola-chodova-plana.com/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "https://www.skola-chodova-plana.com/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "http://skola-chodova-plana.com/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  }
+ ],
+ "https://dobra-skolka.cz": [
+  {
+   "varianta": "https://dobra-skolka.cz",
+   "stav": "<urlopen error [Errno -5] No address associated with hostname>"
+  },
+  {
+   "varianta": "https://www.dobra-skolka.cz/",
+   "stav": 200,
+   "final": "https://www.dobra-skolka.cz/",
+   "titulek": "DOBRÁ Montessori základní škola a mateřská škola s.r.o.",
+   "delka": 1274,
+   "ms": 42
+  }
+ ],
+ "https://im-perfect.cz/detske-skupiny/zbusska-vlcata": [
+  {
+   "varianta": "https://im-perfect.cz/detske-skupiny/zbusska-vlcata",
+   "stav": "HTTP Error 404: Not Found"
+  },
+  {
+   "varianta": "https://www.im-perfect.cz/detske-skupiny/zbusska-vlcata",
+   "stav": "HTTP Error 404: Not Found"
+  },
+  {
+   "varianta": "http://im-perfect.cz/detske-skupiny/zbusska-vlcata",
+   "stav": "HTTP Error 404: Not Found"
+  },
+  {
+   "varianta": "http://www.im-perfect.cz/detske-skupiny/zbusska-vlcata",
+   "stav": "HTTP Error 404: Not Found"
+  }
+ ],
+ "https://knoflicekdubnany.cz": [
+  {
+   "varianta": "https://knoflicekdubnany.cz",
+   "stav": "<urlopen error [Errno -5] No address associated with hostname>"
+  },
+  {
+   "varianta": "https://www.knoflicekdubnany.cz/",
+   "stav": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "varianta": "http://knoflicekdubnany.cz/",
+   "stav": "<urlopen error [Errno -5] No address associated with hostname>"
+  },
+  {
+   "varianta": "http://www.knoflicekdubnany.cz/",
+   "stav": 200,
+   "final": "http://www.knoflicekdubnany.cz/",
+   "titulek": "Centrum pro rodinu Knoflíček, z.s.",
+   "delka": 515,
+   "ms": 14
+  }
+ ],
+ "https://knoflicekdubnany.cz/hlidani-deti/detska-skupina-knoflicky-kyjov": [
+  {
+   "varianta": "https://knoflicekdubnany.cz/hlidani-deti/detska-skupina-knoflicky-kyjov",
+   "stav": "<urlopen error [Errno -5] No address associated with hostname>"
+  },
+  {
+   "varianta": "https://www.knoflicekdubnany.cz/hlidani-deti/detska-skupina-knoflicky-kyjov",
+   "stav": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "varianta": "http://knoflicekdubnany.cz/hlidani-deti/detska-skupina-knoflicky-kyjov",
+   "stav": "<urlopen error [Errno -5] No address associated with hostname>"
+  },
+  {
+   "varianta": "http://www.knoflicekdubnany.cz/hlidani-deti/detska-skupina-knoflicky-kyjov",
+   "stav": 200,
+   "final": "http://www.knoflicekdubnany.cz/hlidani-deti/detska-skupina-knoflicky-kyjov/",
+   "titulek": "Dětská skupina KNOFLÍČKY KYJOV :: Centrum pro rodinu Knoflíček, z.s.",
+   "delka": 748,
+   "ms": 39
+  }
+ ],
+ "https://mcpermonicek.cz/cs/detska-skupina": [
+  {
+   "varianta": "https://mcpermonicek.cz/cs/detska-skupina",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "https://www.mcpermonicek.cz/cs/detska-skupina",
+   "stav": 200,
+   "final": "https://www.mcpermonicek.cz/cs/detska-skupina/",
+   "titulek": "Mateřské centrum Permoníček Jílové u Prahy",
+   "delka": 282,
+   "ms": 10
+  }
+ ],
+ "https://ms-ctyrlistek.strakonice.eu": [
+  {
+   "varianta": "https://ms-ctyrlistek.strakonice.eu",
+   "stav": "<urlopen error [Errno -5] No address associated with hostname>"
+  },
+  {
+   "varianta": "https://www.ms-ctyrlistek.strakonice.eu/",
+   "stav": "HTTP Error 403: Forbidden"
+  },
+  {
+   "varianta": "http://ms-ctyrlistek.strakonice.eu/",
+   "stav": "<urlopen error [Errno -5] No address associated with hostname>"
+  },
+  {
+   "varianta": "http://www.ms-ctyrlistek.strakonice.eu/",
+   "stav": "HTTP Error 403: Forbidden"
+  }
+ ],
+ "https://ms-kratochvilova-prerov.webnode.cz": [
+  {
+   "varianta": "https://ms-kratochvilova-prerov.webnode.cz",
+   "stav": "HTTP Error 404: Not Found"
+  },
+  {
+   "varianta": "https://www.ms-kratochvilova-prerov.webnode.cz/",
+   "stav": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "varianta": "http://ms-kratochvilova-prerov.webnode.cz/",
+   "stav": "HTTP Error 404: Not Found"
+  },
+  {
+   "varianta": "http://www.ms-kratochvilova-prerov.webnode.cz/",
+   "stav": "HTTP Error 404: Not Found"
+  }
+ ],
+ "https://ms-lidicka.strakonice.eu": [
+  {
+   "varianta": "https://ms-lidicka.strakonice.eu",
+   "stav": "<urlopen error [Errno -5] No address associated with hostname>"
+  },
+  {
+   "varianta": "https://www.ms-lidicka.strakonice.eu/",
+   "stav": "HTTP Error 403: Forbidden"
+  },
+  {
+   "varianta": "http://ms-lidicka.strakonice.eu/",
+   "stav": "<urlopen error [Errno -5] No address associated with hostname>"
+  },
+  {
+   "varianta": "http://www.ms-lidicka.strakonice.eu/",
+   "stav": "HTTP Error 403: Forbidden"
+  }
+ ],
+ "https://ms-uparku.strakonice.eu": [
+  {
+   "varianta": "https://ms-uparku.strakonice.eu",
+   "stav": "<urlopen error [Errno -5] No address associated with hostname>"
+  },
+  {
+   "varianta": "https://www.ms-uparku.strakonice.eu/",
+   "stav": "HTTP Error 403: Forbidden"
+  },
+  {
+   "varianta": "http://ms-uparku.strakonice.eu/",
+   "stav": "<urlopen error [Errno -5] No address associated with hostname>"
+  },
+  {
+   "varianta": "http://www.ms-uparku.strakonice.eu/",
+   "stav": "HTTP Error 403: Forbidden"
+  }
+ ],
+ "https://mschvaletice.webnode.cz": [
+  {
+   "varianta": "https://mschvaletice.webnode.cz",
+   "stav": "HTTP Error 404: Not Found"
+  },
+  {
+   "varianta": "https://www.mschvaletice.webnode.cz/",
+   "stav": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "varianta": "http://mschvaletice.webnode.cz/",
+   "stav": "HTTP Error 404: Not Found"
+  },
+  {
+   "varianta": "http://www.mschvaletice.webnode.cz/",
+   "stav": "HTTP Error 404: Not Found"
+  }
+ ],
+ "https://mslomutachova.wixsite.com": [
+  {
+   "varianta": "https://mslomutachova.wixsite.com",
+   "stav": "HTTP Error 404: Not Found"
+  },
+  {
+   "varianta": "https://www.mslomutachova.wixsite.com/",
+   "stav": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
+  },
+  {
+   "varianta": "http://mslomutachova.wixsite.com/",
+   "stav": "HTTP Error 404: Not Found"
+  },
+  {
+   "varianta": "http://www.mslomutachova.wixsite.com/",
+   "stav": "HTTP Error 409: Conflict"
+  }
+ ],
+ "https://mspredmericenj.estranky.cz": [
+  {
+   "varianta": "https://mspredmericenj.estranky.cz",
+   "stav": "HTTP Error 404: Not Found"
+  },
+  {
+   "varianta": "https://www.mspredmericenj.estranky.cz/",
+   "stav": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "varianta": "http://mspredmericenj.estranky.cz/",
+   "stav": "HTTP Error 404: Not Found"
+  },
+  {
+   "varianta": "http://www.mspredmericenj.estranky.cz/",
+   "stav": "HTTP Error 404: Not Found"
+  }
+ ],
+ "https://skola-petrovice.cz": [
+  {
+   "varianta": "https://skola-petrovice.cz",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "https://www.skola-petrovice.cz/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "http://skola-petrovice.cz/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "http://www.skola-petrovice.cz/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  }
+ ],
+ "https://www.cholina.cz": [
+  {
+   "varianta": "https://www.cholina.cz",
+   "stav": "HTTP Error 404: Not Found"
+  },
+  {
+   "varianta": "https://cholina.cz/",
+   "stav": "HTTP Error 404: Not Found"
+  },
+  {
+   "varianta": "http://cholina.cz/",
+   "stav": "HTTP Error 404: Not Found"
+  },
+  {
+   "varianta": "http://www.cholina.cz/",
+   "stav": "HTTP Error 404: Not Found"
+  }
+ ],
+ "https://www.ms-slunicko-pardubice.cz": [
+  {
+   "varianta": "https://www.ms-slunicko-pardubice.cz",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "https://ms-slunicko-pardubice.cz/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "http://ms-slunicko-pardubice.cz/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "varianta": "http://www.ms-slunicko-pardubice.cz/",
+   "stav": "<urlopen error [Errno -2] Name or service not known>"
+  }
+ ],
+ "https://www.mszsnaceste.cz": [
+  {
+   "varianta": "https://www.mszsnaceste.cz",
+   "stav": "HTTP Error 404: Not Found"
+  },
+  {
+   "varianta": "https://mszsnaceste.cz/",
+   "stav": "HTTP Error 404: Not Found"
+  },
+  {
+   "varianta": "http://mszsnaceste.cz/",
+   "stav": "HTTP Error 404: Not Found"
+  },
+  {
+   "varianta": "http://www.mszsnaceste.cz/",
+   "stav": "HTTP Error 404: Not Found"
+  }
+ ],
+ "https://www.zs-ms-stolany.cz": [
+  {
+   "varianta": "https://www.zs-ms-stolany.cz",
+   "stav": "HTTP Error 404: Not Found"
+  },
+  {
+   "varianta": "https://zs-ms-stolany.cz/",
+   "stav": "HTTP Error 404: Not Found"
+  },
+  {
+   "varianta": "http://zs-ms-stolany.cz/",
+   "stav": "HTTP Error 404: Not Found"
+  },
+  {
+   "varianta": "http://www.zs-ms-stolany.cz/",
+   "stav": "HTTP Error 404: Not Found"
+  }
+ ],
+ "https://zsamssloup.cz": [
+  {
+   "varianta": "https://zsamssloup.cz",
+   "stav": "<urlopen error [Errno -5] No address associated with hostname>"
+  },
+  {
+   "varianta": "https://www.zsamssloup.cz/",
+   "stav": 200,
+   "final": "https://www.zsamssloup.cz/",
+   "titulek": "Základní škola a Mateřská škola Sloup v Čechách, příspěvková organizace",
+   "delka": 711,
+   "ms": 8
+  }
+ ],
+ "https://zsslabce.webnode.cz": [
+  {
+   "varianta": "https://zsslabce.webnode.cz",
+   "stav": "HTTP Error 404: Not Found"
+  },
+  {
+   "varianta": "https://www.zsslabce.webnode.cz/",
+   "stav": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "varianta": "http://zsslabce.webnode.cz/",
+   "stav": "HTTP Error 404: Not Found"
+  },
+  {
+   "varianta": "http://www.zsslabce.webnode.cz/",
+   "stav": "HTTP Error 404: Not Found"
+  }
+ ],
+ "https://ms44.plzen-edu.cz": [
+  {
+   "varianta": "https://ms44.plzen-edu.cz",
+   "stav": 200,
+   "final": "https://ms44.plzen-edu.cz",
+   "titulek": "Success!",
+   "delka": 10,
+   "ms": 0
+  },
+  {
+   "varianta": "https://www.ms44.plzen-edu.cz/",
+   "stav": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "varianta": "http://ms44.plzen-edu.cz/",
+   "stav": 200,
+   "final": "https://ms44.plzen-edu.cz/",
+   "titulek": "Success!",
+   "delka": 10,
+   "ms": 0
+  },
+  {
+   "varianta": "http://www.ms44.plzen-edu.cz/",
+   "stav": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  }
+ ],
+ "https://ms55.plzen-edu.cz": [
+  {
+   "varianta": "https://ms55.plzen-edu.cz",
+   "stav": 200,
+   "final": "https://ms55.plzen-edu.cz",
+   "titulek": "Success!",
+   "delka": 10,
+   "ms": 0
+  },
+  {
+   "varianta": "https://www.ms55.plzen-edu.cz/",
+   "stav": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "varianta": "http://ms55.plzen-edu.cz/",
+   "stav": 200,
+   "final": "https://ms55.plzen-edu.cz/",
+   "titulek": "Success!",
+   "delka": 10,
+   "ms": 0
+  },
+  {
+   "varianta": "http://www.ms55.plzen-edu.cz/",
+   "stav": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  }
+ ],
+ "https://mslhota.plzen-edu.cz": [
+  {
+   "varianta": "https://mslhota.plzen-edu.cz",
+   "stav": 200,
+   "final": "https://mslhota.plzen-edu.cz",
+   "titulek": "Access Denied",
+   "delka": 21,
+   "ms": 0
+  },
+  {
+   "varianta": "https://www.mslhota.plzen-edu.cz/",
+   "stav": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "varianta": "http://mslhota.plzen-edu.cz/",
+   "stav": 200,
+   "final": "https://mslhota.plzen-edu.cz/",
+   "titulek": "Access Denied",
+   "delka": 21,
+   "ms": 0
+  },
+  {
+   "varianta": "http://www.mslhota.plzen-edu.cz/",
+   "stav": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  }
+ ],
+ "https://www.zspalkovice.cz": [
+  {
+   "varianta": "https://www.zspalkovice.cz",
+   "stav": 200,
+   "final": "https://www.zspalkovice.cz",
+   "titulek": "Web Obce",
+   "delka": 3,
+   "ms": 0
+  },
+  {
+   "varianta": "https://zspalkovice.cz/",
+   "stav": 200,
+   "final": "https://zspalkovice.cz/",
+   "titulek": "Web Obce",
+   "delka": 3,
+   "ms": 0
+  },
+  {
+   "varianta": "http://zspalkovice.cz/",
+   "stav": 200,
+   "final": "https://zspalkovice.cz/",
+   "titulek": "Web Obce",
+   "delka": 3,
+   "ms": 0
+  },
+  {
+   "varianta": "http://www.zspalkovice.cz/",
+   "stav": 200,
+   "final": "https://www.zspalkovice.cz/",
+   "titulek": "Web Obce",
+   "delka": 3,
+   "ms": 0
+  }
+ ],
+ "http://ctyrlistekliberec.cz": [
+  {
+   "varianta": "http://ctyrlistekliberec.cz",
+   "stav": 200,
+   "final": "http://ctyrlistekliberec.cz",
+   "titulek": "Home",
+   "delka": 1,
+   "ms": 0
+  },
+  {
+   "varianta": "https://ctyrlistekliberec.cz/",
+   "stav": 200,
+   "final": "https://ctyrlistekliberec.cz/",
+   "titulek": "Home",
+   "delka": 1,
+   "ms": 0
+  },
+  {
+   "varianta": "https://www.ctyrlistekliberec.cz/",
+   "stav": 200,
+   "final": "https://www.ctyrlistekliberec.cz/",
+   "titulek": "Home",
+   "delka": 1,
+   "ms": 0
+  },
+  {
+   "varianta": "http://www.ctyrlistekliberec.cz/",
+   "stav": 200,
+   "final": "http://www.ctyrlistekliberec.cz/",
+   "titulek": "Home",
+   "delka": 1,
+   "ms": 0
+  }
+ ],
+ "http://www.skolaradim.cz": [
+  {
+   "varianta": "http://www.skolaradim.cz",
+   "stav": 200,
+   "final": "http://www.skolaradim.cz",
+   "titulek": "Untitled Document",
+   "delka": 11,
+   "ms": 0
+  },
+  {
+   "varianta": "https://skolaradim.cz/",
+   "stav": "<urlopen error timed out>"
+  },
+  {
+   "varianta": "https://www.skolaradim.cz/",
+   "stav": "<urlopen error timed out>"
+  },
+  {
+   "varianta": "http://skolaradim.cz/",
+   "stav": 200,
+   "final": "http://skolaradim.cz/",
+   "titulek": "Untitled Document",
+   "delka": 11,
+   "ms": 0
+  }
+ ]
+}
