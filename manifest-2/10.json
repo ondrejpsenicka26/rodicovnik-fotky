@@ -19,21 +19,6 @@
 "detska-skupina-mrnousek-frydlant-lvicata-ds00693": [
 {
 "alt": "",
-"barva": "#8a795a",
-"dh": "0aa39c9b8e9f1563",
-"h": 675,
-"jistota": 1.0,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAPABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIDAQT/xAAmEAACAQMCBAcAAAAAAAAAAAABAgMABBESEyExQYEFBiIyUcHR/8QAFwEAAwEAAAAAAAAAAAAAAAAAAQIDBP/EABsRAAIBBQAAAAAAAAAAAAAAAAABAhESISJR/9oADAMBAAIRAxEAPwCaQbdzJGsyKAxIBPLr251QqdRLSxPgcSX/ACsluIkZbieNimvBVMA4xzpkRfE4dyNNhPbocB8j67Vnb1KqLqcrXFuDwulPDotFJL5d9Z27pgvwyA4ooY6NYz//2Q==",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://mujmrnousek.cz/ms-mrnousek-ostrava-hrabuvka/",
-"typ": "interier",
-"url": "https://mujmrnousek.cz/wp-content/uploads/2024/05/9215177E-4A4E-45C6-A20C-BE6E514DC8EA.webp",
-"w": 900
-},
-{
-"alt": "",
 "barva": "#766f66",
 "dh": "3e1ca8195c5f8f07",
 "h": 675,
@@ -43,19 +28,6 @@
 "stranka": "https://mujmrnousek.cz/ms-mrnousek-ostrava-hrabuvka/",
 "typ": "interier",
 "url": "https://mujmrnousek.cz/wp-content/uploads/2024/05/AED9198F-9254-45CF-B98E-4180B93B2A0E.webp",
-"w": 900
-},
-{
-"alt": "",
-"barva": "#878882",
-"dh": "91cb6e2b63634b34",
-"h": 675,
-"jistota": 0.999,
-"ms": true,
-"soubor": "3.webp",
-"stranka": "https://mujmrnousek.cz/ms-mrnousek-ostrava-trebovice/",
-"typ": "hygiena",
-"url": "https://mujmrnousek.cz/wp-content/uploads/2024/05/ms-mrnousek-trebovice-prohlidka-11.webp",
 "w": 900
 }
 ],
