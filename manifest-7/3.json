@@ -17,19 +17,6 @@
 },
 {
 "alt": "",
-"barva": "#6d9c5c",
-"dh": "8f07c78b0b6f3133",
-"h": 685,
-"jistota": 0.761,
-"ms": true,
-"soubor": "2.webp",
-"stranka": "https://ms55.plzen.eu",
-"typ": "zahrada",
-"url": "https://ms55.plzen.eu/wp-content/uploads/2018/10/04-10958230_775913169167619_6233535562974828763_o.jpg",
-"w": 1200
-},
-{
-"alt": "",
 "barva": "#5e6344",
 "dh": "395bd958d2caee26",
 "h": 801,
@@ -39,49 +26,6 @@
 "stranka": "https://ms55.plzen.eu",
 "typ": "zahrada",
 "url": "https://ms55.plzen.eu/wp-content/uploads/2022/11/vstup.jpg",
-"w": 1200
-}
-],
-"detska-skupina-libcanka-ds11250": [
-{
-"alt": "",
-"barva": "#b19e8a",
-"dh": "0b06e96124b93b59",
-"h": 747,
-"jistota": 1.0,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAMABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAABQABAv/EACAQAAICAQQDAQAAAAAAAAAAAAECAAMRBBIhMQUGcRP/xAAVAQEBAAAAAAAAAAAAAAAAAAABA//EABkRAAMAAwAAAAAAAAAAAAAAAAABAhESUf/aAAwDAQACEQMRAD8AbPnaUQmuu9iB0yYnCezJx+lBUYGTuzz8xBFsbA5Mzcd3ci7oolPBHX+13U3KNL497KyoOXJU5+CUKstbd3KO7DCP/9k=",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.libcany.cz/zakladni-a-materska-skola-libcany/",
-"typ": "budova",
-"url": "https://www.libcany.cz/wp-content/uploads/2023/02/IMG_0420.jpg",
-"w": 1200
-},
-{
-"alt": "",
-"barva": "#8a8373",
-"dh": "834b0321e4e08083",
-"h": 771,
-"jistota": 0.943,
-"ms": true,
-"soubor": "2.webp",
-"stranka": "https://www.libcany.cz/zakladni-a-materska-skola-libcany/",
-"typ": "les",
-"url": "https://www.libcany.cz/wp-content/uploads/2023/02/IMG_0440-scaled.jpg",
-"w": 1200
-},
-{
-"alt": "",
-"barva": "#9f998a",
-"dh": "63e4e3c006061c10",
-"h": 744,
-"jistota": 1.0,
-"ms": true,
-"soubor": "3.webp",
-"stranka": "https://www.libcany.cz/zakladni-a-materska-skola-libcany/",
-"typ": "budova",
-"url": "https://www.libcany.cz/wp-content/uploads/2023/02/IMG_0433.jpg",
 "w": 1200
 }
 ],

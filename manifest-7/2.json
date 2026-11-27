@@ -71,48 +71,5 @@
 "url": "https://mslhota.plzen.eu/images/mslhota-back.png",
 "w": 1200
 }
-],
-"stredni-skola-sumperk-633001": [
-{
-"alt": "",
-"barva": "#b0a5a0",
-"dh": "6b2e243133334733",
-"h": 695,
-"jistota": 0.998,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2NjIpLCBxdWFsaXR5ID0gNzUK/9sAQwASDA0QDQsSEA4QFBMSFRssHRsYGBs2JykgLEA5REM/OT49R1BmV0dLYU09Pll5WmFpbXJzckVVfYZ8b4VmcHJu/9sAQwETFBQbFxs0HR00bkk+SW5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5u/8AAEQgADAAUAwEiAAIRAQMRAf/EABgAAAMBAQAAAAAAAAAAAAAAAAAEBQID/8QAIRABAQACAQMFAQAAAAAAAAAAAQIAAxEEBSESE0FRwdH/xAAWAQEBAQAAAAAAAAAAAAAAAAACAAH/xAAXEQEBAQEAAAAAAAAAAAAAAAAAEgER/9oADAMBAAIRAxEAPwCjo7z0u7TZquqqTkixHMae4vVyzGqZsPLTyH9xvVERCRJIfAZ1JEeQw1p8xOdWm19z13Q8Kr+eMMa2AJwHk+sMy1L/2Q==",
-"ms": false,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.skolasumperk.cz/areal-skoly",
-"typ": "budova",
-"url": "https://www.skolasumperk.cz/images/albums/391/04.jpg",
-"w": 1200
-},
-{
-"alt": "",
-"barva": "#a59785",
-"dh": "8c425292b27054ca",
-"h": 660,
-"jistota": 1.0,
-"ms": false,
-"soubor": "2.webp",
-"stranka": "https://www.skolasumperk.cz/areal-skoly",
-"typ": "interier",
-"url": "https://www.skolasumperk.cz/images/albums/391/10.jpg",
-"w": 1200
-},
-{
-"alt": "",
-"barva": "#a29c94",
-"dh": "3632343ee6cf1d78",
-"h": 660,
-"jistota": 0.997,
-"ms": false,
-"soubor": "3.webp",
-"stranka": "https://www.skolasumperk.cz/areal-skoly",
-"typ": "interier",
-"url": "https://www.skolasumperk.cz/images/albums/391/07.jpg",
-"w": 1200
-}
 ]
 }

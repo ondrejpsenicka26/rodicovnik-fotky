@@ -50,19 +50,6 @@
 "w": 750
 },
 {
-"alt": "Vstup do stálé expozice Freundenreichův sklep",
-"barva": "#a39a8c",
-"dh": "b1358d8c63636361",
-"h": 1000,
-"jistota": 0.603,
-"ms": false,
-"soubor": "2.webp",
-"stranka": "https://www.hustopece.cz/volnocasove-aktivity/mestske-muzeum-a-galerie-1",
-"typ": "interier",
-"url": "https://www.hustopece.cz/file/96747/12.jpg",
-"w": 750
-},
-{
 "alt": "",
 "barva": "#828179",
 "dh": "91cbead3c14a20c6",
@@ -73,19 +60,6 @@
 "stranka": "https://www.hustopece.cz/materska-skola-pastelka?menu=true",
 "typ": "zahrada",
 "url": "https://www.hustopece.cz/file/83943/img-9616.jpg",
-"w": 750
-},
-{
-"alt": "Historická fotografie",
-"barva": "#919288",
-"dh": "f0f0d2b058cee6cc",
-"h": 1003,
-"jistota": 0.917,
-"ms": false,
-"soubor": "4.webp",
-"stranka": "https://www.hustopece.cz/volnocasove-aktivity/mestske-muzeum-a-galerie-1",
-"typ": "budova",
-"url": "https://www.hustopece.cz/file/10506/mestske-muzeum-a-galerie.jpg",
 "w": 750
 }
 ]
