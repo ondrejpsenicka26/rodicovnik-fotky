@@ -1,0 +1,726 @@
+{
+"http://ms.ohnic.cz": {
+"jen_ms": false,
+"slug": "materska-skola-ohnic-568195"
+},
+"http://msnavojna.cz": {
+"jen_ms": false,
+"slug": "materska-skola-navojna-605902"
+},
+"http://www.materskeskolky.cz/gorkeho": {
+"jen_ms": false,
+"slug": "materska-skola-kromeriz-609142"
+},
+"http://www.msvechnov.cz": {
+"jen_ms": false,
+"slug": "materska-skola-vechnov-615495"
+},
+"https://aktivnezivotem.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-aktivacek-zlin-ds00169"
+},
+"https://amelie-centrum.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-pohadkov-ds01481"
+},
+"https://anthroposinos.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-anthropos-ds10952"
+},
+"https://brezanyii.cz/materska-skola": {
+"jen_ms": false,
+"slug": "materska-skola-brezany-ii-512465"
+},
+"https://chroboly.cz/materska-skola-4": {
+"jen_ms": false,
+"slug": "materska-skola-chroboly-534495"
+},
+"https://detskaskupinabublinka.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-bublinka-i-ds01902"
+},
+"https://dolnikalna.cz/zakladni-skola": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-dolni-kalna-587963"
+},
+"https://domasovusternberka.cz/materska-skola/os-1001": {
+"jen_ms": false,
+"slug": "materska-skola-domasov-u-sternberka-627400"
+},
+"https://dragon-kindergartens.com/": {
+"jen_ms": false,
+"slug": "detska-skupina-mali-dracci-ds01305"
+},
+"https://ebrana.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-ebrana-ds01191"
+},
+"https://felbianek.cz/skolka/pro-predskolaky": {
+"jen_ms": false,
+"slug": "lms-felbianek-140799"
+},
+"https://hosteradky-resov.cz/materska-skola/os-1006": {
+"jen_ms": false,
+"slug": "materska-skola-hosteradky-resov-613905"
+},
+"https://hustopece.cz/materska-skola-pastelka": {
+"jen_ms": false,
+"slug": "materska-skola-hustopece-604591"
+},
+"https://hvezdnedeti.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-hvezdne-deti-i-ds11004"
+},
+"https://itveskole.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-mlynek-ds02121"
+},
+"https://klub-inspirace.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-pro-sirokou-verejnost-krokodylek-ds01055"
+},
+"https://klubickozabavy.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-smisci-ds00515"
+},
+"https://krnov.cz/materske-skoly/d-35550": {
+"jen_ms": false,
+"slug": "materska-skola-ctyrlistek-621088"
+},
+"https://kuliskuvsvet.cz/": {
+"jen_ms": false,
+"slug": "skolicka-kulisek-detska-skupina-ds01432"
+},
+"https://lmslechuvka.cz": {
+"jen_ms": false,
+"slug": "lesni-materska-skola-lechuvka-000768"
+},
+"https://malhostovice.eu/materska-skola-4": {
+"jen_ms": false,
+"slug": "materska-skola-malhostovice-603284"
+},
+"https://malysvet.eu/": {
+"jen_ms": false,
+"slug": "detska-skupina-maly-svet-ds01322"
+},
+"https://mesto-lipnik.cz/zakladni-skola-a-materska-skola-loucka/os-1017": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-loucka-631270"
+},
+"https://meziskolska.cz": {
+"jen_ms": false,
+"slug": "materska-skola-meziskolska-502267"
+},
+"https://miniskolkajaja.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-kotvicka-ds10236"
+},
+"https://moaza.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-moaza-ds02086"
+},
+"https://mohelnice.cz/materska-skola-mohelnice-na-zamecku-10/os-8738": {
+"jen_ms": false,
+"slug": "materska-skola-mohelnice-632659"
+},
+"https://morberoun.cz/materska-skola-moravsky-beroun-p-o/os-5925": {
+"jen_ms": false,
+"slug": "materska-skola-moravsky-beroun-620634"
+},
+"https://mourinov.cz/skolka-mourinov": {
+"jen_ms": false,
+"slug": "materska-skola-mourinov-057393"
+},
+"https://ms-pouzdrany.cz": {
+"jen_ms": false,
+"slug": "materska-skola-pouzdrany-604795"
+},
+"https://ms-ruprechtov.cz": {
+"jen_ms": false,
+"slug": "materska-skola-ruprechtov-613646"
+},
+"https://ms-studnice.cz": {
+"jen_ms": false,
+"slug": "materska-skola-studnice-613701"
+},
+"https://ms.hluboka.cz": {
+"jen_ms": false,
+"slug": "materska-skola-hluboka-nad-vltavou-000182"
+},
+"https://ms.hostice-heroltice.cz": {
+"jen_ms": false,
+"slug": "materska-skola-hostice-heroltice-613301"
+},
+"https://ms.kestrany-pisecko.cz": {
+"jen_ms": false,
+"slug": "materska-skola-kestrany-053300"
+},
+"https://ms.obecbykovice.cz": {
+"jen_ms": false,
+"slug": "materska-skola-bykovice-600641"
+},
+"https://ms.zilina-obec.cz": {
+"jen_ms": false,
+"slug": "materska-skola-zilina-511321"
+},
+"https://ms44.plzen.eu": {
+"jen_ms": false,
+"slug": "44-materska-skola-plzen-543460"
+},
+"https://ms49.plzen.eu": {
+"jen_ms": false,
+"slug": "49-materska-skola-plzen-546795"
+},
+"https://ms55.plzen.eu": {
+"jen_ms": false,
+"slug": "55-materska-skola-plzen-543729"
+},
+"https://mscihelni.malomerice.cz": {
+"jen_ms": false,
+"slug": "materska-skola-brno-601311"
+},
+"https://msdubnany.cz": {
+"jen_ms": false,
+"slug": "materska-skola-i-606879"
+},
+"https://msduchcovhusova.cz": {
+"jen_ms": false,
+"slug": "materska-skola-duchcov-568004"
+},
+"https://mshanackapv.cz": {
+"jen_ms": false,
+"slug": "materska-skola-prostejov-610442"
+},
+"https://mshradiskova.cz": {
+"jen_ms": false,
+"slug": "materska-skola-hradiskova-590123"
+},
+"https://msjarni4.cz": {
+"jen_ms": false,
+"slug": "materska-skola-jarni-613719"
+},
+"https://mskrasensko.cz": {
+"jen_ms": false,
+"slug": "materska-skola-krasensko-045391"
+},
+"https://mslasenice.cz": {
+"jen_ms": false,
+"slug": "materska-skola-lasenice-532409"
+},
+"https://mslhota.plzen.eu": {
+"jen_ms": false,
+"slug": "materska-skola-plzen-lhota-088720"
+},
+"https://msludslavice.cz": {
+"jen_ms": false,
+"slug": "materska-skola-ludslavice-609363"
+},
+"https://msmcely.cz": {
+"jen_ms": false,
+"slug": "materska-skola-mcely-515148"
+},
+"https://msmilonice.cz": {
+"jen_ms": false,
+"slug": "materska-skola-milonice-613549"
+},
+"https://msmzizkov.cz": {
+"jen_ms": false,
+"slug": "materska-skola-moravsky-zizkov-604701"
+},
+"https://msokrisky.cz": {
+"jen_ms": false,
+"slug": "materska-skola-okrisky-611490"
+},
+"https://mspaseka.cz": {
+"jen_ms": false,
+"slug": "materska-skola-paseka-627264"
+},
+"https://msproskovo.cz": {
+"jen_ms": false,
+"slug": "materska-skola-brno-602741"
+},
+"https://msradslavice.cz": {
+"jen_ms": false,
+"slug": "materska-skola-radslavice-91-613875"
+},
+"https://msrepice.cz": {
+"jen_ms": false,
+"slug": "materska-skola-repice-050463"
+},
+"https://msruda.cz": {
+"jen_ms": false,
+"slug": "materska-skola-ruda-nad-moravou-632861"
+},
+"https://msrudna.cz": {
+"jen_ms": false,
+"slug": "materska-skola-rudna-516896"
+},
+"https://msslunecna.vmyto.cz": {
+"jen_ms": false,
+"slug": "materska-skola-slunecna-590417"
+},
+"https://mssokolovska-tabor.cz": {
+"jen_ms": false,
+"slug": "materska-skola-tabor-535793"
+},
+"https://mstasov.cz": {
+"jen_ms": false,
+"slug": "materska-skola-tasov-125-606984"
+},
+"https://msvelesin.cz": {
+"jen_ms": false,
+"slug": "materska-skola-ve-velesine-075425"
+},
+"https://msviska.cz": {
+"jen_ms": false,
+"slug": "materska-skola-viska-580284"
+},
+"https://msvostelcice.cz": {
+"jen_ms": false,
+"slug": "materska-skola-vostelcice-590093"
+},
+"https://msvzahrade.cz": {
+"jen_ms": false,
+"slug": "materska-skola-v-zahrade-564670"
+},
+"https://mszar.cz": {
+"jen_ms": false,
+"slug": "materska-skola-zar-530708"
+},
+"https://nasjesenik.cz/univerzalni-objekty/102-materska-skola-karla-capka": {
+"jen_ms": false,
+"slug": "materska-skola-karla-capka-jesenik-633370"
+},
+"https://novybydzov.cz/materska-skola-novy-bydzov-f-palackeho-1241/os-1053": {
+"jen_ms": false,
+"slug": "materska-skola-novy-bydzov-581256"
+},
+"https://obec-sabina.cz/materska-skola-sabina": {
+"jen_ms": false,
+"slug": "materska-skola-sabina-545667"
+},
+"https://obecborotice.cz/materska-skola": {
+"jen_ms": false,
+"slug": "materska-skola-borotice-000018"
+},
+"https://skola-huntirov.cz": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-huntirov-563151"
+},
+"https://skola-mostkovice.cz": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-mostkovice-610426"
+},
+"https://skola-rasosky.cz": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-rasosky-583852"
+},
+"https://skolabrzkov.cz": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-brzkov-608901"
+},
+"https://skolahlavnice.cz": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-hlavnice-024410"
+},
+"https://skolahorsice.cz": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-horsice-544113"
+},
+"https://skolaorlicky.cz": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-orlicky-589605"
+},
+"https://skolasruby.cz": {
+"jen_ms": true,
+"slug": "integrovana-zs-a-ms-589672"
+},
+"https://skolastaremestopl.cz": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-stare-mesto-pod-landstejnem-532557"
+},
+"https://skolasumperk.cz": {
+"jen_ms": false,
+"slug": "stredni-skola-sumperk-633001"
+},
+"https://skolka.drhovy.cz": {
+"jen_ms": false,
+"slug": "materska-skola-drhovy-087472"
+},
+"https://skolka.zadverice-rakova.cz": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-zadverice-rakova-606232"
+},
+"https://skolkabarborka.cz": {
+"jen_ms": false,
+"slug": "barborka-materska-skola-060990"
+},
+"https://skolkadobev.cz": {
+"jen_ms": false,
+"slug": "materska-skola-dobev-053296"
+},
+"https://skolkakolovratek.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-kolovratek-pro-deti-a-rodice-ds00989"
+},
+"https://skolkakostelecncl.cz": {
+"jen_ms": false,
+"slug": "materska-skola-kostelec-nad-cernymi-lesy-663921"
+},
+"https://skolkaprisimasy.cz": {
+"jen_ms": false,
+"slug": "materska-skola-prisimasy-512414"
+},
+"https://skolkazirafka.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-jesle-zirafka-jundrov-ds00615"
+},
+"https://slavonov.cz/materska-skola": {
+"jen_ms": false,
+"slug": "materska-skola-slavonov-584140"
+},
+"https://smrzovka.cz/materska-skola-smrzovka": {
+"jen_ms": false,
+"slug": "materska-skola-smrzovka-563444"
+},
+"https://sokolov.cz/materska-skola-sokolov-karla-havlicka-borovskeho-1527/os-1076": {
+"jen_ms": false,
+"slug": "materska-skola-sokolov-545730"
+},
+"https://svobodnaskolaprerov.cz": {
+"jen_ms": true,
+"slug": "svobodna-skola-prerov-zs-a-lesni-ms-005298"
+},
+"https://tatobity.cz/skola": {
+"jen_ms": true,
+"slug": "masarykova-zs-a-ms-586347"
+},
+"https://www.ds-slovicko.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-skolicka-slovicko-ds02151"
+},
+"https://www.dskralupy.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-vazka-ds10683"
+},
+"https://www.dsuzajicku.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-u-zajicku-ds00686"
+},
+"https://www.dubenka-osek.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-dubenka-ds11354"
+},
+"https://www.euric.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-euric-ds00461"
+},
+"https://www.habrina.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-habrinek-ds01428"
+},
+"https://www.kondrac.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-kondracky-hlidacek-ds00168"
+},
+"https://www.kruceksvitavy.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-krucek-ds01154"
+},
+"https://www.ledvice.cz/materska-skola-ledvice/os-1007": {
+"jen_ms": false,
+"slug": "materska-skola-ledvice-568152"
+},
+"https://www.libcany.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-libcanka-ds11250"
+},
+"https://www.mamila.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-mamilacek-ds00841"
+},
+"https://www.mcduha.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-v-mc-duha-ds00325"
+},
+"https://www.meopta.com/cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-meopta-ds02033"
+},
+"https://www.modlanskarolnicka.cz": {
+"jen_ms": false,
+"slug": "materska-skola-modlanska-rolnicka-568161"
+},
+"https://www.montessorislavicek.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-slavicek-ds02079"
+},
+"https://www.ms-ctyrlistek.strakonice.eu": {
+"jen_ms": false,
+"slug": "materska-skola-ctyrlistek-164809"
+},
+"https://www.ms-lidicka.strakonice.eu": {
+"jen_ms": false,
+"slug": "materska-skola-strakonice-534924"
+},
+"https://www.ms-uparku.strakonice.eu": {
+"jen_ms": false,
+"slug": "materska-skola-u-parku-534941"
+},
+"https://www.mscervenarecice.cz": {
+"jen_ms": false,
+"slug": "materska-skola-cervena-recice-306-533553"
+},
+"https://www.mskopecek.cz": {
+"jen_ms": false,
+"slug": "materska-skola-vsetin-132121"
+},
+"https://www.msmalcin.cz": {
+"jen_ms": false,
+"slug": "materska-skola-malcin-68-000320"
+},
+"https://www.msnevcehle.cz": {
+"jen_ms": false,
+"slug": "materska-skola-nevcehle-608332"
+},
+"https://www.mssvetlans.cz/cs": {
+"jen_ms": false,
+"slug": "materska-skola-svetla-nad-sazavou-580454"
+},
+"https://www.msterezinskalovosice.cz": {
+"jen_ms": false,
+"slug": "materska-skola-terezinska-ul-lovosice-565579"
+},
+"https://www.mstrmice.cz": {
+"jen_ms": false,
+"slug": "materska-skola-trmice-569124"
+},
+"https://www.mumini.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-mumini-ds02320"
+},
+"https://www.nemocnicehavirov.cz/": {
+"jen_ms": false,
+"slug": "havirovske-slunicko-detska-skupina-ds01666"
+},
+"https://www.nisovice.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-nisovacek-ds11143"
+},
+"https://www.obec-hrusovany.cz/materska-skola/uredni-deska": {
+"jen_ms": false,
+"slug": "materska-skola-hrusovany-15-562341"
+},
+"https://www.obecjosefov.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-josefka-ds10921"
+},
+"https://www.obeczablati.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-zablatacek-ds11021"
+},
+"https://www.osatka.eu/": {
+"jen_ms": false,
+"slug": "detska-skupina-osatka-ds00334"
+},
+"https://www.petaja.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-petaja-ds10326"
+},
+"https://www.pohadkamezisvety.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-pohadka-ds01708"
+},
+"https://www.povrly.cz/materska-skola-pri-zs-povrly": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-povrly-568853"
+},
+"https://www.radostnarodina.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-klicek-k-radosti-ds00549"
+},
+"https://www.rancirov.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-rancik-ds11019"
+},
+"https://www.sedlejov.cz/materska-skola": {
+"jen_ms": false,
+"slug": "ms-sedlejov-096439"
+},
+"https://www.skola-dobronin.cz": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-dobronin-019855"
+},
+"https://www.skolabystrice.cz/uvod": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-bystrice-pod-lopenikem-612356"
+},
+"https://www.skolka-klubicko.cz": {
+"jen_ms": false,
+"slug": "ms-klubicko-tlumacov-500636"
+},
+"https://www.skolkabenatky.cz": {
+"jen_ms": false,
+"slug": "materska-skola-vsetin-042389"
+},
+"https://www.skolkamodrice.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-mrnata-ds11067"
+},
+"https://www.skolkanadvorku.cz/": {
+"jen_ms": false,
+"slug": "skolka-na-dvorku-detska-skupina-ds00156"
+},
+"https://www.slunickokarez.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-slunicko-ds01433"
+},
+"https://www.suchaloz.cz/zs-a-ms-sucha-loz": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-sucha-loz-612950"
+},
+"https://www.trebusice.cz/ms/index.php?oid=13841805": {
+"jen_ms": false,
+"slug": "materska-skola-duha-013860"
+},
+"https://www.tulanek.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-tulanek-zabicky-ds11272"
+},
+"https://www.uzlik.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-uzlik-ds01513"
+},
+"https://www.wesmile.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-wesmile-ceskovice-ds02361"
+},
+"https://www.zdravaskolicka.eu/": {
+"jen_ms": false,
+"slug": "detska-skupina-zdrava-skolicka-ds00760"
+},
+"https://www.zsamshrivinuvujezd.cz": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-hrivinuv-ujezd-606208"
+},
+"https://www.zsamsmalec.cz": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-malec-580276"
+},
+"https://www.zsborsice.eu/cs": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-borsice-u-blatnice-612909"
+},
+"https://www.zsdolnimesto.cz": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-dolni-mesto-580071"
+},
+"https://www.zslipnicens.cz/materska-skola": {
+"jen_ms": true,
+"slug": "zakladni-skola-lipnice-nad-sazavou-000647"
+},
+"https://www.zsmslibouchec.eu": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-libouchec-568802"
+},
+"https://www.zsmsstoky.cz": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-stoky-012292"
+},
+"https://www.zsmstisa.cz": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-tisa-568926"
+},
+"https://www.zsploskovice.cz": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-ploskovice-565633"
+},
+"https://www.zspuklice.cz": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-puklice-608383"
+},
+"https://zelvickalitomerice.cz/": {
+"jen_ms": false,
+"slug": "detska-skupina-zelvicka-ds00653"
+},
+"https://zs-kamenna.cz": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-kamenna-005652"
+},
+"https://zsamskluky.cz": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-kluky-053318"
+},
+"https://zsamskolsov.cz": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-kolsov-632977"
+},
+"https://zsbosovice.cz": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-bosovice-613948"
+},
+"https://zsdubnice.cz": {
+"jen_ms": true,
+"slug": "zs-a-ms-dubnice-560267"
+},
+"https://zshornibradlo.cz": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-horni-bradlo-582040"
+},
+"https://zshrusky.cz": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-hrusky-613379"
+},
+"https://zshuzova.cz": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-huzova-620260"
+},
+"https://zskorenov.cz": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-korenov-563401"
+},
+"https://zsmezibori.cz": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-mezibori-040450"
+},
+"https://zsms-javornik.cz": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-javornik-587317"
+},
+"https://zsmsbrezuvky.cz": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-brezuvky-605376"
+},
+"https://zsmslipoltice.cz": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-lipoltice-584531"
+},
+"https://zsmsmrakotin.cz": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-mrakotin-014970"
+},
+"https://zsopocnice.cz": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-opocnice-515237"
+},
+"https://zsstod.cz": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-stod-544369"
+},
+"https://zstavikovice.cz": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-tavikovice-012085"
+},
+"https://zsteplicenm.cz": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-teplice-nad-metuji-584263"
+},
+"https://zszarosice.cz": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-zarosice-607646"
+},
+"https://zszavlekov.cz": {
+"jen_ms": true,
+"slug": "zakladni-skola-a-materska-skola-zavlekov-542901"
+}
+}
