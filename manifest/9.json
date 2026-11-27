@@ -1,21 +1,4 @@
 {
-"jubilejni-masarykova-zs-a-ms-609991": [
-{
-"alt": "",
-"barva": "#867761",
-"dh": "0b0e3636d74b9d8c",
-"h": 801,
-"jistota": 1.0,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAANABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAwABAv/EACQQAAICAQMCBwAAAAAAAAAAAAECAxEABBIhMZEFFCJBQnGh/8QAFgEBAQEAAAAAAAAAAAAAAAAAAwEC/8QAHBEAAgEFAQAAAAAAAAAAAAAAABEBAhIhQVFh/9oADAMBAAIRAxEAPwAtPIRuBlWOmCgN8sZZXMe9pgDyPSooffOHowNS7bgNqmqPP7m+JyCGUFVFtV2B07YEV6QtjzASNCwJmnj3X7muMs68hDMqyKDGGUHavQd8s0/CKOn/2Q==",
-"ms": true,
-"nahled": "2-nahled.webp",
-"soubor": "2.webp",
-"stranka": "https://zsdrahany.cz/?page_id=3988",
-"typ": "interier",
-"url": "https://zsdrahany.cz/wp-content/uploads/2025/09/IMG_0820-scaled.jpg",
-"w": 1200
-}
-],
 "lesni-materska-skola-palava-008408": [
 {
 "alt": "og",
@@ -675,19 +658,6 @@
 "typ": "zahrada",
 "url": "https://www.specvdf.cz/images/gallery/exteriery/arboretum.jpg",
 "w": 1000
-},
-{
-"alt": "",
-"barva": "#677882",
-"dh": "b2a6262b0e0e4af6",
-"h": 750,
-"jistota": 1.0,
-"ms": true,
-"soubor": "4.webp",
-"stranka": "https://www.specvdf.cz/cz/nase-skola/fotogalerie/",
-"typ": "budova",
-"url": "https://www.specvdf.cz/images/gallery/exteriery/ext.budova.jpg",
-"w": 1000
 }
 ],
 "zakladni-skola-a-materska-skola-detrichov-nad-bystrici-620162": [
@@ -941,36 +911,6 @@
 "typ": "budova",
 "url": "https://www.zspisek.cz/system/files/styles/box_800_x_600/private/obrazky/480683608_1158968819411533_3617009581165867937_n.jpg.webp?itok=5SBJXiey",
 "w": 800
-}
-],
-"zakladni-skola-a-materska-skola-prosetin-582261": [
-{
-"alt": "",
-"barva": "#656f7d",
-"dh": "b34c06161630171f",
-"h": 797,
-"jistota": 0.995,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2NjIpLCBxdWFsaXR5ID0gNzUK/9sAQwASDA0QDQsSEA4QFBMSFRssHRsYGBs2JykgLEA5REM/OT49R1BmV0dLYU09Pll5WmFpbXJzckVVfYZ8b4VmcHJu/9sAQwETFBQbFxs0HR00bkk+SW5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5u/8AAEQgADQAUAwEiAAIRAQMRAf/EABgAAAMBAQAAAAAAAAAAAAAAAAADBAIF/8QAIhAAAQMEAAcAAAAAAAAAAAAAAQACAwQREiEFExQxQVGB/8QAFQEBAQAAAAAAAAAAAAAAAAAAAgP/xAAYEQADAQEAAAAAAAAAAAAAAAAAAhNREv/aAAwDAQACEQMRAD8A53DoOqawSHF5vfSpqqSmp4JJOYXGMbaBtMijDQMdfFojBuk6NoeFwjZBE8Eg+faE8yvB7lCdWJyU/9k=",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.zsmsprosetin.cz/",
-"typ": "budova",
-"url": "https://www.zsmsprosetin.cz/data/headerfooter/header_images/dsc0222.jpg",
-"w": 1200
-},
-{
-"alt": "",
-"barva": "#6a717c",
-"dh": "684e061616341307",
-"h": 480,
-"jistota": 0.998,
-"ms": true,
-"soubor": "2.webp",
-"stranka": "https://www.zsmsprosetin.cz/",
-"typ": "budova",
-"url": "https://www.zsmsprosetin.cz/data/headerfooter/header_images/slide-2-3.jpg",
-"w": 890
 }
 ],
 "zakladni-skola-a-materska-skola-tetin-014406": [

@@ -2,21 +2,6 @@
 "masarykova-jubilejni-zakladni-skola-a-ms-610019": [
 {
 "alt": "",
-"barva": "#45433e",
-"dh": "ccce8c13496d2530",
-"h": 525,
-"jistota": 1.0,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAJABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAQFAf/EACEQAAIBAwMFAAAAAAAAAAAAAAECAAMRFBJBcRMhMTSS/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQAC/8QAFhEBAQEAAAAAAAAAAAAAAAAAABES/9oADAMBAAIRAxEAPwCLkFhc1XO9g3ib1m2ep9GLn1W4iqzNKnkunbUTy0JPhDSj/9k=",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.zshornistepanov.cz/",
-"typ": "budova",
-"url": "https://www.zshornistepanov.cz/data/obrazky/carousel/01.jpg",
-"w": 1200
-},
-{
-"alt": "",
 "barva": "#473016",
 "dh": "70e06575d1838f07",
 "h": 525,
@@ -30,21 +15,6 @@
 }
 ],
 "masarykova-jubilejni-zs-a-ms-580837": [
-{
-"alt": "Fotografování tříd",
-"barva": "#727f8d",
-"dh": "060045f4d6d84080",
-"h": 807,
-"jistota": 1.0,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD//gA8Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gMTAwCv/bAEMAEgwNEA0LEhAOEBQTEhUbLB0bGBgbNicpICxAOURDPzk+PUdQZldHS2FNPT5ZeVphaW1yc3JFVX2GfG+FZnBybv/bAEMBExQUGxcbNB0dNG5JPklubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubv/AABEIAA0AFAMBIgACEQEDEQH/xAAYAAADAQEAAAAAAAAAAAAAAAAABAUBAv/EACIQAAICAQQBBQAAAAAAAAAAAAECAAMRBBIhMSIjYYGRof/EABUBAQEAAAAAAAAAAAAAAAAAAAEC/8QAHREAAQMFAQAAAAAAAAAAAAAAAAECEQMEEhMhYf/aAAwDAQACEQMRAD8A01FCBjJ+Z0rEA+kSB2N0mO7m3abbT7lhk/kYorWxj5W5HeXzmU65dPFISm2Clfe67DpdOGRkDHfyQYRU6ZOO/uEN3o4If//Z",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.zscernilov.cz/udalost/fotografovani-trid",
-"typ": "budova",
-"url": "https://www.zscernilov.cz/www/custom/zscernilov.cz/images/default.jpg",
-"w": 1200
-},
 {
 "alt": "nová galerie",
 "barva": "#6b6d56",
@@ -937,23 +907,6 @@
 "w": 721
 }
 ],
-"ms-specialni-zs-a-prs-690574": [
-{
-"alt": "",
-"barva": "#818189",
-"dh": "2c3c2c2e3eebce1e",
-"h": 667,
-"jistota": 0.993,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2NjIpLCBxdWFsaXR5ID0gOTAK/9sAQwASDA0QDQsSEA4QFBMSFRssHRsYGBs2JykgLEA5REM/OT49R1BmV0dLYU09Pll5WmFpbXJzckVVfYZ8b4VmcHJu/9sAQwETFBQbFxs0HR00bkk+SW5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5u/8AAEQgADQAUAwEiAAIRAQMRAf/EABcAAAMBAAAAAAAAAAAAAAAAAAADBAX/xAAmEAACAQMCBAcAAAAAAAAAAAABAgMABBEFEgYVIaEiMkFCQ5Hh/8QAFgEBAQEAAAAAAAAAAAAAAAAAAgAB/8QAFxEBAQEBAAAAAAAAAAAAAAAAAAERIf/aAAwDAQACEQMRAD8A1NEnkFg6mQzyebbnopPtJ7mpNdmlECuJlMiKSyowwMHI6UrkZuGQPdSbVGNoBwe9Iu+HI1JImwAMYCftKMnFVvr9xCrKxUeLIG4HGevrRWLyWM/K31RVlLY//9k=",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.specialnihk.cz/jidelna-2/",
-"typ": "budova",
-"url": "https://www.specialnihk.cz/wp-content/uploads/2024/03/Jidelna.jpg",
-"w": 1000
-}
-],
 "planetka-montessori-materska-skola-014262": [
 {
 "alt": "",
@@ -995,36 +948,6 @@
 "typ": "interier",
 "url": "https://www.skolaplaneta.cz/wp-content/uploads/2026/04/Prostory-skolka_IMG_3667_OPTM.jpg",
 "w": 1200
-}
-],
-"podkrusnohorska-svobodna-zs-a-ms-111942": [
-{
-"alt": "",
-"barva": "#b89e9e",
-"dh": "7373729e9b060330",
-"h": 801,
-"jistota": 0.942,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAANABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAQFBv/EACQQAAICAQIFBQAAAAAAAAAAAAECAxEABAUSFCFBYRWBkbHR/8QAFgEBAQEAAAAAAAAAAAAAAAAAAgED/8QAFhEAAwAAAAAAAAAAAAAAAAAAAAER/9oADAMBAAIRAxEAPwCzp940sycrG9SLHdECh2+8UbdBppJVdmntSaj617nEtvYwRI6EAsaqr+cpQ7o4sSRRsPArI6zVRE/13TsesM6+Co/cM0CuHUNwAX2ww0VP/9k=",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.zemeskola.cz/prostor-zemeskoly/",
-"typ": "budova",
-"url": "https://www.zemeskola.cz/wp-content/uploads/2024/10/8101707.png",
-"w": 1200
-},
-{
-"alt": "og",
-"barva": "#bd9f81",
-"dh": "c1c0d0d0c20e3089",
-"h": 684,
-"jistota": 0.825,
-"ms": true,
-"soubor": "2.webp",
-"stranka": "https://www.zemeskola.cz/prostor-zemeskoly/",
-"typ": "budova",
-"url": "http://www.zemeskola.cz/wp-content/uploads/2024/10/nggallery_import/8100954.png",
-"w": 1024
 }
 ],
 "ss-zs-a-ms-monty-school-035944": [
@@ -1111,23 +1034,6 @@
 "typ": "budova",
 "url": "https://www.zsdlouhymost.cz/data/headerfooter/header_images/img-20210606-wa0002-b.jpg",
 "w": 988
-}
-],
-"zakladni-skola-a-materska-skola-hanusovice-005814": [
-{
-"alt": "Virtuální prohlídka",
-"barva": "#8d926b",
-"dh": "a7410c0f0edacf3e",
-"h": 675,
-"jistota": 0.999,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAPABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMFBv/EACQQAAIBAwMDBQAAAAAAAAAAAAECAwAEERIhUQUTkUFCYXFy/8QAFgEBAQEAAAAAAAAAAAAAAAAAAgAE/8QAGREAAwADAAAAAAAAAAAAAAAAAAERAgMU/9oADAMBAAIRAxEAPwBll1aa8IVYxCcjUynO2fTg1Ymlmt20ZWZOJBv5FZiF5FHcixEA25PP0KZP1GeRizzOxPwFHgVne120lEixJeW5bJjfcewAiis8tw4GBpx+RRS6GCYn/9k=",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.zshanusovice.cz/",
-"typ": "budova",
-"url": "https://www.zshanusovice.cz/image.php?oid=12825589&nid=21756",
-"w": 898
 }
 ],
 "zakladni-skola-a-materska-skola-ostrov-u-macochy-100793": [
@@ -1251,19 +1157,6 @@
 "stranka": "https://www.zsmiru.cz/",
 "typ": "budova",
 "url": "https://zsmiru.cz/wp-content/uploads/2025/11/IMG_4338-scaled.jpg",
-"w": 1200
-},
-{
-"alt": "",
-"barva": "#918264",
-"dh": "63666472630c2e66",
-"h": 900,
-"jistota": 1.0,
-"ms": true,
-"soubor": "2.webp",
-"stranka": "https://www.zsmiru.cz/",
-"typ": "interier",
-"url": "https://zsmiru.cz/wp-content/uploads/2025/11/IMG_2336-scaled.jpg",
 "w": 1200
 },
 {

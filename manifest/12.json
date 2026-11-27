@@ -1,51 +1,4 @@
 {
-"masarykova-zakladni-skola-a-ms-602326": [
-{
-"alt": "Zemědělská 29",
-"barva": "#626462",
-"dh": "5e1d3a3c7d7b4b3d",
-"h": 1200,
-"jistota": 0.993,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD//gA8Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gMTAwCv/bAEMAEgwNEA0LEhAOEBQTEhUbLB0bGBgbNicpICxAOURDPzk+PUdQZldHS2FNPT5ZeVphaW1yc3JFVX2GfG+FZnBybv/bAEMBExQUGxcbNB0dNG5JPklubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubv/AABEIABsAFAMBIgACEQEDEQH/xAAYAAADAQEAAAAAAAAAAAAAAAAAAwQGAv/EACkQAAIABAQFBAMAAAAAAAAAAAECAAMEERITITEFFCJBYQYyUZFxgbH/xAAVAQEBAAAAAAAAAAAAAAAAAAABAP/EABcRAQEBAQAAAAAAAAAAAAAAAAABESH/2gAMAwEAAhEDEQA/ANHS1mZIHLsiCXoyu38J3EZ31Dxaa9SZRylUAdSNfGLRzT19GKMcxMngug1C32Fvrt+IzlUyYrqSSdhbSKhS1SoIAAFh2giuh4jIpKfKFOJnUSWbfX9wQZFjt6+Vy0pZtGk4tKFyGC4fFolnGQ85HyESWUFkx3w289ob7LhdBCG62GL5inSlYDEb3byu0EOZQWO/3BDgf//Z",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.maskola.cz/album/5",
-"typ": "budova",
-"url": "https://www.maskola.cz/photo/84",
-"w": 900
-},
-{
-"alt": "",
-"barva": "#7c8a8a",
-"dh": "b87a5b71779304b2",
-"h": 637,
-"jistota": 0.996,
-"ms": true,
-"soubor": "4.webp",
-"stranka": "https://www.maskola.cz/home",
-"typ": "budova",
-"url": "https://www.maskola.cz/assets/img/skola_budova_2.jpg",
-"w": 984
-}
-],
-"materska-skola-a-zakladni-skola-v-teple-542111": [
-{
-"alt": "",
-"barva": "#676749",
-"dh": "0e46677d329a0d16",
-"h": 600,
-"jistota": 0.995,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2NjIpLCBxdWFsaXR5ID0gOTAK/9sAQwASDA0QDQsSEA4QFBMSFRssHRsYGBs2JykgLEA5REM/OT49R1BmV0dLYU09Pll5WmFpbXJzckVVfYZ8b4VmcHJu/9sAQwETFBQbFxs0HR00bkk+SW5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5u/8AAEQgADwAUAwEiAAIRAQMRAf/EABkAAAIDAQAAAAAAAAAAAAAAAAADAQIEBf/EACQQAAIABQQBBQAAAAAAAAAAAAECAAMEEiEFERMxUSJSYZGx/8QAFwEAAwEAAAAAAAAAAAAAAAAAAAECA//EABkRAAMAAwAAAAAAAAAAAAAAAAABEQIhYf/aAAwDAQACEQMRAD8AQNPZaNG4jdcTf7kx+mE6pxLRuAjvPuSWQq7Wjsb47JBiaDUZ1POVTMd1AI43O4x9iLV1U4vnU0uwH1OomsM+cRinm1R6OCJs1cBnGfHcEaxqkwDawEfLkwQXhJ//2Q==",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.zstepla.cz/zakladni-skola/o-nas/budovy-zs/",
-"typ": "budova",
-"url": "https://www.zstepla.cz/data/editor/111cs_5_big.jpg?gcm_date=1601119802",
-"w": 800
-}
-],
 "materska-skola-adelka-602181": [
 {
 "alt": "",
@@ -586,21 +539,6 @@
 "zakladni-skola-a-materska-skola-citoliby-101826": [
 {
 "alt": "",
-"barva": "#958f6d",
-"dh": "49171e87390f8781",
-"h": 543,
-"jistota": 0.999,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2NjIpLCBxdWFsaXR5ID0gNzUK/9sAQwASDA0QDQsSEA4QFBMSFRssHRsYGBs2JykgLEA5REM/OT49R1BmV0dLYU09Pll5WmFpbXJzckVVfYZ8b4VmcHJu/9sAQwETFBQbFxs0HR00bkk+SW5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5u/8AAEQgACQAUAwEiAAIRAQMRAf/EABkAAAIDAQAAAAAAAAAAAAAAAAAEAQMFBv/EACcQAAEDAgENAAAAAAAAAAAAAAEAAgMEERITITEyMzRBUWJxcsHR/8QAFwEAAwEAAAAAAAAAAAAAAAAAAQIDBP/EABoRAAIDAQEAAAAAAAAAAAAAAAABAgMRUSH/2gAMAwEAAhEDEQA/AIoJzNKI3SREgkWeCCfi0XwS2ODJtdweHjMea59u/O7ein4dlH4rJba4Szo3ieFdRSVBmOq/qMmlCaKFZJ9Cf//Z",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.zscitoliby.eu/fotogalerie/foto-zs-skolni-rok-2021-2022/prazdninove-obdobi-ve-znameni-rekonstrukce-oprava-fasady-budovy-skoly-pokracuje-v-plnem-proudu-779cs.html",
-"typ": "budova",
-"url": "https://www.zscitoliby.eu/data/headerfooter/header_images/foto-animace_1.jpg",
-"w": 1200
-},
-{
-"alt": "",
 "barva": "#556446",
 "dh": "6f4e8e8cef27636f",
 "h": 800,
@@ -610,36 +548,6 @@
 "stranka": "https://www.zscitoliby.eu/fotogalerie/foto-zs-skolni-rok-2021-2022/prazdninove-obdobi-ve-znameni-rekonstrukce-oprava-fasady-budovy-skoly-pokracuje-v-plnem-proudu-779cs.html",
 "typ": "zahrada",
 "url": "https://www.zscitoliby.eu/data/headerfooter/header_images/s7a4292.jpg",
-"w": 1200
-},
-{
-"alt": "",
-"barva": "#808469",
-"dh": "331605134e0e9e17",
-"h": 800,
-"jistota": 0.999,
-"ms": true,
-"soubor": "3.webp",
-"stranka": "https://www.zscitoliby.eu/fotogalerie/foto-zs-skolni-rok-2021-2022/prazdninove-obdobi-ve-znameni-rekonstrukce-oprava-fasady-budovy-skoly-pokracuje-v-plnem-proudu-779cs.html",
-"typ": "budova",
-"url": "https://www.zscitoliby.eu/data/headerfooter/header_images/s7a4253.jpg",
-"w": 1200
-}
-],
-"zakladni-skola-a-materska-skola-decin-vi-561271": [
-{
-"alt": "Modernizace venkovního zázemí a sportovišť ",
-"barva": "#807e78",
-"dh": "0e7c6e76ec1f377f",
-"h": 900,
-"jistota": 1.0,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAPABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAIEBf/EACUQAAEDBAECBwAAAAAAAAAAAAEAAgMEERIhBSJRExQVMTJhkf/EABYBAQEBAAAAAAAAAAAAAAAAAAABAv/EABURAQEAAAAAAAAAAAAAAAAAAAAB/9oADAMBAAIRAxEAPwDZ9XpmU+pY/Ev8SDZZHJ8z5ulfFDOwbs7C4uO20w4CmMBdJNNPr2c4gfijqKCnY3Isub66isxUbJQWjHp7gITl27ZO19oQf//Z",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.zszelenice.cz/modernizace-venkovniho-zazemi-a-sportovist/",
-"typ": "budova",
-"url": "https://www.zszelenice.cz/themes/zszelenice/img/no-image-hero.jpg",
 "w": 1200
 }
 ],
@@ -863,19 +771,6 @@
 "stranka": "https://www.zslukavec.cz/tridy-20251119/",
 "typ": "interier",
 "url": "https://www.zslukavec.cz/files/img/202609221424_whatsapp-image-2026-08-31-at-16.22.34.jpeg",
-"w": 1200
-},
-{
-"alt": "",
-"barva": "#8b786e",
-"dh": "2730c9fdb57151ed",
-"h": 798,
-"jistota": 0.761,
-"ms": true,
-"soubor": "3.webp",
-"stranka": "https://www.zslukavec.cz/prostory-skoly-a-okoli/",
-"typ": "les",
-"url": "https://www.zslukavec.cz/userfiles/image/DSC_1376.jpg",
 "w": 1200
 },
 {

@@ -1162,19 +1162,6 @@
 },
 {
 "alt": "",
-"barva": "#826a56",
-"dh": "3c11b4f0c9c7d7db",
-"h": 800,
-"jistota": 1.0,
-"ms": true,
-"soubor": "2.webp",
-"stranka": "https://www.zsmilenova.cz/druzina/prostory-sd",
-"typ": "interier",
-"url": "https://www.zsmilenova.cz/thumbs/druzina/prostory-sd/modules/core-gallery-1edndhk/img_5068-1190x800-q75.jpg",
-"w": 1190
-},
-{
-"alt": "",
 "barva": "#ab9887",
 "dh": "090280880a062584",
 "h": 800,
@@ -1184,49 +1171,6 @@
 "stranka": "https://www.zsmilenova.cz/o-nas/galerie",
 "typ": "budova",
 "url": "https://www.zsmilenova.cz/content/1-o-nas/1-galerie/modules/2-core-gallery-ljvzx/mil_2023-002.jpg",
-"w": 1200
-},
-{
-"alt": "",
-"barva": "#866e54",
-"dh": "83070ed8c4045672",
-"h": 800,
-"jistota": 1.0,
-"ms": true,
-"soubor": "4.webp",
-"stranka": "https://www.zsmilenova.cz/druzina/prostory-sd",
-"typ": "interier",
-"url": "https://www.zsmilenova.cz/thumbs/druzina/prostory-sd/modules/core-gallery-1edndhk/img_5069-1132x800-q75.jpg",
-"w": 1132
-}
-],
-"zakladni-skola-a-materska-skola-bystrice-848-621347": [
-{
-"alt": "foto ",
-"barva": "#82837e",
-"dh": "131b430fc74a072b",
-"h": 675,
-"jistota": 0.976,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD//gA8Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2NjIpLCBxdWFsaXR5ID0gMTAwCv/bAEMAEgwNEA0LEhAOEBQTEhUbLB0bGBgbNicpICxAOURDPzk+PUdQZldHS2FNPT5ZeVphaW1yc3JFVX2GfG+FZnBybv/bAEMBExQUGxcbNB0dNG5JPklubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubv/AABEIAAsAFAMBIgACEQEDEQH/xAAYAAADAQEAAAAAAAAAAAAAAAAABAYCBf/EACMQAAICAQMDBQAAAAAAAAAAAAECAxEABCExBhITFUFCYbH/xAAVAQEBAAAAAAAAAAAAAAAAAAAAAv/EABkRAAMBAQEAAAAAAAAAAAAAAAABEQISE//aAAwDAQACEQMRAD8A2vUEVgeBQeL7trxwa1eRCvFUHA/clwirp7Ci6X2+jnQgnkLCItaGE7Hf45Ho7Asoc9RjkJK6OZwDVijhk9CzANTsLYnZiMMrrQiP/9k=",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://zs-bystrice.cz/Zakladni_skola_Fotogalerie_ZS",
-"typ": "budova",
-"url": "https://zs-bystrice.cz/content/other/galery/2022_10/32186-img_6703.jpg",
-"w": 1200
-},
-{
-"alt": "foto ",
-"barva": "#7e7a61",
-"dh": "252703871f9d8585",
-"h": 675,
-"jistota": 0.731,
-"ms": true,
-"soubor": "2.webp",
-"stranka": "https://zs-bystrice.cz/Zakladni_skola_Fotogalerie_ZS",
-"typ": "budova",
-"url": "https://zs-bystrice.cz/content/other/galery/2022_10/58828-img_6700.jpg",
 "w": 1200
 }
 ],
@@ -1377,19 +1321,6 @@
 },
 {
 "alt": "",
-"barva": "#8c9586",
-"dh": "b84a4e3a24cc1b69",
-"h": 513,
-"jistota": 0.883,
-"ms": true,
-"soubor": "3.webp",
-"stranka": "https://www.zsmshradec.cz/",
-"typ": "zahrada",
-"url": "https://www.zsmshradec.cz/wp-content/uploads/2025/09/slide-skolka-1.jpg",
-"w": 1200
-},
-{
-"alt": "",
 "barva": "#93856b",
 "dh": "32a276363696060e",
 "h": 668,
@@ -1464,21 +1395,6 @@
 ],
 "zakladni-skola-a-materska-skola-litvinov-700271": [
 {
-"alt": "IMG_5491",
-"barva": "#6a696a",
-"dh": "66ae4c5d1d9dcfdb",
-"h": 900,
-"jistota": 0.999,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAPABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAABQACBP/EACIQAAICAgEDBQAAAAAAAAAAAAECBBEAAzEFEhQhI7HB8P/EABUBAQEAAAAAAAAAAAAAAAAAAAAC/8QAGREAAwEBAQAAAAAAAAAAAAAAAAERAhID/9oADAMBAAIRAxEAPwBMxw4AAoGiQeVavg/WFddkmEE0KB7gsnOXbJ3wJnZF3MyqhFObAs2fwwzqE15exDIcltY7cZ9GswRdU35znluPTnLDS5s1lkVlds//2Q==",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://zs.zsruska.cz/",
-"typ": "budova",
-"url": "https://zs.zsruska.cz/wp-content/uploads/2020/05/IMG_5491-scaled.jpg",
-"w": 1200
-},
-{
 "alt": "20160909_093429",
 "barva": "#8b755a",
 "dh": "564b5b071a101103",
@@ -1503,19 +1419,6 @@
 "typ": "les",
 "url": "https://zs.zsruska.cz/wp-content/uploads/2022/08/IMG_9279.jpg",
 "w": 1040
-},
-{
-"alt": "IMG_5504",
-"barva": "#5d5951",
-"dh": "2dc9ca4e92332c73",
-"h": 900,
-"jistota": 0.998,
-"ms": true,
-"soubor": "4.webp",
-"stranka": "https://zs.zsruska.cz/",
-"typ": "budova",
-"url": "https://zs.zsruska.cz/wp-content/uploads/2020/05/IMG_5504-scaled.jpg",
-"w": 1200
 }
 ],
 "zakladni-skola-a-materska-skola-pisecna-u-jeseniku-632802": [
@@ -1532,23 +1435,6 @@
 "stranka": "https://zs-pisecna.cz/materska-skola/o-skolce/",
 "typ": "budova",
 "url": "https://zs-pisecna.cz/wp-content/uploads/2022/06/ms-pisecna.jpg",
-"w": 1200
-}
-],
-"zakladni-skola-a-materska-skola-vernerice-562081": [
-{
-"alt": "",
-"barva": "#867569",
-"dh": "27ccab2b3b33671b",
-"h": 900,
-"jistota": 0.995,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAPABQDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAMBAgT/xAAkEAABAwQBAwUAAAAAAAAAAAABAgMEABESITETQbEFFCNCof/EABYBAQEBAAAAAAAAAAAAAAAAAAMAAf/EABkRAAIDAQAAAAAAAAAAAAAAAAABAhJREf/aAAwDAQACEQMRAD8AWiaqQOpEUoN44j4wbm++TTw9MUgBCQkLT9WxfzSYbUssq6DCLABRAIsL8d6j3CI7jjb0NK5CTbHPR7HdG3FiKxV6Y6XCFJcyGjawHmiskn1Etum8XG+8Q5x+UVcjhtnp/9k=",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.zsvernerice.cz/zakladni-skola/",
-"typ": "budova",
-"url": "https://www.zsvernerice.cz/wp-content/uploads/2025/11/skola.webp",
 "w": 1200
 }
 ],
@@ -1570,21 +1456,6 @@
 }
 ],
 "zs-ss-a-ms-v-obore-132991": [
-{
-"alt": "",
-"barva": "#6c7c82",
-"dh": "40c0b092b70e6c68",
-"h": 668,
-"jistota": 0.992,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAALABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEAgX/xAAiEAACAgIABgMAAAAAAAAAAAABAgMRAAQFBiEiUWESEzH/xAAWAQEBAQAAAAAAAAAAAAAAAAACAQP/xAAaEQACAgMAAAAAAAAAAAAAAAAAAQITAxES/9oADAMBAAIRAxEAPwBY4yuztyfFjHEhpDdX7xsPGHha5blUD8C0Tmd9FGjIQotE7T4yTYjT7IFroVsjzieSSWw8I6Y5jUjt0pW9hhhk6mlFdMMxvmWuJ//Z",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "http://www.zsvobore.cz/o-nas",
-"typ": "budova",
-"url": "http://www.zsvobore.cz/userFiles/img/slider2.jpg",
-"w": 1200
-},
 {
 "alt": "ZŠ V Oboře, Mladá Boleslav - Bradlec",
 "barva": "#b1a498",

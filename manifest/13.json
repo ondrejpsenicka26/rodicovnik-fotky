@@ -1,21 +1,4 @@
 {
-"masarykova-zakladni-skola-a-ms-540266": [
-{
-"alt": "",
-"barva": "#728797",
-"dh": "e01092734d6d3557",
-"h": 675,
-"jistota": 0.997,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2NjIpLCBxdWFsaXR5ID0gNzUK/9sAQwASDA0QDQsSEA4QFBMSFRssHRsYGBs2JykgLEA5REM/OT49R1BmV0dLYU09Pll5WmFpbXJzckVVfYZ8b4VmcHJu/9sAQwETFBQbFxs0HR00bkk+SW5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5u/8AAEQgACwAUAwEiAAIRAQMRAf/EABgAAAIDAAAAAAAAAAAAAAAAAAADAQIG/8QAIRAAAgEEAgIDAAAAAAAAAAAAAQMCAAQREiExE2EiUYH/xAAVAQEBAAAAAAAAAAAAAAAAAAACA//EABoRAAIDAQEAAAAAAAAAAAAAAAACERMxAQP/2gAMAwEAAhEDEQA/AIRYwelbfJACccgHPH7VjYqXKIm2A34jgHumQZJbEqhqISBJGo90pJ3QdsHj6pXPOk+eaZAp7bS2aVNd849gRNFZy/bNt3MzkTqdR6FFUvcFKn//2Q==",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.zsklenci.cz/skolni-jidelna/jidelni-listek-1/",
-"typ": "budova",
-"url": "https://www.zsklenci.cz/data/headerfooter/header_images/20230816114543kopie.jpg",
-"w": 1200
-}
-],
 "materska-skola-borohradek-585456": [
 {
 "alt": "sovičky03.JPG",
@@ -936,23 +919,6 @@
 "w": 1200
 }
 ],
-"zakladni-skola-a-materska-skola-decin-iii-561263": [
-{
-"alt": "REKONSTRUOVANÁ ŠKOLA",
-"barva": "#8b9193",
-"dh": "36251d3b3c1d6f3f",
-"h": 800,
-"jistota": 1.0,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAANABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMFBAb/xAAiEAACAQQCAgMBAAAAAAAAAAABAgMABBEhEjEFUQYTIpH/xAAWAQEBAQAAAAAAAAAAAAAAAAACAAH/xAAbEQACAQUAAAAAAAAAAAAAAAAAAQIDERIhUf/aAAwDAQACEQMRAD8A1eDtuXjInZhlsnBbJx1TrgiNSE4Ad8mOOsVN+Pwibx0zQH6JAQOYHLXrdIu5rpWKG4LZ1ngvX8qdVtY8MjBLZSnR0k1iNSMqDvXuiudklubhy0twWI/ILIDqijcR/9k=",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.zsamsbrezova.cz/",
-"typ": "budova",
-"url": "https://www.zsamsbrezova.cz/o-skole/fotogalerie-skoly/image?view=image&format=raw&type=img&id=19",
-"w": 1200
-}
-],
 "zakladni-skola-a-materska-skola-frenstat-pod-radhostem-625750": [
 {
 "alt": "",
@@ -997,21 +963,6 @@
 }
 ],
 "zakladni-skola-a-materska-skola-mlada-boleslav-011832": [
-{
-"alt": "",
-"barva": "#707571",
-"dh": "342b87878f8d999b",
-"h": 675,
-"jistota": 0.999,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2NjIpLCBxdWFsaXR5ID0gOTAK/9sAQwASDA0QDQsSEA4QFBMSFRssHRsYGBs2JykgLEA5REM/OT49R1BmV0dLYU09Pll5WmFpbXJzckVVfYZ8b4VmcHJu/9sAQwETFBQbFxs0HR00bkk+SW5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5u/8AAEQgACwAUAwEiAAIRAQMRAf/EABgAAAIDAAAAAAAAAAAAAAAAAAADBAUG/8QAIhAAAgICAQMFAAAAAAAAAAAAAQIEEQADEgUhMRMiI0GB/8QAFgEBAQEAAAAAAAAAAAAAAAAAAgAB/8QAGREBAQADAQAAAAAAAAAAAAAAAQADERIx/9oADAMBAAIRAxEAPwBEfqO1+pNG1uV1GqryO33lnNfXD0l9slg1e1SR3OZiN8M7lrJUhqBvHketID7SXaibY33w9vhXMyT1qRq28UlsooGuAJ/cMglVZ3LKCeXkjDC5EbdX/9k=",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://8zsmb.cz/",
-"typ": "budova",
-"url": "https://8zsmb.cz/files/photogalleries/6/images/foto_3_budova_skoly_skolka-slide.jpg?1779579081",
-"w": 1200
-},
 {
 "alt": "",
 "barva": "#87917f",

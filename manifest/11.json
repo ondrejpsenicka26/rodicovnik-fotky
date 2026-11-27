@@ -737,23 +737,6 @@
 "w": 1200
 }
 ],
-"zakladni-skola-a-materska-skola-melnicke-vtelno-513587": [
-{
-"alt": "",
-"barva": "#7e7366",
-"dh": "bc98989ca96ce131",
-"h": 767,
-"jistota": 0.999,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2NjIpLCBxdWFsaXR5ID0gNzUK/9sAQwASDA0QDQsSEA4QFBMSFRssHRsYGBs2JykgLEA5REM/OT49R1BmV0dLYU09Pll5WmFpbXJzckVVfYZ8b4VmcHJu/9sAQwETFBQbFxs0HR00bkk+SW5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5u/8AAEQgADwAUAwEiAAIRAQMRAf/EABkAAAIDAQAAAAAAAAAAAAAAAAAFAQIDBP/EACIQAAEDBAICAwAAAAAAAAAAAAEAAgMEERIhEzEUQWFxsf/EABYBAQEBAAAAAAAAAAAAAAAAAAIAA//EABcRAQEBAQAAAAAAAAAAAAAAAAEAElH/2gAMAwEAAhEDEQA/ANJredOInXjyONjpUc05D5S0S1FRlwSXbft1gfxS01mQJe0b9LNXs8zcQG29faFxSV1WXb4na7sQhSkct//Z",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.zsvtelno.cz/skolni-jidelna/o-nas/",
-"typ": "interier",
-"url": "https://www.zsvtelno.cz/data/multipage/editor/editor-24-101-cs_2_big.jpg?gcm_date=1773564780",
-"w": 1024
-}
-],
 "zakladni-skola-a-materska-skola-nehvizdy-013132": [
 {
 "alt": "",
@@ -786,23 +769,6 @@
 "typ": "budova",
 "url": "https://www.zsnikolcice.cz/data/headerfooter/header_images/img7901.jpeg",
 "w": 1200
-}
-],
-"zakladni-skola-a-materska-skola-pohorelice-024161": [
-{
-"alt": "",
-"barva": "#78787a",
-"dh": "1777e7b5f3d3ff7e",
-"h": 533,
-"jistota": 1.0,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAANABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMEBf/EACUQAAIBAwMCBwAAAAAAAAAAAAECAwAEEQUSIQZhEzFCgaGxwf/EABYBAQEBAAAAAAAAAAAAAAAAAAACA//EABcRAAMBAAAAAAAAAAAAAAAAAAABEQL/2gAMAwEAAhEDEQA/ALr7UHtJWhjVQy+pufikQ69KkDqx8Rs5yxxjsPKmP0/az87pQe7bvus+80WO0BKSn2GP2j3Qswzbq4czHbNnjnBHBoqm20hblGkM8incRjANFZ1ln//Z",
-"ms": true,
-"nahled": "2-nahled.webp",
-"soubor": "2.webp",
-"stranka": "https://zspohorelice.cz/",
-"typ": "budova",
-"url": "https://zspohorelice.cz/wp-content/uploads/2023/04/4-9.jpg",
-"w": 800
 }
 ],
 "zakladni-skola-a-materska-skola-struzinec-586215": [
@@ -862,19 +828,6 @@
 "stranka": "https://www.skolasyrovice.cz/",
 "typ": "budova",
 "url": "https://www.skolasyrovice.cz/data/headerfooter/header_images/slide-1-2.jpg",
-"w": 1200
-},
-{
-"alt": "",
-"barva": "#928b7a",
-"dh": "e7b9dbd9d9a63c1d",
-"h": 610,
-"jistota": 0.986,
-"ms": true,
-"soubor": "2.webp",
-"stranka": "https://www.skolasyrovice.cz/",
-"typ": "interier",
-"url": "https://www.skolasyrovice.cz/data/headerfooter/header_images/slide-1-1_1.jpg",
 "w": 1200
 }
 ],

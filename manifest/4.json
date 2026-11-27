@@ -557,36 +557,6 @@
 "w": 802
 }
 ],
-"zakladni-skola-a-materska-skola-angel-501317": [
-{
-"alt": "Fotogalerie – Fotogalerie homepage",
-"barva": "#737a67",
-"dh": "2c83b2261b0b8e96",
-"h": 541,
-"jistota": 0.998,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2NjIpLCBxdWFsaXR5ID0gODAK/9sAQwASDA0QDQsSEA4QFBMSFRssHRsYGBs2JykgLEA5REM/OT49R1BmV0dLYU09Pll5WmFpbXJzckVVfYZ8b4VmcHJu/9sAQwETFBQbFxs0HR00bkk+SW5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5u/8AAEQgACQAUAwEiAAIRAQMRAf/EABgAAAMBAQAAAAAAAAAAAAAAAAAEBQEG/8QAJhAAAgIABAQHAAAAAAAAAAAAAQIAAwQFEXETIjFBITIzUYGx8P/EABYBAQEBAAAAAAAAAAAAAAAAAAECA//EABkRAAMAAwAAAAAAAAAAAAAAAAABEQIDEv/aAAwDAQACEQMRAD8ATy0i62832AOvIqAlQD7kd+kplcPhkYWhXYqWVj4qN5zzetZ8fc1/Liv3eZqNyE2D4zVKkVOCbiBzPqF1O0JIHU7wg9WNDpn/2Q==",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://zsangel.cz/",
-"typ": "budova",
-"url": "https://zsangel.cz/files/photogalleries/185/images/img_20260904_181742-large.jpg?1788775410",
-"w": 1200
-},
-{
-"alt": "Fotogalerie – Fotogalerie homepage",
-"barva": "#808d96",
-"dh": "21e5c79c3cd848fa",
-"h": 900,
-"jistota": 0.807,
-"ms": true,
-"soubor": "2.webp",
-"stranka": "https://zsangel.cz/",
-"typ": "budova",
-"url": "https://zsangel.cz/files/photogalleries/185/images/img_0262-large.jpeg?1788775633",
-"w": 1200
-}
-],
 "zakladni-skola-a-materska-skola-habrovany-056780": [
 {
 "alt": "",
@@ -731,19 +701,6 @@
 "typ": "zahrada",
 "url": "https://www.zsmsmu.cz/images/fotogalerie/zs/IMG_7552a.jpg",
 "w": 800
-},
-{
-"alt": "Prohlížíte si foto s názvem IMG_7532a.jpg",
-"barva": "#868378",
-"dh": "cc6cced2b2b0bc7f",
-"h": 682,
-"jistota": 1.0,
-"ms": true,
-"soubor": "4.webp",
-"stranka": "https://www.zsmsmu.cz/fotogalerie.html",
-"typ": "budova",
-"url": "https://www.zsmsmu.cz/images/fotogalerie/zs/IMG_7532a.jpg",
-"w": 1024
 }
 ],
 "zakladni-skola-a-materska-skola-mlade-buky-588218": [
@@ -879,23 +836,6 @@
 "w": 1200
 }
 ],
-"zakladni-skola-a-materska-skola-pernarec-600418": [
-{
-"alt": "",
-"barva": "#706765",
-"dh": "3c7cf8c15713fbbf",
-"h": 795,
-"jistota": 0.998,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAANABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAUGAv/EACQQAAIBAwMDBQAAAAAAAAAAAAECEQADBAUSIRMyUQYxgZHB/8QAFgEBAQEAAAAAAAAAAAAAAAAAAgAB/8QAGBEBAQADAAAAAAAAAAAAAAAAAAECEVH/2gAMAwEAAhEDEQA/AMPr2r3LCrYAK9ouKJLQOeaXFc/IyN2RJG6GZjJMckeaqn0fF3xbD2SBI6bEAfFKs3TWw0uNbyrhEMxBA5J96ywplwH1B0mZXuuWBgyvgR+UVKNefd3N90VbB//Z",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://zsamspernarec.cz/zakladni-skola/galerie/",
-"typ": "budova",
-"url": "https://zsamspernarec.cz/wp-content/uploads/2025/01/DSC_5742-scaled-1.jpg",
-"w": 1200
-}
-],
 "zakladni-skola-a-materska-skola-rajec-633353": [
 {
 "alt": "",
@@ -1013,19 +953,6 @@
 },
 {
 "alt": "",
-"barva": "#938f87",
-"dh": "7cfc7a6161e5cfff",
-"h": 900,
-"jistota": 1.0,
-"ms": true,
-"soubor": "2.webp",
-"stranka": "https://www.zsmsrozdrojovice.cz/",
-"typ": "interier",
-"url": "https://www.zsmsrozdrojovice.cz/obrazky/1/jk0nmlsgf6-140.jpg",
-"w": 1200
-},
-{
-"alt": "",
 "barva": "#787d62",
 "dh": "cd33312416188408",
 "h": 900,
@@ -1053,23 +980,6 @@
 "typ": "budova",
 "url": "https://www.zssdruzeni.cz/images/clanek1-1200.webp",
 "w": 1200
-}
-],
-"zakladni-skola-a-materska-skola-tachov-546558": [
-{
-"alt": "nahled-skoly",
-"barva": "#68635a",
-"dh": "d2f0b1712161e038",
-"h": 843,
-"jistota": 0.997,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAPABQDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAUCAwT/xAAkEAACAgIABAcAAAAAAAAAAAABAwIRAAQFEiEiFDEyQVFhsf/EABUBAQEAAAAAAAAAAAAAAAAAAAIB/8QAGREBAQADAQAAAAAAAAAAAAAAAQACEhMx/9oADAMBAAIRAxEAPwCe1r6i0zaEwoQEvL6vFXB4wfsSLVwIn3VWWN0JzUYqQoAigQaOZ0J8P2MTZiakL6X8YHJ9qBNtt2lqMisKV6b6gYYuZpKdLnMGRPuBIV+YY+jHW//Z",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.skolatachov.cz/zakladni-informace/tridni-schuzky/",
-"typ": "budova",
-"url": "https://www.skolatachov.cz/wp-content/uploads/2026/04/nahled-skoly.jpg",
-"w": 1124
 }
 ],
 "zakladni-skola-a-materska-skola-uhersky-brod-havrice-612810": [

@@ -939,23 +939,6 @@
 "w": 1200
 }
 ],
-"ms-zs-a-ss-slezske-diakonie-krnov-101457": [
-{
-"alt": "og",
-"barva": "#77756b",
-"dh": "d89838186c9cdcf0",
-"h": 800,
-"jistota": 1.0,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAANABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAUGAQT/xAAhEAACAAYCAwEAAAAAAAAAAAABAgADBBESIQVhBhNxMf/EABYBAQEBAAAAAAAAAAAAAAAAAAIAAf/EABgRAQEAAwAAAAAAAAAAAAAAAAEAERIh/9oADAMBAAIRAxEAPwB8nP05leybil/w53ESHkdU87m2nqwcKFxubhetRs2ZhdgX+ZajleoM45MN9EwVSuFQUnPVrU63nrcCxAUaghCKgroFx8aCDm3e/9k=",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.specialniskoly.cz/cs/pro-rodice/skolni-jidelna/a-125/",
-"typ": "budova",
-"url": "https://www.specialniskoly.cz/UserFiles/88/Image/1747818017j-delna.jpeg",
-"w": 1200
-}
-],
 "nase-skolka-detska-skupina-trida-a-spolek-ds00971": [
 {
 "alt": "",
@@ -997,23 +980,6 @@
 "typ": "zahrada",
 "url": "https://www.naseskolka.com/img/sk4.png",
 "w": 879
-}
-],
-"ss-zs-ms-dd-a-spc-001389": [
-{
-"alt": "",
-"barva": "#788386",
-"dh": "25f2b124666374b3",
-"h": 727,
-"jistota": 0.997,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2NjIpLCBxdWFsaXR5ID0gNzUK/9sAQwASDA0QDQsSEA4QFBMSFRssHRsYGBs2JykgLEA5REM/OT49R1BmV0dLYU09Pll5WmFpbXJzckVVfYZ8b4VmcHJu/9sAQwETFBQbFxs0HR00bkk+SW5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5u/8AAEQgADAAUAwEiAAIRAQMRAf/EABcAAAMBAAAAAAAAAAAAAAAAAAADBQT/xAAkEAABAwMDBAMAAAAAAAAAAAABAgMRAAQSBTFBFFFhcZGhsf/EABYBAQEBAAAAAAAAAAAAAAAAAAMAAf/EABoRAQACAwEAAAAAAAAAAAAAAAEAEQIDEyH/2gAMAwEAAhEDEQA/AHOuqFiu6DcNhOSTmJI9RSdDU9c6cXSQ4G1YqSAc/Y771rdtm+iNqQS0E4gTxU620pplpQS6/C94cifisNuS3cnWHlSrkzy4keFGD90VJcEKglSo5Uok/tFN3YfIn//Z",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.skolanacelne.cz/o-nas/pripravne-tridy-2/fotogalerie-pripravnych-trid/zmrzlinovy-den-v-sd-1298cs.html",
-"typ": "budova",
-"url": "https://www.skolanacelne.cz/data/headerfooter/header_images/1.jpg",
-"w": 1200
 }
 ],
 "waldorfska-skola-cb-ms-zs-a-ss-004356": [
@@ -1137,19 +1103,6 @@
 },
 {
 "alt": "",
-"barva": "#919894",
-"dh": "329198da44110000",
-"h": 800,
-"jistota": 1.0,
-"ms": true,
-"soubor": "3.webp",
-"stranka": "https://www.7zskladno.cz/index.php?type=Post&id=960",
-"typ": "budova",
-"url": "https://www.7zskladno.cz/photos/134/s/slider/IMG_0040.JPG",
-"w": 1200
-},
-{
-"alt": "",
 "barva": "#8b9288",
 "dh": "f938585408583c1e",
 "h": 800,
@@ -1250,19 +1203,6 @@
 "typ": "budova",
 "url": "https://zskrasnalipa.cz/styles/default/images/motylek/1.jpg",
 "w": 1024
-},
-{
-"alt": "Exteriér ŠD",
-"barva": "#727a64",
-"dh": "0f8f9c9197d6d24f",
-"h": 534,
-"jistota": 0.984,
-"ms": true,
-"soubor": "3.webp",
-"stranka": "https://zskrasnalipa.cz/stranky/22-fotogalerie-jidelna",
-"typ": "budova",
-"url": "https://zskrasnalipa.cz/styles/default/images/jidelna/1.jpg",
-"w": 800
 }
 ],
 "zakladni-skola-a-materska-skola-lhota-u-vsetina-400626": [
@@ -1322,23 +1262,6 @@
 "stranka": "https://www.zslichnov.cz/",
 "typ": "interier",
 "url": "https://www.zslichnov.cz/userFiles/sd-scaled.jpg",
-"w": 1200
-}
-],
-"zakladni-skola-a-materska-skola-moravsky-pisek-607123": [
-{
-"alt": "Fotografie školy",
-"barva": "#7c8d9d",
-"dh": "e7f0f9f9bcaaf4dd",
-"h": 675,
-"jistota": 0.999,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAALABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAQFAv/EACEQAAIBAwUAAwAAAAAAAAAAAAECAwAEIQUREjGBExRB/8QAFAEBAAAAAAAAAAAAAAAAAAAAAv/EABkRAAMBAQEAAAAAAAAAAAAAAAABERMCFP/aAAwDAQACEQMRAD8Af1CS2f5ESbk8Q5EKcD32pizbSAPI3HfP7irjWNtM+8kKMTg4rM2j2HX1k29pau0OakFUigdQyzRkHo8hRTS2FtGoVIgFHQBNFL0dAxR//9k=",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.zsmp.cz/",
-"typ": "budova",
-"url": "https://www.zsmp.cz/data/images/carousel_1.jpg",
 "w": 1200
 }
 ],

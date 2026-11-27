@@ -862,36 +862,6 @@
 "w": 1200
 }
 ],
-"zakladni-skola-a-materska-skola-bilovec-801001": [
-{
-"alt": "og",
-"barva": "#868f72",
-"dh": "131f39613cf70d3f",
-"h": 801,
-"jistota": 1.0,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAANABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAUGAgT/xAAmEAABBAECBAcAAAAAAAAAAAABAAIDBBEFMhITInExQmFykZKx/8QAFgEBAQEAAAAAAAAAAAAAAAAAAgED/8QAGhEAAgIDAAAAAAAAAAAAAAAAAAECURETIv/aAAwDAQACEQMRAD8Ab1tYqmLmMje8DxDhw475WH65WztjjHvJP4pgXrD25dM89yua1cnA6ZCPQgFZbZNh5oe6lDLNaL2SMwR5o3E/IcEKTdenzub9AhRRlYsqj//Z",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.zsbkom.cz/fotogalerie/budova-a",
-"typ": "budova",
-"url": "http://www.zsbkom.cz/image.php?oid=9433828",
-"w": 1200
-},
-{
-"alt": "og",
-"barva": "#8f846e",
-"dh": "2e26266979ce263c",
-"h": 567,
-"jistota": 0.973,
-"ms": true,
-"soubor": "2.webp",
-"stranka": "https://www.zsbkom.cz/fotogalerie/budova-b",
-"typ": "interier",
-"url": "http://www.zsbkom.cz/image.php?oid=9433752",
-"w": 1200
-}
-],
 "zakladni-skola-a-materska-skola-ceske-budejovice-201391": [
 {
 "alt": "",
@@ -978,23 +948,6 @@
 "w": 712
 }
 ],
-"zakladni-skola-a-materska-skola-dolni-cerekev-608031": [
-{
-"alt": "",
-"barva": "#8d8271",
-"dh": "ce862b3f07074746",
-"h": 509,
-"jistota": 0.999,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAMABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAUGAgT/xAAhEAACAgICAQUAAAAAAAAAAAABAgMRAAQhMQUSFEFhof/EABYBAQEBAAAAAAAAAAAAAAAAAAIBA//EABkRAAIDAQAAAAAAAAAAAAAAAAABAhFRgf/aAAwDAQACEQMRAD8Az4zc98rGXYkEgA7cgfmMZoZRExt2ABNiQ8cZL660YYwSFZqNfWU4mceP2FJsrEaY99ZlJu6FFrBNLurrkIZZxx8yYZwyQLK3qcsTXd4YycP/2Q==",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.zsdcerekev.cz",
-"typ": "budova",
-"url": "https://www.zsdcerekev.cz/wp-content/uploads/2023/09/budova_02.jpg",
-"w": 850
-}
-],
 "zakladni-skola-a-materska-skola-kamenny-ujezd-530589": [
 {
 "alt": "",
@@ -1027,36 +980,6 @@
 "typ": "budova",
 "url": "https://www.zs-krchleby.cz/imgs/skola-02.jpg",
 "w": 700
-}
-],
-"zakladni-skola-a-materska-skola-krupka-569639": [
-{
-"alt": "",
-"barva": "#7b7a65",
-"dh": "08cec6575666b69b",
-"h": 675,
-"jistota": 0.998,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAALABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAABAABAv/EACMQAAICAgECBwAAAAAAAAAAAAECAxEABCEiQRIVMTIzUWH/xAAWAQEBAQAAAAAAAAAAAAAAAAABAAP/xAAbEQEAAgIDAAAAAAAAAAAAAAABAAMRQQISE//aAAwDAQACEQMRAD8A5DN0FHQRvJ4TS8j9NnEbChdXZmbYoooo0KJP3gICVnoHglQR2zdziR4R8d+3tmLdZgVj58DUN53skdLqy+gJrLDPDGHIC0AeOcsu67jif//Z",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.zskrupka.cz/",
-"typ": "budova",
-"url": "https://www.zskrupka.cz/wp-content/uploads/2025/10/ZS-a-MS-Krupka-budovy-006.jpg",
-"w": 1200
-},
-{
-"alt": "",
-"barva": "#6b6c5f",
-"dh": "35c2bebabbb3cf47",
-"h": 675,
-"jistota": 0.987,
-"ms": true,
-"soubor": "2.webp",
-"stranka": "https://www.zskrupka.cz/",
-"typ": "budova",
-"url": "https://www.zskrupka.cz/wp-content/uploads/2025/10/ZS-a-MS-Krupka-budovy-002.jpg",
-"w": 1200
 }
 ],
 "zakladni-skola-a-materska-skola-lomnice-nad-luznici-532441": [
@@ -1185,21 +1108,6 @@
 ],
 "zakladni-skola-a-materska-skola-teskovice-019599": [
 {
-"alt": "Základní škola — Základní škola a Mateřská škola Těškovice, příspěvková organizace",
-"barva": "#565b52",
-"dh": "36963c36168466a6",
-"h": 800,
-"jistota": 0.999,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAANABQDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAQCAwX/xAAgEAACAQUAAgMAAAAAAAAAAAABAgMABBESIQUxQYGx/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQAC/8QAGhEAAgIDAAAAAAAAAAAAAAAAAAEREgIhUf/aAAwDAQACEQMRAD8AxvCRyzvMkU7R6gHU+jTtzbXNnaySGYFAvenP1S2DHIyodWHdgME1ZPO7wMkp3UDJB+cd/azdrRQiEcjrGoMz5x2ii3KmMl92Ofe1FFsuhCP/2Q==",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.zsteskovice.cz/zakladni-skola/",
-"typ": "budova",
-"url": "https://www.zsteskovice.cz/wp-content/uploads/2026/08/DJI_0062.jpg",
-"w": 1200
-},
-{
 "alt": "",
 "barva": "#74715c",
 "dh": "c21692a8410e3e39",
@@ -1270,19 +1178,6 @@
 "stranka": "https://zszborovice.cz/",
 "typ": "les",
 "url": "https://zszborovice.cz/wp-content/uploads/2026/08/P1120851-scaled.jpg",
-"w": 1200
-},
-{
-"alt": "",
-"barva": "#73806f",
-"dh": "1c1a1e5aee270f87",
-"h": 675,
-"jistota": 0.929,
-"ms": true,
-"soubor": "3.webp",
-"stranka": "https://zszborovice.cz/",
-"typ": "budova",
-"url": "https://zszborovice.cz/wp-content/uploads/2026/08/P1120863-scaled.jpg",
 "w": 1200
 }
 ],

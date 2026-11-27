@@ -1,21 +1,4 @@
 {
-"detsky-domov-ms-zs-a-prakticka-skola-002172": [
-{
-"alt": "og",
-"barva": "#958b81",
-"dh": "779864e82c738327",
-"h": 900,
-"jistota": 1.0,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAPABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIDAQX/xAAjEAABBAEDBAMAAAAAAAAAAAABAAIDEQQFEiEVMUFxIlFh/8QAFAEBAAAAAAAAAAAAAAAAAAAAAv/EABYRAQEBAAAAAAAAAAAAAAAAAAASAf/aAAwDAQACEQMRAD8AU6pLHG40922qDQOE3UXucBuALjQBbzX3a6LdJy2giN2PGz9YCT7NKo0UysBypWybe1MAr0henKGMWTx7o6ko0TflC06XmQfDFyy2LwCOyErwZ1//2Q==",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.ddaskoly.cz/aktualne-ze-skol/nase-jidelna-prosla-tuningem",
-"typ": "interier",
-"url": "http://www.ddaskoly.cz/image.php?oid=14040585",
-"w": 1200
-}
-],
 "materska-skola-beruska-564408": [
 {
 "alt": "og",
@@ -580,19 +563,6 @@
 "stranka": "https://vejdovskeho.cz/",
 "typ": "interier",
 "url": "https://vejdovskeho.cz/wp-content/uploads/2024/02/foto_o-nas_gorazdovo-nam-2-e1707236498105.webp",
-"w": 800
-},
-{
-"alt": "",
-"barva": "#9c9b89",
-"dh": "4f3f3303171242db",
-"h": 600,
-"jistota": 0.999,
-"ms": true,
-"soubor": "3.webp",
-"stranka": "https://vejdovskeho.cz/",
-"typ": "budova",
-"url": "https://vejdovskeho.cz/wp-content/uploads/2024/02/foto_o-nas_svatoplukova-1-e1707236490138.webp",
 "w": 800
 }
 ],

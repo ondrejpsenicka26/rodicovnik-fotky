@@ -866,66 +866,6 @@
 "typ": "budova",
 "url": "http://zscejc.cz/wp-content/uploads/2024/01/p1024140.jpeg",
 "w": 1200
-},
-{
-"alt": "",
-"barva": "#835d35",
-"dh": "f072f3d34d8f6b41",
-"h": 667,
-"jistota": 0.999,
-"ms": true,
-"soubor": "3.webp",
-"stranka": "https://zscejc.cz/o-nas-sd-3/",
-"typ": "interier",
-"url": "http://zscejc.cz/wp-content/uploads/2024/01/sd1.jpg",
-"w": 1000
-}
-],
-"zakladni-skola-a-materska-skola-cesky-tesin-pod-zvonek-844208": [
-{
-"alt": "",
-"barva": "#8c9075",
-"dh": "3f3e1f83e7e37436",
-"h": 900,
-"jistota": 1.0,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD//gA8Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2NjIpLCBxdWFsaXR5ID0gMTAwCv/bAEMAEgwNEA0LEhAOEBQTEhUbLB0bGBgbNicpICxAOURDPzk+PUdQZldHS2FNPT5ZeVphaW1yc3JFVX2GfG+FZnBybv/bAEMBExQUGxcbNB0dNG5JPklubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubv/AABEIAA8AFAMBIgACEQEDEQH/xAAYAAADAQEAAAAAAAAAAAAAAAAAAgUBA//EACMQAAICAQMDBQAAAAAAAAAAAAECAAQDBREhEjFBBhMUkbH/xAAWAQEBAQAAAAAAAAAAAAAAAAABAAP/xAAbEQACAgMBAAAAAAAAAAAAAAAAARETEiFRYf/aAAwDAQACEQMRAD8Ap0Nf06pUTC7Zht5YA/hjZdYr2FLVmBQcdTcbyM2GtkHNfGfOxUTV9rGpRMSKD3AmVrjSLEUeo+ncOysQe4EJzFGmefhp9whY+MY8P//Z",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.podzvonek.cz",
-"typ": "budova",
-"url": "https://www.podzvonek.cz/content/other/galery/2020_04/33988-ZS_SL.JPG",
-"w": 1200
-},
-{
-"alt": "",
-"barva": "#837a74",
-"dh": "1311f13141307067",
-"h": 825,
-"jistota": 0.989,
-"ms": true,
-"soubor": "2.webp",
-"stranka": "https://www.podzvonek.cz",
-"typ": "budova",
-"url": "https://www.podzvonek.cz/content/other/galery/2020_04/33986-ZS_PZ.jpg",
-"w": 1200
-}
-],
-"zakladni-skola-a-materska-skola-jihlava-071525": [
-{
-"alt": "",
-"barva": "#606a71",
-"dh": "f673313133030707",
-"h": 556,
-"jistota": 1.0,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAJABQDASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAwQA/8QAIxAAAQQBAQkAAAAAAAAAAAAAAQACAxEEMQUSEyEjMnKh8f/EABQBAQAAAAAAAAAAAAAAAAAAAAH/xAAYEQADAQEAAAAAAAAAAAAAAAAAElEBAv/aAAwDAQACEQMRAD8ABm1ciVreMGVXPdJFn4jwp5I45BkRskLjYJPpRR6Jh2pbaC4USzxB/TxW150sozqsl+qC8w//2Q==",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://zsplovarna.ji.cz/digitalizujeme-skolu-realizace-investice-narodniho-planu-obnovy-vybaveni-skol-digitalnimi-technologiemi",
-"typ": "budova",
-"url": "https://zsplovarna.ji.cz/image.php?oid=13838033&nid=19411&width=2000",
-"w": 1200
 }
 ],
 "zakladni-skola-a-materska-skola-kosova-hora-000425": [
@@ -999,36 +939,6 @@
 "typ": "budova",
 "url": "https://www.zskrnsko.cz/data/headerfooter/header_images/slideshow.jpg",
 "w": 1200
-}
-],
-"zakladni-skola-a-materska-skola-lenesice-566354": [
-{
-"alt": "1.STUPEŇ",
-"barva": "#857654",
-"dh": "7f9e9694a4e48200",
-"h": 560,
-"jistota": 1.0,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAOABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAABAADBf/EACAQAAICAgICAwAAAAAAAAAAAAECAxEAEgQTITFRcfH/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAwT/xAAaEQACAgMAAAAAAAAAAAAAAAAAAQIDEkFR/9oADAMBAAIRAxEAPwDZudL3sokj02IFr5q8PJL3IznRtlPr9wMe8zg7aoT6HxjYokWMKLCgVQAzO7J7ZRKPAbcOBKDwRkkXYvLOloKFkn7GWFaxij//2Q==",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.zsmslenesice.cz/cs/informace-o-nasi-skole",
-"typ": "budova",
-"url": "https://www.zsmslenesice.cz/system/files/styles/box_800_x_600/private/obrazky/1.STUPEN%CC%8C%20-%20Kni%CC%81z%CC%8Cete%20Va%CC%81clava%206.JPG.webp?itok=9UqU81GO",
-"w": 800
-},
-{
-"alt": "2.STUPEŇ, ŘEDITELSTVÍ",
-"barva": "#898f92",
-"dh": "8702c1b923270f3f",
-"h": 560,
-"jistota": 1.0,
-"ms": true,
-"soubor": "2.webp",
-"stranka": "https://www.zsmslenesice.cz/cs/informace-o-nasi-skole",
-"typ": "budova",
-"url": "https://www.zsmslenesice.cz/system/files/styles/box_800_x_600/private/obrazky/2.STUPEN%CC%8C%20-%20Kni%CC%81z%CC%8Cete%20Va%CC%81clava%20391.JPG.webp?itok=cWoVBO5G",
-"w": 800
 }
 ],
 "zakladni-skola-a-materska-skola-liban-582856": [

@@ -132,39 +132,7 @@
 "w": 720
 }
 ],
-"jinotaj-zs-ms-zlin-140535": [
-{
-"alt": "",
-"barva": "#7b7976",
-"dh": "472f2604132d2031",
-"h": 900,
-"jistota": 1.0,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAPABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAQDBv/EAB4QAAICAwADAQAAAAAAAAAAAAECAxEABCEFEkEy/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAH/xAAWEQEBAQAAAAAAAAAAAAAAAAAAEQH/2gAMAwEAAhEDEQA/AHjZotiNhPIocfn57ZTOiR6pmS3o0VXpzn9GZ9dWb26QQti8rTdkkdSHZH5ZH3JVi4JagnhIujjMxIbJJ6enGLhNf//Z",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.skolajinotaj.cz/",
-"typ": "interier",
-"url": "https://www.skolajinotaj.cz/wp-content/uploads/2026/03/skola.jpg",
-"w": 1200
-}
-],
 "jubilejni-masarykova-zakladni-skola-a-ms-622220": [
-{
-"alt": "",
-"barva": "#817e81",
-"dh": "dfee9e9eced83937",
-"h": 589,
-"jistota": 1.0,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD//gA8Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gMTAwCv/bAEMAEgwNEA0LEhAOEBQTEhUbLB0bGBgbNicpICxAOURDPzk+PUdQZldHS2FNPT5ZeVphaW1yc3JFVX2GfG+FZnBybv/bAEMBExQUGxcbNB0dNG5JPklubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubv/AABEIAA0AFAMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAEAAH/xAAhEAACAwABAwUAAAAAAAAAAAABAgADESEEBRMSQVFhcf/EABUBAQEAAAAAAAAAAAAAAAAAAAEC/8QAGhEBAAIDAQAAAAAAAAAAAAAAAQAhAgMTEv/aAAwDAQACEQMRAD8AT3K2l+sZLXRCMzeDkJfSqLqENEWDyOXsxmPvkO9Fdret1On4Y5A3ZFDUfGCWXM6SpHrY2orENnH4JS8aLwq4PomUezI5k//Z",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.skola-sedliste.cz/fotogalerie",
-"typ": "budova",
-"url": "https://www.skola-sedliste.cz/media/Fotogalerie/132/main42.jpg",
-"w": 890
-},
 {
 "alt": "",
 "barva": "#7d8583",
@@ -1081,36 +1049,6 @@
 "w": 1200
 }
 ],
-"zakladni-skola-a-materska-skola-kozmice-628392": [
-{
-"alt": "",
-"barva": "#5a644e",
-"dh": "5bcbce485494e275",
-"h": 667,
-"jistota": 0.878,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAPABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEAgX/xAAkEAACAgEDAgcAAAAAAAAAAAABAgARAxIhQQUTBBQxMlFxgf/EABYBAQEBAAAAAAAAAAAAAAAAAAEAA//EABcRAQEBAQAAAAAAAAAAAAAAAAARARL/2gAMAwEAAhEDEQA/AEdS6w+TH4cIjIqeurkzPm8bMAGQk7UQQDJu7zpDfcU4Rw4Ke82aPMz73RHQOHM4DBibFnS1C/yEg7uNdipsfG0I1R//2Q==",
-"ms": true,
-"nahled": "3-nahled.webp",
-"soubor": "3.webp",
-"stranka": "https://www.zskozmice.cz/zs/prohlidka.php",
-"typ": "zahrada",
-"url": "https://www.zskozmice.cz/media/Fotogalerie/101/main287.jpg",
-"w": 890
-},
-{
-"alt": "",
-"barva": "#645d53",
-"dh": "c0f0b4b47494345c",
-"h": 667,
-"jistota": 0.894,
-"ms": true,
-"soubor": "4.webp",
-"stranka": "https://www.zskozmice.cz/zs/prohlidka.php",
-"typ": "les",
-"url": "https://www.zskozmice.cz/media/Fotogalerie/101/main288.jpg",
-"w": 890
-}
-],
 "zakladni-skola-a-materska-skola-loucna-nad-desnou-040972": [
 {
 "alt": "",
@@ -1147,21 +1085,6 @@
 ],
 "zakladni-skola-a-materska-skola-nova-rise-608341": [
 {
-"alt": "ZŠ Nová Říše",
-"barva": "#a1a9a8",
-"dh": "31302c4e8f978c2f",
-"h": 500,
-"jistota": 0.999,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2NjIpLCBxdWFsaXR5ID0gOTAK/9sAQwASDA0QDQsSEA4QFBMSFRssHRsYGBs2JykgLEA5REM/OT49R1BmV0dLYU09Pll5WmFpbXJzckVVfYZ8b4VmcHJu/9sAQwETFBQbFxs0HR00bkk+SW5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5u/8AAEQgACAAUAwEiAAIRAQMRAf/EABcAAQADAAAAAAAAAAAAAAAAAAABAwT/xAAfEAACAgIBBQAAAAAAAAAAAAABAgADBBFREhUhgcH/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAQL/xAAaEQEAAgMBAAAAAAAAAAAAAAABAAIREzFB/9oADAMBAAIRAxEAPwDbRbVUOhGytclDoS024tADq9w2Trasd+oiZb2eshUPJHecVfBLseQhHyIiNjGJ/9k=",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.zsnovarise.cz/",
-"typ": "budova",
-"url": "https://www.zsnovarise.cz/admit/class/timthumb/timthumb.php?src=%2Ffiles%2Fimg%2F202108301026_webb1.jpg&ar=1&h=500",
-"w": 1200
-},
-{
 "alt": "Malá družina",
 "barva": "#a4988c",
 "dh": "937971b1f0c7c7d3",
@@ -1189,36 +1112,6 @@
 "stranka": "https://www.zsob.cz",
 "typ": "zahrada",
 "url": "https://www.zsob.cz/storage/content/1731944936_1731944935190.jpeg",
-"w": 1200
-}
-],
-"zakladni-skola-a-materska-skola-rybitvi-158719": [
-{
-"alt": "",
-"barva": "#a09890",
-"dh": "bdf14b4f0f0f1e1f",
-"h": 800,
-"jistota": 1.0,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAANABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAIDBAUG/8QAIRAAAgICAQQDAAAAAAAAAAAAAQIDEQAEUQUSEzEhMkH/xAAWAQEBAQAAAAAAAAAAAAAAAAACAQP/xAAZEQACAwEAAAAAAAAAAAAAAAAAAgEDEUH/2gAMAwEAAhEDEQA/AJz16CWNHgR0LsFdXFkDkH9yxI2une0kkpCCyC1AfBr1j67K9jsArjHlAK+sLWP0q1qc5v8AVNYbJ8P0oVQwzXbT13NtBETyUGGZ7Ask/9k=",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.skolarybitvi.cz/fotogalerie",
-"typ": "budova",
-"url": "https://www.skolarybitvi.cz/uploads/fot06066-f22ce4870764b8a97accecce943ff97f.jpg",
-"w": 1200
-},
-{
-"alt": "",
-"barva": "#99887d",
-"dh": "b83b1b1796173396",
-"h": 800,
-"jistota": 1.0,
-"ms": true,
-"soubor": "3.webp",
-"stranka": "https://www.skolarybitvi.cz/fotogalerie",
-"typ": "budova",
-"url": "https://www.skolarybitvi.cz/uploads/fot06069-7a52f1a3fbb14638944dfa4abd267a90.jpg",
 "w": 1200
 }
 ],

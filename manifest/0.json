@@ -1130,36 +1130,6 @@
 "w": 1200
 }
 ],
-"ou-prs-zs-a-ms-000501": [
-{
-"alt": "",
-"barva": "#647774",
-"dh": "008090240c1213e0",
-"h": 768,
-"jistota": 0.999,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAPABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAABAADBf/EACIQAAICAgEDBQAAAAAAAAAAAAECAAMEETESISIzQ2GCof/EABYBAQEBAAAAAAAAAAAAAAAAAAMBAv/EABwRAAICAgMAAAAAAAAAAAAAAAABAhQDMQRRYf/aAAwDAQACEQMRAD8ACjlT4kga4iqbl9xCPkQlNVq+u6fQHf7ErVWSd9R3xs8SLkOGmYeOMtnWqxBZWrp3VhsGUxx7M2mlUpyLFQcDxOpR7b6Br+n/2Q==",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.ouupb.cz/",
-"typ": "budova",
-"url": "https://www.ouupb.cz/wp-content/uploads/2023/04/ouupb-1-1.webp",
-"w": 1024
-},
-{
-"alt": "",
-"barva": "#5e5d5b",
-"dh": "1f1f3c7ccce6b387",
-"h": 768,
-"jistota": 0.994,
-"ms": true,
-"soubor": "2.webp",
-"stranka": "https://www.ouupb.cz/",
-"typ": "budova",
-"url": "https://www.ouupb.cz/wp-content/uploads/2023/04/ouupb-2-1.webp",
-"w": 1024
-}
-],
 "stredni-skola-frydek-mistek-002281": [
 {
 "alt": "2",
@@ -1220,19 +1190,6 @@
 "w": 1200
 },
 {
-"alt": "",
-"barva": "#83786b",
-"dh": "79c4a59ae54a5333",
-"h": 900,
-"jistota": 0.999,
-"ms": true,
-"soubor": "2.webp",
-"stranka": "https://www.zschvalcov.cz/o-nas/",
-"typ": "interier",
-"url": "https://www.zschvalcov.cz/wp-content/uploads/obrazek_2026-08-24_145957151-scaled.png",
-"w": 1200
-},
-{
 "alt": "Třída Lištiček v novém kabátku",
 "barva": "#877968",
 "dh": "33810113b6860080",
@@ -1244,62 +1201,6 @@
 "typ": "interier",
 "url": "https://www.zschvalcov.cz/wp-content/uploads/obrazek_2026-08-26_141530298.png",
 "w": 1200
-}
-],
-"zakladni-skola-a-materska-skola-ckyne-534142": [
-{
-"alt": "",
-"barva": "#707576",
-"dh": "426d2c311104161a",
-"h": 750,
-"jistota": 0.994,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAPABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMGBf/EACIQAAIBAwQCAwAAAAAAAAAAAAECAwAREgQFITETM0FRYf/EABUBAQEAAAAAAAAAAAAAAAAAAAIB/8QAGxEAAgIDAQAAAAAAAAAAAAAAAAIBEgMRUTH/2gAMAwEAAhEDEQA/AG6DcIZtGuS2lUgFr90w7jA6xLDkZB7FIsOvup2KbkAk2vY0wytfE90php8YOl4UB3DTrwygN8jLqisaPUqyDyxLIw4y/KKNsvS0Q//Z",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.zsckyne.cz/galerie/nove-dopravni-hriste",
-"typ": "budova",
-"url": "https://cdn.odesign.cz/zsckyne/uploads/public/66c/c94/c29/66cc94c2988ce673410071.jpg",
-"w": 1000
-},
-{
-"alt": "",
-"barva": "#6a7075",
-"dh": "ca673d36757555f3",
-"h": 1000,
-"jistota": 0.948,
-"ms": true,
-"soubor": "2.webp",
-"stranka": "https://www.zsckyne.cz/galerie/nove-dopravni-hriste",
-"typ": "zahrada",
-"url": "https://cdn.odesign.cz/zsckyne/uploads/public/66c/c94/b9e/66cc94b9e0a01897660637.jpg",
-"w": 750
-},
-{
-"alt": "",
-"barva": "#737576",
-"dh": "e4ece7651f602440",
-"h": 750,
-"jistota": 0.901,
-"ms": true,
-"soubor": "3.webp",
-"stranka": "https://www.zsckyne.cz/galerie/nove-dopravni-hriste",
-"typ": "budova",
-"url": "https://cdn.odesign.cz/zsckyne/uploads/public/66c/c94/ca8/66cc94ca843b1028065658.jpg",
-"w": 1000
-},
-{
-"alt": "",
-"barva": "#727574",
-"dh": "86fef95d37277eda",
-"h": 750,
-"jistota": 0.624,
-"ms": true,
-"soubor": "4.webp",
-"stranka": "https://www.zsckyne.cz/galerie/nove-dopravni-hriste",
-"typ": "zahrada",
-"url": "https://cdn.odesign.cz/zsckyne/uploads/public/66c/c94/c53/66cc94c539666488530250.jpg",
-"w": 1000
 }
 ],
 "zakladni-skola-a-materska-skola-dolni-bojanovice-606861": [
@@ -1418,23 +1319,6 @@
 "w": 1000
 }
 ],
-"zakladni-skola-a-materska-skola-kostelec-na-hane-610141": [
-{
-"alt": "",
-"barva": "#87929e",
-"dh": "b3f7c99ddeb9bb0f",
-"h": 629,
-"jistota": 0.999,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAKABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAQFA//EACEQAAICAgEEAwAAAAAAAAAAAAECAxEAIQQFEjFhExSB/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQID/8QAFhEBAQEAAAAAAAAAAAAAAAAAABEx/9oADAMBAAIRAxEAPwCxPyJSWCyxoo8lRsfpyXJz/rs8cfIndqDtUh2LrRzBJHNW7Huq7PnFuqM0cyiNigIo9pq9nNNRTMsjSysTyp4yp7SDI2/fnDIvyOdl2JPvDCCv/9k=",
-"ms": true,
-"nahled": "2-nahled.webp",
-"soubor": "2.webp",
-"stranka": "https://www.skolakostelec.cz/",
-"typ": "budova",
-"url": "https://www.skolakostelec.cz/image.php?oid=9036756&nid=20336&width=1280",
-"w": 1200
-}
-],
 "zakladni-skola-a-materska-skola-krinec-515067": [
 {
 "alt": "",
@@ -1466,49 +1350,6 @@
 "stranka": "https://zsnabrezi.cz/materska-skola/",
 "typ": "budova",
 "url": "https://zsnabrezi.cz/wp-content/uploads/2025/11/ms_na_nabrezi.jpeg",
-"w": 1200
-},
-{
-"alt": "",
-"barva": "#ada39a",
-"dh": "080c54d4a4549616",
-"h": 675,
-"jistota": 1.0,
-"ms": true,
-"soubor": "2.webp",
-"stranka": "https://zsnabrezi.cz/jidelna/",
-"typ": "interier",
-"url": "https://zsnabrezi.cz/wp-content/uploads/2025/10/xj8s7Csp9jo-Dining_Room.webp",
-"w": 1200
-},
-{
-"alt": "",
-"barva": "#b7b0a2",
-"dh": "5159391b1b912159",
-"h": 675,
-"jistota": 0.977,
-"ms": true,
-"soubor": "3.webp",
-"stranka": "https://zsnabrezi.cz/jidelna/",
-"typ": "hygiena",
-"url": "https://zsnabrezi.cz/wp-content/uploads/2025/10/TMVeujQ3zuy-Living_Room.webp",
-"w": 1200
-}
-],
-"zakladni-skola-a-materska-skola-okrouhla-145806": [
-{
-"alt": "Malba budovy ZŠ a MŠ Okrouhlá",
-"barva": "#9b735b",
-"dh": "51352d399d960c1c",
-"h": 900,
-"jistota": 0.999,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAPABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFAQP/xAAkEAACAQMDAwUAAAAAAAAAAAABAgMABBEFEjETIUEiUWFx8P/EABYBAQEBAAAAAAAAAAAAAAAAAAQBAv/EABoRAAMBAAMAAAAAAAAAAAAAAAABAhMSIjH/2gAMAwEAAhEDEQA/AF9OZJbVY5Y4GaH0pv4GeSPutNrEJQggttzHzHXWx0Rre46qzFn78gU5NaSMGDytkgAE98Y8j2NH50/GIiZldkR9RtCZ1CQwRgIBgPjPzj9xRVl9LSXDSZZsAbjyaKmrNZyf/9k=",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.zsmsokrouhla.cz/o-nas",
-"typ": "budova",
-"url": "https://static.wixstatic.com/media/da9b31_6218dd61e8b14d02b819e070321183e8~mv2.jpg",
 "w": 1200
 }
 ],

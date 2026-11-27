@@ -1,34 +1,4 @@
 {
-"cirk-zs-logoped-don-bosco-a-ms-logoped-007565": [
-{
-"alt": "",
-"barva": "#7d6e79",
-"dh": "040c7870f898e080",
-"h": 675,
-"jistota": 1.0,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAALABQDASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABQAE/8QAJBAAAgICAAQHAAAAAAAAAAAAAQIDBAARBQYSURMUITFhcYH/xAAVAQEBAAAAAAAAAAAAAAAAAAABAv/EABoRAAICAwAAAAAAAAAAAAAAAAACESESQVH/2gAMAwEAAhEDEQA/AEbvMdKtE3lpFnmB0FG9fe+2D2OartlkRSsCgjfh+5/Th0kMZnZeka0M21KkDunVGDs+u8Wa7FIXRvj5ktKgBlV/lkBOWLV+CcOaFS1RCTvvlhJWS8P/2Q==",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.donbosco.cz/index.php/budoucnost-skoly/stavba-nove-skoly/",
-"typ": "budova",
-"url": "https://www.donbosco.cz/wp-content/uploads/2025/11/ZS-pronajate-tridy-2.-stupne.jpg",
-"w": 1200
-},
-{
-"alt": "",
-"barva": "#75828d",
-"dh": "f3cb35f81bd5e331",
-"h": 675,
-"jistota": 0.999,
-"ms": true,
-"soubor": "3.webp",
-"stranka": "https://www.donbosco.cz/index.php/budoucnost-skoly/stavba-nove-skoly/",
-"typ": "budova",
-"url": "https://www.donbosco.cz/wp-content/uploads/2025/11/CZSL-DB-zadni-strana-budova.jpg",
-"w": 1200
-}
-],
 "lesni-materska-skola-svatosky-127067": [
 {
 "alt": "",
@@ -784,23 +754,6 @@
 "w": 1200
 }
 ],
-"zakladni-skola-a-materska-skola-kamenicky-010613": [
-{
-"alt": "og",
-"barva": "#9d8479",
-"dh": "68761793cba1c9e1",
-"h": 1200,
-"jistota": 0.995,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAbABQDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAABQAEAgP/xAAlEAACAQQCAQMFAAAAAAAAAAABAgMABBESBUEhMVFxEyIjkfH/xAAYAQACAwAAAAAAAAAAAAAAAAABAgADBP/EABoRAQEAAgMAAAAAAAAAAAAAAAABAhEDEiH/2gAMAwEAAhEDEQA/AHSsBAVJR8EEVwiRum8UiSL7g+KEhukEqbMEAI78ZH9rXaXElsohaI4kO2+cj0/XVJ2NonHe2mCrNqyHUgr3VQEUmzzMT6yHvNVGWhZBfIu9tfyLOn43OVx18Vq468V7iCANtGzBSpHjFJ8lBFPaD6qBsHxmsvC2kCOZBGNgcAkk4pNNGPJ5qwk3GW5YlQQD7Gqvdj9xqqKX/9k=",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.zskamenicky.cz/fotogalerie-zs/nova-knihovna",
-"typ": "interier",
-"url": "http://www.zskamenicky.cz/image.php?oid=13875349",
-"w": 900
-}
-],
 "zakladni-skola-a-materska-skola-litohor-611333": [
 {
 "alt": "",
@@ -842,23 +795,6 @@
 "typ": "interier",
 "url": "https://www.skolalitohor.cz/custom/img/slider/3.jpg",
 "w": 809
-}
-],
-"zakladni-skola-a-materska-skola-pteni-610612": [
-{
-"alt": "",
-"barva": "#66674c",
-"dh": "c6c6cfc7c59f9707",
-"h": 548,
-"jistota": 1.0,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2NjIpLCBxdWFsaXR5ID0gODUK/9sAQwASDA0QDQsSEA4QFBMSFRssHRsYGBs2JykgLEA5REM/OT49R1BmV0dLYU09Pll5WmFpbXJzckVVfYZ8b4VmcHJu/9sAQwETFBQbFxs0HR00bkk+SW5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5u/8AAEQgACQAUAwEiAAIRAQMRAf/EABYAAQEBAAAAAAAAAAAAAAAAAAUABv/EACUQAAEDAgUEAwAAAAAAAAAAAAEAAgMEEQUSIUFREzEyNHFyc//EABYBAQEBAAAAAAAAAAAAAAAAAAEAA//EABgRAQEAAwAAAAAAAAAAAAAAAAARARIx/9oADAMBAAIRAxEAPwAg1EktfCKa+aNxsRuOUziuLS1ODmAvLjpmAZwRuj6bwf8AZyXqPQPwFjjhZY9TO4Rg2B1sN1JKl7zfq5SN4o//2Q==",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.zsmspteni.cz/narodni-plan-obnovy-financovano-evropskou-unii-next-generation-eu",
-"typ": "budova",
-"url": "https://www.zsmspteni.cz/files/gallery/1/maxi-skola.jpg",
-"w": 1200
 }
 ],
 "zakladni-skola-a-materska-skola-ratiskovice-607212": [
@@ -934,39 +870,7 @@
 "w": 1200
 }
 ],
-"zakladni-skola-a-materska-skola-sobin-400442": [
-{
-"alt": "Odkaz: https://www.youtube.com/watch?v=pD8y2R86vcQ&t=2s",
-"barva": "#7e8787",
-"dh": "88c8d0d2d2f37658",
-"h": 774,
-"jistota": 1.0,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAANABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAYCAwQF/8QAIhAAAQQBAwUBAAAAAAAAAAAAAQIDBBEAEiExBRMiQVGR/8QAFgEBAQEAAAAAAAAAAAAAAAAAAgAB/8QAGBEAAwEBAAAAAAAAAAAAAAAAAAERAhL/2gAMAwEAAhEDEQA/ANUuY+3KUlt9SB3AmhvtXysj0/qUqXIcSpyu2DR00DRrjOY6XHEebhsq1EjazlTSXo6yWX1IKuSEizk9BSdHth3WylX0e8MS25s1kEJmO+Rs7Dn8wzOhw//Z",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://zsamszlicin.edupage.org/",
-"typ": "budova",
-"url": "https://cloud-6.edupage.org/cloud/ifxabf133828fd0305e_ZS-skola-2024.jpg?z%3A5rx90qwiWrHKCbzSRTz%2BmzC%2Fjk5YRdC%2F%2B8BKtbLWEq1C2X0f%2BLH%2B5Mb19NNVFDYkg%2FwtU1fiB0od%2F6ckf6CjzQ%3D%3D",
-"w": 1200
-}
-],
 "zakladni-skola-a-materska-skola-teplice-002997": [
-{
-"alt": "og",
-"barva": "#8e8676",
-"dh": "13d0b2b47570c6cb",
-"h": 800,
-"jistota": 0.998,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAANABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAQGBf/EACIQAAICAQMEAwAAAAAAAAAAAAECAxEABAVBEhMVIVOSwf/EABQBAQAAAAAAAAAAAAAAAAAAAAL/xAAYEQEAAwEAAAAAAAAAAAAAAAAAAREhIv/aAAwDAQACEQMRAD8A1ptxIdjHIvQKo0DeL+ZKBiZVamr0Lq8l21Wo+eT7Y0sTcSMpb2Spok4OixTpvGmVB350VzxR/MMkJpJ0kKmeRq5vDFFjj//Z",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://zsamsteplice.cz/prohlidka/",
-"typ": "budova",
-"url": "https://zsamsteplice.cz/wp-content/uploads/2026/01/IMG_3905.webp",
-"w": 1200
-},
 {
 "alt": "",
 "barva": "#a4916f",

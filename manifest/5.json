@@ -951,23 +951,6 @@
 "w": 1200
 }
 ],
-"zakladni-skola-a-materska-skola-branany-701935": [
-{
-"alt": "",
-"barva": "#6b6d55",
-"dh": "5ccd9c1c3432336a",
-"h": 542,
-"jistota": 0.801,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAJABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAIEA//EACYQAAIBAwIEBwAAAAAAAAAAAAECAAMEESFREhQxMzRBYXFykbH/xAAXAQADAQAAAAAAAAAAAAAAAAAAAQID/8QAFxEBAQEBAAAAAAAAAAAAAAAAAAESIf/aAAwDAQACEQMRAD8AW2uebV3r4RKWqqumTsPU7yW5u1qoAlPDAny1+xMW8Ofif0Qqd5vYzG0W8OtwpALVOE7E4hJB0hHlL//Z",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.zsamsbranany.cz/",
-"typ": "zahrada",
-"url": "https://www.zsamsbranany.cz/image.php?oid=9208621&nid=20371&width=2000",
-"w": 1200
-}
-],
 "zakladni-skola-a-materska-skola-bravantice-624753": [
 {
 "alt": "Škola v Bravanticích",
@@ -1181,19 +1164,6 @@
 "typ": "zahrada",
 "url": "https://www.ssplbc.cz/images/zakladni-skola/nove-foto-na-uvod/IMG_1006.jpg",
 "w": 1200
-},
-{
-"alt": "",
-"barva": "#72736e",
-"dh": "1b333f1b078f0f0f",
-"h": 800,
-"jistota": 0.947,
-"ms": true,
-"soubor": "4.webp",
-"stranka": "https://www.ssplbc.cz/",
-"typ": "budova",
-"url": "https://www.ssplbc.cz/images/zakladni-skola/nove-foto-na-uvod/IMG_1103.jpg",
-"w": 1200
 }
 ],
 "zakladni-skola-a-materska-skola-okrouhlice-580292": [
@@ -1344,23 +1314,6 @@
 "typ": "interier",
 "url": "https://www.zsrudolfov.cz/data/editor/236cs_2_big.jpg?gcm_date=1724732653",
 "w": 1024
-}
-],
-"zakladni-skola-a-materska-skola-tasovice-012115": [
-{
-"alt": "",
-"barva": "#8f8d87",
-"dh": "e0f8c4686a3e3c3d",
-"h": 555,
-"jistota": 1.0,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2NjIpLCBxdWFsaXR5ID0gNzUK/9sAQwASDA0QDQsSEA4QFBMSFRssHRsYGBs2JykgLEA5REM/OT49R1BmV0dLYU09Pll5WmFpbXJzckVVfYZ8b4VmcHJu/9sAQwETFBQbFxs0HR00bkk+SW5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5u/8AAEQgACQAUAwEiAAIRAQMRAf/EABgAAAMBAQAAAAAAAAAAAAAAAAAEBgEF/8QAJRAAAQMDAQkBAAAAAAAAAAAAAQACEQMEBTEGEiEyMzRhcXKB/8QAFAEBAAAAAAAAAAAAAAAAAAAAAv/EABgRAQEBAQEAAAAAAAAAAAAAAAEAAhIR/9oADAMBAAIRAxEAPwBgZEXFMuYWS3UF8cVj8vbUI36lVjokwJ/NVz8b2g+ik77rt9hB06ZeBUdPae1c2SXt8FhQpk8xQl2x5v/Z",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.zstasovice.cz/",
-"typ": "budova",
-"url": "https://www.zstasovice.cz/data/headerfooter/header_images/img8545.jpg",
-"w": 1200
 }
 ],
 "zakladni-skola-a-materska-skola-zdislavice-510413": [

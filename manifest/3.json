@@ -759,23 +759,6 @@
 "w": 1200
 }
 ],
-"ms-zs-a-ss-gellnerka-brno-023358": [
-{
-"alt": "",
-"barva": "#858486",
-"dh": "838f8e0705290303",
-"h": 642,
-"jistota": 1.0,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2NjIpLCBxdWFsaXR5ID0gNzAK/9sAQwASDA0QDQsSEA4QFBMSFRssHRsYGBs2JykgLEA5REM/OT49R1BmV0dLYU09Pll5WmFpbXJzckVVfYZ8b4VmcHJu/9sAQwETFBQbFxs0HR00bkk+SW5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5u/8AAEQgACwAUAwEiAAIRAQMRAf/EABgAAAMBAQAAAAAAAAAAAAAAAAAFBgME/8QAIBAAAgMAAgEFAAAAAAAAAAAAAQIAAxEEMRIFITJRkf/EABUBAQEAAAAAAAAAAAAAAAAAAAIA/8QAGhEAAgMBAQAAAAAAAAAAAAAAAAECESEDEv/aAAwDAQACEQMRAD8A4PSfFuQttqOUXsp3KR+ZSK8pBrYj4kkn93JHU2OqkA4D3HvAtcpY2+5GnBkK6uInCzV7Kg51dP2WhElvJuF9o8zgaEPtvSpLD//Z",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.gellnerka.cz/ss/",
-"typ": "budova",
-"url": "https://www.gellnerka.cz/wp-content/uploads/slider/cache/3c2982577b49690bee475f336abc0c83/hero-sekce-foto.jpg",
-"w": 1200
-}
-],
 "zakladni-skola-a-materska-skola-brezolupy-612321": [
 {
 "alt": "og",
@@ -825,23 +808,6 @@
 "typ": "interier",
 "url": "https://www.zsdlouhaves.cz/resizer/resizer.aspx?w=960&img=/zsdlouhaves/user/foto/20220107_123227.jpg",
 "w": 960
-}
-],
-"zakladni-skola-a-materska-skola-jarov-068397": [
-{
-"alt": "",
-"barva": "#72766f",
-"dh": "373737771f3f0f0f",
-"h": 788,
-"jistota": 0.961,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAANABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMFAQb/xAAiEAACAQMEAgMAAAAAAAAAAAABAhEAAwQFEiExEyJBUXH/xAAWAQEBAQAAAAAAAAAAAAAAAAABAAL/xAAXEQEBAQEAAAAAAAAAAAAAAAAAARFR/9oADAMBAAIRAxEAPwBuiZ2ecRsjzve8swhaSDPzNY2pZ9jDZcpri3JYgshI74k1H0HMu4pKWz6O4JX8qnrl/bZhV5bkkms6rOOZv5DPedg4EmSAvE0Ugsdx67+qKQ//2Q==",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.zsjarov.cz/o-skole/zs-jarov-jidelna-2/",
-"typ": "zahrada",
-"url": "https://i0.wp.com/www.zsjarov.cz/wp-content/uploads/2023/09/zs-jarov-jidelna-2.jpg?ssl=1",
-"w": 1181
 }
 ],
 "zakladni-skola-a-materska-skola-lazne-kynzvart-541271": [
@@ -1146,19 +1112,6 @@
 "typ": "budova",
 "url": "https://pspbystrice.cz/wp-content/uploads/2025/09/psp-bystrice-skola1-1.webp",
 "w": 1200
-},
-{
-"alt": "",
-"barva": "#a3917b",
-"dh": "0f06260e9989dd9b",
-"h": 530,
-"jistota": 0.865,
-"ms": true,
-"soubor": "4.webp",
-"stranka": "https://pspbystrice.cz/",
-"typ": "interier",
-"url": "https://pspbystrice.cz/wp-content/uploads/2025/09/psp-bystrice-ucebna2.webp",
-"w": 943
 }
 ]
 }

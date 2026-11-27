@@ -1097,36 +1097,6 @@
 "w": 1200
 }
 ],
-"zakladni-skola-a-materska-skola-rovecne-616211": [
-{
-"alt": "",
-"barva": "#7e7970",
-"dh": "2594dd87c48eb9b8",
-"h": 900,
-"jistota": 1.0,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAPABQDASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAAUE/8QAJBAAAgEDBAAHAAAAAAAAAAAAAQIDAAQREhMhMRQyUWGBkaH/xAAWAQEBAQAAAAAAAAAAAAAAAAABAAL/xAAWEQEBAQAAAAAAAAAAAAAAAAAAESH/2gAMAwEAAhEDEQA/AA8Il2kYZNvbOQznzfI/K2MLeKLMTlkHR7J+qmwWouLiTdLaQpIKnnNYbmdVlVBEilemXI59e+6yYtNcRZ41N7gUqUjz4JEpIJyKVYX/2Q==",
-"ms": true,
-"nahled": "2-nahled.webp",
-"soubor": "2.webp",
-"stranka": "https://www.zsrovecne.cz/skolni-druzina/interier/",
-"typ": "interier",
-"url": "https://www.zsrovecne.cz/wp-content/uploads/2026/03/img_2899-scaled.jpg",
-"w": 1200
-},
-{
-"alt": "",
-"barva": "#8b8176",
-"dh": "214117191c8d874d",
-"h": 900,
-"jistota": 1.0,
-"ms": true,
-"soubor": "3.webp",
-"stranka": "https://www.zsrovecne.cz/skolni-druzina/interier/",
-"typ": "interier",
-"url": "https://www.zsrovecne.cz/wp-content/uploads/2026/03/img_2902-scaled.jpg",
-"w": 1200
-}
-],
 "zakladni-skola-a-materska-skola-skalsko-047011": [
 {
 "alt": "",
@@ -1154,23 +1124,6 @@
 "stranka": "https://www.zsskalsko.cz/",
 "typ": "interier",
 "url": "https://www.zsskalsko.cz/files/img/202512090916_20251203_100317.jpg",
-"w": 1200
-}
-],
-"zakladni-skola-a-materska-skola-trebarov-587406": [
-{
-"alt": "",
-"barva": "#909290",
-"dh": "cbe79694829b9ce8",
-"h": 513,
-"jistota": 1.0,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAJABQDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAYCAwT/xAAkEAACAgEDAgcAAAAAAAAAAAABAgADMQQREgVxITI0QmFysf/EABYBAQEBAAAAAAAAAAAAAAAAAAECBP/EABgRAQEAAwAAAAAAAAAAAAAAAAABAhFB/9oADAMBAAIRAxEAPwDa/Wt72XnWpGF5YkT1tRyQ3qpwDvjf9itf5X7w0vqE7iVQaKrNHZWHet2Y5I8QfkQlHsT6wmO53g0//9k=",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.zstrebarov.cz/",
-"typ": "budova",
-"url": "https://www.zstrebarov.cz/image.php?oid=10186535&nid=21044&width=2000",
 "w": 1200
 }
 ],
