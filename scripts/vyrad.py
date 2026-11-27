@@ -19,7 +19,7 @@ for cesta in seznam:
     podle_slugu.setdefault(slug, set()).add(soubor)
     zaznam[cesta] = duvod
 
-for mf in glob.glob("manifest/*.json"):
+for mf in glob.glob("manifest*/*.json"):
     m = json.load(open(mf))
     zmena = False
     for slug, soubory in podle_slugu.items():
