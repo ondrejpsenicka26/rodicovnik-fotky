@@ -1,0 +1,92 @@
+{
+"havirovske-slunicko-detska-skupina-ds01666": [
+{
+"alt": "",
+"barva": "#7f8d9e",
+"dh": "243262667660a000",
+"h": 600,
+"jistota": 0.996,
+"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAPABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAEFA//EACQQAAIBAwMDBQAAAAAAAAAAAAECAwAEEQUSIQZBYRMiMTJy/8QAFAEBAAAAAAAAAAAAAAAAAAAAA//EABkRAQEAAwEAAAAAAAAAAAAAAAEAAgMREv/aAAwDAQACEQMRAD8Ad1PJBZyyoQ7LyOO1PSdYkjtplvWk9KL3Kyj6nutZF5p0ZBGuCR8mqNhZQKjLcxq25txAzily2CR460Zt1BbbUZZ3bcuewK+D5oqgun2GOLaID8UUPWXy3//Z",
+"ms": false,
+"nahled": "1-nahled.webp",
+"soubor": "1.webp",
+"stranka": "https://www.nemocnicehavirov.cz/o-nas/spolecenska-odpovednost",
+"typ": "budova",
+"url": "https://www.nemocnicehavirov.cz/images-crop/0x0/page/67/bikesharing.jpg.webp",
+"w": 800
+},
+{
+"alt": "",
+"barva": "#abab77",
+"dh": "383078021c532d2d",
+"h": 786,
+"jistota": 1.0,
+"ms": false,
+"soubor": "2.webp",
+"stranka": "https://www.nemocnicehavirov.cz/o-nas/spolecenska-odpovednost",
+"typ": "interier",
+"url": "https://www.nemocnicehavirov.cz/images-crop/0x0/page/67/detska-skupina.jpg.webp",
+"w": 1179
+}
+],
+"materska-skola-v-zahrade-564670": [
+{
+"alt": "",
+"barva": "#6e8899",
+"dh": "f357e1a02723defc",
+"h": 667,
+"jistota": 0.998,
+"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAANABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIFBAb/xAAfEAACAQUAAwEAAAAAAAAAAAABAgMABBESMRMVIUH/xAAWAQEBAQAAAAAAAAAAAAAAAAADAAH/xAAaEQACAgMAAAAAAAAAAAAAAAAAAhNRARRB/9oADAMBAAIRAxEAPwDVJcR6s0ahlXOTsPyliuEaNZGjKqVDd4KkC+ubeHxxSBYSTmIINTntJ7a7jUmN1UL8A15STvYWumOFaee13z5IjkZGQaK5xp9zsyKSfvBRWzsUK2f/2Q==",
+"ms": true,
+"nahled": "1-nahled.webp",
+"soubor": "1.webp",
+"stranka": "https://msvzahrade.cz/o-nas/",
+"typ": "budova",
+"url": "https://msvzahrade.cz/wp-content/uploads/2025/11/skola-zahrada.jpg",
+"w": 1000
+},
+{
+"alt": "",
+"barva": "#877c76",
+"dh": "7f8f0b269a91e272",
+"h": 900,
+"jistota": 0.996,
+"ms": true,
+"soubor": "2.webp",
+"stranka": "https://msvzahrade.cz/ptacci-modracci/",
+"typ": "interier",
+"url": "https://msvzahrade.cz/wp-content/uploads/2026/11/Foto_MP_1-scaled.jpg",
+"w": 1200
+},
+{
+"alt": "",
+"barva": "#b79160",
+"dh": "8d0d0d09d43b83c1",
+"h": 900,
+"jistota": 0.993,
+"ms": true,
+"soubor": "3.webp",
+"stranka": "https://msvzahrade.cz/ptacci-zlutacci/",
+"typ": "interier",
+"url": "https://msvzahrade.cz/wp-content/uploads/2026/08/Trida-2026.jpg",
+"w": 1200
+}
+],
+"zakladni-skola-a-materska-skola-huntirov-563151": [
+{
+"alt": "Béžovo-červená třípatrová budova s mnoha velkými okny a nápisem ŠKOLA nad vchodem, stojící za slunečného dne vedle tiché",
+"barva": "#bfa99b",
+"dh": "aeaeaaab29010784",
+"h": 592,
+"jistota": 0.999,
+"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2NjIpLCBxdWFsaXR5ID0gOTAK/9sAQwASDA0QDQsSEA4QFBMSFRssHRsYGBs2JykgLEA5REM/OT49R1BmV0dLYU09Pll5WmFpbXJzckVVfYZ8b4VmcHJu/9sAQwETFBQbFxs0HR00bkk+SW5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5u/8AAEQgADAAUAwEiAAIRAQMRAf/EABgAAAIDAAAAAAAAAAAAAAAAAAAGAgME/8QAIxAAAgIBAwMFAAAAAAAAAAAAAQMAAgQRIXEFEiIyQVFh8P/EABUBAQEAAAAAAAAAAAAAAAAAAAID/8QAGBEBAQEBAQAAAAAAAAAAAAAAAQARElH/2gAMAwEAAhEDEQA/ANjqYrWObZhPcSR5H3PMqYjFaRXS1tPgH7jNXHTX0pWOKiTAAGwA4k+X2p1LmLk43T1lRVk72NvChI/bQjHrCMUM2CC7f//Z",
+"ms": true,
+"nahled": "1-nahled.webp",
+"soubor": "1.webp",
+"stranka": "https://skola-huntirov.cz/materska-skola/",
+"typ": "budova",
+"url": "https://skola-huntirov.cz/wp-content/uploads/2026/04/skola_huntirov_budova.jpg",
+"w": 1028
+}
+]
+}
