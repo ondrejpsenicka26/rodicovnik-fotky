@@ -205,62 +205,6 @@
 "w": 1200
 }
 ],
-"materska-skola-slany-511649": [
-{
-"alt": "",
-"barva": "#838987",
-"dh": "003c304040000b00",
-"h": 959,
-"jistota": 0.995,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAQABQDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAYBBAX/xAAiEAABBAEDBQEAAAAAAAAAAAABAgMEEQAGEiEFEzFBwWL/xAAVAQEBAAAAAAAAAAAAAAAAAAAAAf/EABcRAQEBAQAAAAAAAAAAAAAAAAEAMRH/2gAMAwEAAhEDEQA/ANRjUDUeKlTrCy4QKAIon5kjU7qyNsZtIuuVk/MU2IUk8d8LHoEmhl9qBMu0JQefIOOrtADJ4gSxMjB4J22aq7wxMTG6ygbW2nQn8qoYZZf/2Q==",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://rozcestnik.skolkyslansko.cz/materska-skola-u-labuti",
-"typ": "budova",
-"url": "https://rozcestnik.skolkyslansko.cz/ps/public-gallery/65202617030428/imgi-4-no-img.jpg",
-"w": 1200
-},
-{
-"alt": "",
-"barva": "#80766e",
-"dh": "3113045154cb6d05",
-"h": 899,
-"jistota": 1.0,
-"ms": true,
-"soubor": "2.webp",
-"stranka": "https://rozcestnik.skolkyslansko.cz/materska-skola-u-panka",
-"typ": "interier",
-"url": "https://rozcestnik.skolkyslansko.cz/ps/public-gallery/652026170229914/medvidci.jpg",
-"w": 1200
-},
-{
-"alt": "",
-"barva": "#646e53",
-"dh": "6b6be7e36d9d3d77",
-"h": 900,
-"jistota": 1.0,
-"ms": true,
-"soubor": "3.webp",
-"stranka": "https://rozcestnik.skolkyslansko.cz/materska-skola-hrdliv",
-"typ": "zahrada",
-"url": "https://rozcestnik.skolkyslansko.cz/ps/public-gallery/652026171655322/zahrada-2.jpg",
-"w": 1200
-},
-{
-"alt": "",
-"barva": "#75787f",
-"dh": "7e3f1b4b48d0790f",
-"h": 900,
-"jistota": 0.985,
-"ms": true,
-"soubor": "4.webp",
-"stranka": "https://rozcestnik.skolkyslansko.cz/materska-skola-u-labuti",
-"typ": "budova",
-"url": "https://rozcestnik.skolkyslansko.cz/ps/public-gallery/65202617030428/imgi-12-img-20200422-144951.jpg",
-"w": 1200
-}
-],
 "materska-skola-valasske-mezirici-863765": [
 {
 "alt": "og",
