@@ -59,49 +59,6 @@
 "w": 1200
 }
 ],
-"lesni-materska-skola-teptin-085861": [
-{
-"alt": "og",
-"barva": "#989ca3",
-"dh": "11610d8a46570b03",
-"h": 630,
-"jistota": 0.999,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAKABQDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAUCAwT/xAAhEAACAQQCAgMAAAAAAAAAAAABAgMABBEhEjEiYRNBkf/EABYBAQEBAAAAAAAAAAAAAAAAAAIAAf/EABkRAAIDAQAAAAAAAAAAAAAAAAECAAMRQf/aAAwDAQACEQMRAD8AvisIWMRLqVkTkMHDA56IrTHbWiKxBjHxg8zxLkH1kb/KQhmRgEYqM/RxTuy8oo3O2BOGPY1WtY57IIo5JTwWs0pZ5QraBCoSBr1RS2UlZpAuvI9UUhawGQmtSdn/2Q==",
-"ms": false,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://skolateptin.cz/",
-"typ": "budova",
-"url": "https://skolateptin.cz/og-skola-teptin.jpg",
-"w": 1200
-},
-{
-"alt": "Hřiště s umělým povrchem u budovy školy, oplocené, s basketbalovým košem",
-"barva": "#718199",
-"dh": "f07060200b4a8d09",
-"h": 683,
-"jistota": 0.897,
-"ms": false,
-"soubor": "3.webp",
-"stranka": "https://skolateptin.cz/",
-"typ": "zahrada",
-"url": "https://skolateptin.cz/fotky/uvod/hriste.jpg",
-"w": 1024
-},
-{
-"alt": "Budova Základní školy Těptín z ulice, na střeše kopule observatoře",
-"barva": "#8792a1",
-"dh": "02114189c2571bc3",
-"h": 683,
-"jistota": 1.0,
-"ms": false,
-"soubor": "4.webp",
-"stranka": "https://skolateptin.cz/",
-"typ": "budova",
-"url": "https://skolateptin.cz/fotky/uvod/budova.jpg",
-"w": 1024
-}
-],
 "masarykova-zs-a-ms-000603": [
 {
 "alt": "",
