@@ -1,208 +1,522 @@
 {
- "https://ms24.plzen.eu": [
+ "http://ms-zichovec.cz": [
   {
-   "varianta": "https://ms24.plzen.eu",
+   "varianta": "http://ms-zichovec.cz",
    "stav": 200,
-   "final": "https://ms24.plzen.eu",
-   "titulek": "24. mateřská škola Plzeň",
-   "delka": 351,
-   "ms": 14
+   "final": "https://www.mszichovec.cz/",
+   "titulek": "Mateřská škola Zichovec",
+   "delka": 439,
+   "ms": 11
   }
  ],
- "https://ms24.plzen-edu.cz": [
+ "http://mslednacekhyskov.estranky.cz": [
   {
-   "varianta": "https://ms24.plzen-edu.cz",
-   "stav": "<urlopen error timed out>"
-  },
-  {
-   "varianta": "https://www.ms24.plzen-edu.cz/",
-   "stav": "<urlopen error timed out>"
-  },
-  {
-   "varianta": "http://ms24.plzen-edu.cz/",
-   "stav": "<urlopen error timed out>"
-  },
-  {
-   "varianta": "http://www.ms24.plzen-edu.cz/",
-   "stav": "<urlopen error timed out>"
+   "varianta": "http://mslednacekhyskov.estranky.cz",
+   "stav": 200,
+   "final": "https://www.mslednacekhyskov.cz/",
+   "titulek": "Mateřská škola ledňáček Hýskov",
+   "delka": 617,
+   "ms": 21
   }
  ],
- "https://ms44.plzen.eu": [
+ "http://skolka.cakovicky.cz/index.htm": [
   {
-   "varianta": "https://ms44.plzen.eu",
+   "varianta": "http://skolka.cakovicky.cz/index.htm",
    "stav": 200,
-   "final": "https://ms44.plzen.eu",
-   "titulek": "44. mateřská škola | Srdíčková školička",
-   "delka": 126,
+   "final": "https://skolkacakovicky.cz/",
+   "titulek": "Home - Mateřská škola Čakovičky",
+   "delka": 633,
+   "ms": 18
+  }
+ ],
+ "http://skolka.zichovice.cz": [
+  {
+   "varianta": "http://skolka.zichovice.cz",
+   "stav": 200,
+   "final": "https://www.mszichovice.cz/",
+   "titulek": "Úvod",
+   "delka": 191,
    "ms": 5
   }
  ],
- "https://ms44.plzen-edu.cz": [
+ "http://skoly.pb.cz/19MS": [
   {
-   "varianta": "https://ms44.plzen-edu.cz",
+   "varianta": "http://skoly.pb.cz/19MS",
    "stav": 200,
-   "final": "https://ms44.plzen-edu.cz",
-   "titulek": "Success!",
-   "delka": 10,
-   "ms": 0
-  },
-  {
-   "varianta": "https://www.ms44.plzen-edu.cz/",
-   "stav": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
-  },
-  {
-   "varianta": "http://ms44.plzen-edu.cz/",
-   "stav": 200,
-   "final": "https://ms44.plzen-edu.cz/",
-   "titulek": "Success!",
-   "delka": 10,
-   "ms": 0
-  },
-  {
-   "varianta": "http://www.ms44.plzen-edu.cz/",
-   "stav": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+   "final": "https://msrybicka.cz/",
+   "titulek": "Mateřská škola Rybička | Malá školka, velké srdce. Radost hrát si, růst a učit se.",
+   "delka": 526,
+   "ms": 12
   }
  ],
- "https://ms49.plzen.eu": [
+ "http://skoly.pb.cz/1MS": [
   {
-   "varianta": "https://ms49.plzen.eu",
+   "varianta": "http://skoly.pb.cz/1MS",
    "stav": 200,
-   "final": "https://ms49.plzen.eu",
-   "titulek": "49. mateřská škola Plzeň",
-   "delka": 193,
+   "final": "https://msvzahradepb.cz/",
+   "titulek": "Mateřská škola V Zahradě | Mateřská škola – Příbram",
+   "delka": 585,
+   "ms": 12
+  }
+ ],
+ "http://www.lesnims.cz": [
+  {
+   "varianta": "http://www.lesnims.cz",
+   "stav": 200,
+   "final": "https://www.asociaceelementy.cz/",
+   "titulek": "Elementy - asociace elementárního vzdělávání v přírodě | Elementy - asociace elementárního vzdělávání v přírodě",
+   "delka": 2002,
+   "ms": 34
+  }
+ ],
+ "http://www.msjakobiho.cz": [
+  {
+   "varianta": "http://www.msjakobiho.cz",
+   "stav": 200,
+   "final": "https://www.msprahapetrovice.cz/",
+   "titulek": "Mateřská škola Praha–Petrovice, příspěvková organizace",
+   "delka": 804,
+   "ms": 32
+  }
+ ],
+ "http://www.mskobylnice.tode.cz": [
+  {
+   "varianta": "http://www.mskobylnice.tode.cz",
+   "stav": 200,
+   "final": "https://www.mskobylnice.cz/materskaskola/aktuality/",
+   "titulek": "Mateřská škola - Aktuality | MŠ Kobylnice",
+   "delka": 311,
+   "ms": 9
+  }
+ ],
+ "http://www.msnerudova.net.tvtrinec.cz": [
+  {
+   "varianta": "http://www.msnerudova.net.tvtrinec.cz",
+   "stav": 200,
+   "final": "https://skolka-trinec.cz/",
+   "titulek": "MŠ Třinec Nerudova – Oficiální webové stránky mateřské školy Nerudova, Machová a SNP Třinec (Květinka)",
+   "delka": 538,
+   "ms": 14
+  }
+ ],
+ "http://www.msvetrnikdobris.webnode.cz": [
+  {
+   "varianta": "http://www.msvetrnikdobris.webnode.cz",
+   "stav": 200,
+   "final": "https://www.5msdobris.cz/",
+   "titulek": "5. MŠ Dobříš",
+   "delka": 219,
+   "ms": 12
+  }
+ ],
+ "http://www.msvinicna.cz": [
+  {
+   "varianta": "http://www.msvinicna.cz",
+   "stav": 200,
+   "final": "https://ms-vinicna.joo-sol.cz/",
+   "titulek": "Domovská",
+   "delka": 289,
+   "ms": 13
+  }
+ ],
+ "http://www.mzszdanice.cz": [
+  {
+   "varianta": "http://www.mzszdanice.cz",
+   "stav": 200,
+   "final": "https://mzsmszdanice.cz/",
+   "titulek": "Masarykova ZŠ a MŠ Ždánice",
+   "delka": 1062,
+   "ms": 18
+  }
+ ],
+ "http://www.skola-krizanky.cz": [
+  {
+   "varianta": "http://www.skola-krizanky.cz",
+   "stav": 200,
+   "final": "https://www.zskrizanky.cz/",
+   "titulek": "ZŠ a MŠ Moravské Křižánky",
+   "delka": 394,
+   "ms": 14
+  }
+ ],
+ "http://www.skolabrloh.webnode.cz": [
+  {
+   "varianta": "http://www.skolabrloh.webnode.cz",
+   "stav": 200,
+   "final": "https://www.zsbrloh.cz/",
+   "titulek": "Základní škola a Mateřská škola Brloh",
+   "delka": 674,
+   "ms": 14
+  }
+ ],
+ "http://www.skolasopotnice.cz": [
+  {
+   "varianta": "http://www.skolasopotnice.cz",
+   "stav": 200,
+   "final": "https://www.zssopotnice.cz/",
+   "titulek": "Úvod - Základní škola a mateřská škola Sopotnice",
+   "delka": 776,
    "ms": 6
   }
  ],
- "https://ms49.plzen-edu.cz": [
+ "http://www.skolkahrou.cz": [
   {
-   "varianta": "https://ms49.plzen-edu.cz",
-   "stav": "<urlopen error timed out>"
-  },
-  {
-   "varianta": "https://www.ms49.plzen-edu.cz/",
-   "stav": "<urlopen error timed out>"
-  },
-  {
-   "varianta": "http://ms49.plzen-edu.cz/",
-   "stav": "<urlopen error timed out>"
-  },
-  {
-   "varianta": "http://www.ms49.plzen-edu.cz/",
-   "stav": "<urlopen error timed out>"
+   "varianta": "http://www.skolkahrou.cz",
+   "stav": 200,
+   "final": "http://www.msuletiste.cz/",
+   "titulek": "Mateřská škola U Letiště | MŠ Liberec",
+   "delka": 448,
+   "ms": 35
   }
  ],
- "https://ms55.plzen.eu": [
+ "http://www.trnova.cz/zs-a-spolky/zakladni-skola": [
   {
-   "varianta": "https://ms55.plzen.eu",
+   "varianta": "http://www.trnova.cz/zs-a-spolky/zakladni-skola",
    "stav": 200,
-   "final": "https://ms55.plzen.eu",
-   "titulek": "Úvod - 55. MŠ Plzeň",
+   "final": "https://www.zsmstrnova.cz/",
+   "titulek": "Integrovaná základní a Mateřská škola v Trnové",
+   "delka": 275,
+   "ms": 9
+  }
+ ],
+ "http://www.zsmsvraz.cz": [
+  {
+   "varianta": "http://www.zsmsvraz.cz",
+   "stav": 200,
+   "final": "https://www.zs-msvraz.cz/",
+   "titulek": "ZŠ a MŠ Vráž - Oficiální stránky ZŠ a MŠ Vráž",
+   "delka": 647,
+   "ms": 16
+  }
+ ],
+ "http://www.zsrudnik.cz": [
+  {
+   "varianta": "http://www.zsrudnik.cz",
+   "stav": 200,
+   "final": "https://zsrudnik.cz/",
+   "titulek": "Základní a Mateřská škola Rudník",
+   "delka": 341,
+   "ms": 8
+  }
+ ],
+ "http://zsmskrenovice.skolniweb.cz": [
+  {
+   "varianta": "http://zsmskrenovice.skolniweb.cz",
+   "stav": 200,
+   "final": "https://www.zsmskrenovice.cz/",
+   "titulek": "Domů | Základní škola a Mateřská škola Křenovice",
+   "delka": 885,
+   "ms": 27
+  }
+ ],
+ "http://zsmsmnetes.rete.cz": [
+  {
+   "varianta": "http://zsmsmnetes.rete.cz",
+   "stav": 200,
+   "final": "https://zsmsmnetes.cz/",
+   "titulek": "Základní škola a mateřská škola Mnetěš  | Úvodní stránka",
+   "delka": 1085,
+   "ms": 30
+  }
+ ],
+ "https://5msdobris.cz": [
+  {
+   "varianta": "https://5msdobris.cz",
+   "stav": 200,
+   "final": "https://www.5msdobris.cz/",
+   "titulek": "5. MŠ Dobříš",
+   "delka": 219,
+   "ms": 12
+  }
+ ],
+ "https://asociaceelementy.cz": [
+  {
+   "varianta": "https://asociaceelementy.cz",
+   "stav": 200,
+   "final": "https://www.asociaceelementy.cz/",
+   "titulek": "Elementy - asociace elementárního vzdělávání v přírodě | Elementy - asociace elementárního vzdělávání v přírodě",
+   "delka": 2002,
+   "ms": 34
+  }
+ ],
+ "https://edu-kids.cz": [
+  {
+   "varianta": "https://edu-kids.cz",
+   "stav": 200,
+   "final": "https://edu-kids.cz",
+   "titulek": "Edu Kids – Soukromé mateřské školy",
+   "delka": 765,
+   "ms": 23
+  }
+ ],
+ "https://mesto-dubi.cz": [
+  {
+   "varianta": "https://mesto-dubi.cz",
+   "stav": 200,
+   "final": "https://www.mesto-dubi.cz/",
+   "titulek": "Město Dubí - Oficiální stránky města DUBÍ",
+   "delka": 1353,
+   "ms": 1
+  }
+ ],
+ "https://ms-vinicna.joo-sol.cz": [
+  {
+   "varianta": "https://ms-vinicna.joo-sol.cz",
+   "stav": 200,
+   "final": "https://ms-vinicna.joo-sol.cz",
+   "titulek": "Domovská",
+   "delka": 289,
+   "ms": 13
+  }
+ ],
+ "https://msbykev.cz": [
+  {
+   "varianta": "https://msbykev.cz",
+   "stav": 200,
+   "final": "https://www.msbykev.cz/",
+   "titulek": "MŠ Býkev - Oficiální stránky MŠ Býkev",
+   "delka": 332,
+   "ms": 9
+  }
+ ],
+ "https://mskobylnice.cz": [
+  {
+   "varianta": "https://mskobylnice.cz",
+   "stav": 200,
+   "final": "https://mskobylnice.cz/materskaskola/aktuality/",
+   "titulek": "Mateřská škola - Aktuality | MŠ Kobylnice",
+   "delka": 311,
+   "ms": 9
+  }
+ ],
+ "https://mslednacekhyskov.cz": [
+  {
+   "varianta": "https://mslednacekhyskov.cz",
+   "stav": 200,
+   "final": "https://www.mslednacekhyskov.cz/",
+   "titulek": "Mateřská škola ledňáček Hýskov",
+   "delka": 617,
+   "ms": 21
+  }
+ ],
+ "https://msprahapetrovice.cz": [
+  {
+   "varianta": "https://msprahapetrovice.cz",
+   "stav": 200,
+   "final": "https://www.msprahapetrovice.cz/",
+   "titulek": "Mateřská škola Praha–Petrovice, příspěvková organizace",
+   "delka": 804,
+   "ms": 32
+  }
+ ],
+ "https://msrudnik.cz": [
+  {
+   "varianta": "https://msrudnik.cz",
+   "stav": 200,
+   "final": "https://msrudnik.cz",
+   "titulek": "Mateřská škola Rudník",
+   "delka": 413,
+   "ms": 13
+  }
+ ],
+ "https://msrybicka.cz": [
+  {
+   "varianta": "https://msrybicka.cz",
+   "stav": 200,
+   "final": "https://msrybicka.cz",
+   "titulek": "Mateřská škola Rybička | Malá školka, velké srdce. Radost hrát si, růst a učit se.",
+   "delka": 526,
+   "ms": 12
+  }
+ ],
+ "https://msuletiste.cz": [
+  {
+   "varianta": "https://msuletiste.cz",
+   "stav": 200,
+   "final": "https://www.msuletiste.cz/",
+   "titulek": "Mateřská škola U Letiště | MŠ Liberec",
+   "delka": 448,
+   "ms": 35
+  }
+ ],
+ "https://msvzahradepb.cz": [
+  {
+   "varianta": "https://msvzahradepb.cz",
+   "stav": 200,
+   "final": "https://msvzahradepb.cz",
+   "titulek": "Mateřská škola V Zahradě | Mateřská škola – Příbram",
+   "delka": 585,
+   "ms": 12
+  }
+ ],
+ "https://mszichovec.cz": [
+  {
+   "varianta": "https://mszichovec.cz",
+   "stav": 200,
+   "final": "https://www.mszichovec.cz/",
+   "titulek": "Mateřská škola Zichovec",
+   "delka": 439,
+   "ms": 11
+  }
+ ],
+ "https://mszichovice.cz": [
+  {
+   "varianta": "https://mszichovice.cz",
+   "stav": 200,
+   "final": "https://www.mszichovice.cz/",
+   "titulek": "Úvod",
    "delka": 191,
+   "ms": 5
+  }
+ ],
+ "https://mzsmszdanice.cz": [
+  {
+   "varianta": "https://mzsmszdanice.cz",
+   "stav": 200,
+   "final": "https://mzsmszdanice.cz",
+   "titulek": "Masarykova ZŠ a MŠ Ždánice",
+   "delka": 1062,
+   "ms": 18
+  }
+ ],
+ "https://skolka-trinec.cz": [
+  {
+   "varianta": "https://skolka-trinec.cz",
+   "stav": 200,
+   "final": "https://skolka-trinec.cz",
+   "titulek": "MŠ Třinec Nerudova – Oficiální webové stránky mateřské školy Nerudova, Machová a SNP Třinec (Květinka)",
+   "delka": 538,
+   "ms": 14
+  }
+ ],
+ "https://skolkacakovicky.cz": [
+  {
+   "varianta": "https://skolkacakovicky.cz",
+   "stav": 200,
+   "final": "https://skolkacakovicky.cz",
+   "titulek": "Home - Mateřská škola Čakovičky",
+   "delka": 633,
+   "ms": 18
+  }
+ ],
+ "https://smoulka.cz": [
+  {
+   "varianta": "https://smoulka.cz",
+   "stav": 200,
+   "final": "https://smoulka.cz",
+   "titulek": "Šmoulka — dětská skupina Brno-Útěchov",
+   "delka": 248,
    "ms": 4
   }
  ],
- "https://ms55.plzen-edu.cz": [
+ "https://smoulka.lovable.app": [
   {
-   "varianta": "https://ms55.plzen-edu.cz",
+   "varianta": "https://smoulka.lovable.app",
    "stav": 200,
-   "final": "https://ms55.plzen-edu.cz",
-   "titulek": "Success!",
-   "delka": 10,
-   "ms": 0
-  },
-  {
-   "varianta": "https://www.ms55.plzen-edu.cz/",
-   "stav": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
-  },
-  {
-   "varianta": "http://ms55.plzen-edu.cz/",
-   "stav": 200,
-   "final": "https://ms55.plzen-edu.cz/",
-   "titulek": "Success!",
-   "delka": 10,
-   "ms": 0
-  },
-  {
-   "varianta": "http://www.ms55.plzen-edu.cz/",
-   "stav": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+   "final": "https://smoulka.lovable.app",
+   "titulek": "Šmoulka — dětská skupina Brno-Útěchov",
+   "delka": 250,
+   "ms": 4
   }
  ],
- "https://mslhota.plzen.eu": [
+ "https://www.cibulacek.cz": [
   {
-   "varianta": "https://mslhota.plzen.eu",
+   "varianta": "https://www.cibulacek.cz",
    "stav": 200,
-   "final": "https://mslhota.plzen.eu",
-   "titulek": "BMCMS",
-   "delka": 171,
+   "final": "https://www.cibulacek.cz",
+   "titulek": "Cibuláček | MŠ Dubí",
+   "delka": 216,
+   "ms": 10
+  }
+ ],
+ "https://www.obecbykev.cz": [
+  {
+   "varianta": "https://www.obecbykev.cz",
+   "stav": 200,
+   "final": "https://www.obecbykev.cz",
+   "titulek": "Obec Býkev - Oficiální stránky obce Býkev",
+   "delka": 650,
    "ms": 6
   }
  ],
- "https://www.zspalkovice.cz/": [
+ "https://www.ziraifka.cz": [
   {
-   "varianta": "https://www.zspalkovice.cz/",
+   "varianta": "https://www.ziraifka.cz",
    "stav": 200,
-   "final": "https://www.zspalkovice.cz/",
-   "titulek": "Web Obce",
-   "delka": 3,
-   "ms": 0
-  },
-  {
-   "varianta": "https://zspalkovice.cz/",
-   "stav": 200,
-   "final": "https://zspalkovice.cz/",
-   "titulek": "Web Obce",
-   "delka": 3,
-   "ms": 0
-  },
-  {
-   "varianta": "http://zspalkovice.cz/",
-   "stav": 200,
-   "final": "https://zspalkovice.cz/",
-   "titulek": "Web Obce",
-   "delka": 3,
-   "ms": 0
-  },
-  {
-   "varianta": "http://www.zspalkovice.cz/",
-   "stav": 200,
-   "final": "https://www.zspalkovice.cz/",
-   "titulek": "Web Obce",
-   "delka": 3,
-   "ms": 0
+   "final": "https://edu-kids.cz/edu-kids-ziraifka/",
+   "titulek": "Edu Kids Žiraifka – Edu Kids",
+   "delka": 944,
+   "ms": 30
   }
  ],
- "https://ctyrlistekliberec.cz": [
+ "https://zs-msvraz.cz": [
   {
-   "varianta": "https://ctyrlistekliberec.cz",
+   "varianta": "https://zs-msvraz.cz",
    "stav": 200,
-   "final": "https://ctyrlistekliberec.cz",
-   "titulek": "Home",
-   "delka": 1,
-   "ms": 0
-  },
+   "final": "https://www.zs-msvraz.cz/",
+   "titulek": "ZŠ a MŠ Vráž - Oficiální stránky ZŠ a MŠ Vráž",
+   "delka": 652,
+   "ms": 16
+  }
+ ],
+ "https://zsbrloh.cz": [
   {
-   "varianta": "https://www.ctyrlistekliberec.cz/",
+   "varianta": "https://zsbrloh.cz",
    "stav": 200,
-   "final": "https://www.ctyrlistekliberec.cz/",
-   "titulek": "Home",
-   "delka": 1,
-   "ms": 0
-  },
+   "final": "https://www.zsbrloh.cz/",
+   "titulek": "Základní škola a Mateřská škola Brloh",
+   "delka": 674,
+   "ms": 14
+  }
+ ],
+ "https://zskrizanky.cz": [
   {
-   "varianta": "http://ctyrlistekliberec.cz/",
+   "varianta": "https://zskrizanky.cz",
    "stav": 200,
-   "final": "http://ctyrlistekliberec.cz/",
-   "titulek": "Home",
-   "delka": 1,
-   "ms": 0
-  },
+   "final": "https://www.zskrizanky.cz/",
+   "titulek": "ZŠ a MŠ Moravské Křižánky",
+   "delka": 394,
+   "ms": 14
+  }
+ ],
+ "https://zsmskrenovice.cz": [
   {
-   "varianta": "http://www.ctyrlistekliberec.cz/",
+   "varianta": "https://zsmskrenovice.cz",
    "stav": 200,
-   "final": "http://www.ctyrlistekliberec.cz/",
-   "titulek": "Home",
-   "delka": 1,
-   "ms": 0
+   "final": "https://www.zsmskrenovice.cz/",
+   "titulek": "Domů | Základní škola a Mateřská škola Křenovice",
+   "delka": 885,
+   "ms": 27
+  }
+ ],
+ "https://zsmsmnetes.cz": [
+  {
+   "varianta": "https://zsmsmnetes.cz",
+   "stav": 200,
+   "final": "https://zsmsmnetes.cz",
+   "titulek": "Základní škola a mateřská škola Mnetěš  | Úvodní stránka",
+   "delka": 1085,
+   "ms": 30
+  }
+ ],
+ "https://zsmstrnova.cz": [
+  {
+   "varianta": "https://zsmstrnova.cz",
+   "stav": 200,
+   "final": "https://www.zsmstrnova.cz/",
+   "titulek": "Integrovaná základní a Mateřská škola v Trnové",
+   "delka": 275,
+   "ms": 9
+  }
+ ],
+ "https://zssopotnice.cz": [
+  {
+   "varianta": "https://zssopotnice.cz",
+   "stav": 200,
+   "final": "https://www.zssopotnice.cz/",
+   "titulek": "Úvod - Základní škola a mateřská škola Sopotnice",
+   "delka": 776,
+   "ms": 6
   }
  ]
 }
