@@ -1,0 +1,118 @@
+{
+"detska-skupina-jesle-zirafka-jundrov-ds00615": [
+{
+"alt": "",
+"barva": "#635d57",
+"dh": "7e5ddf9e36968f8f",
+"h": 621,
+"jistota": 1.0,
+"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAKABQDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAQBAgX/xAAjEAACAQIFBQEAAAAAAAAAAAABAgADEQQSEzFRBRQhM0Jy/8QAFgEBAQEAAAAAAAAAAAAAAAAAAgAD/8QAGhEAAgIDAAAAAAAAAAAAAAAAAAECERITIf/aAAwDAQACEQMRAD8Aphq7KFTLUKKQ2RiCSOLxPrK9+NUU3woRfWRuYXOsfJk1mNtzJQVWHY1LhhJhy6glyDxbaEY+3/RhDTNsj//Z",
+"ms": true,
+"nahled": "1-nahled.webp",
+"soubor": "1.webp",
+"stranka": "https://www.skolkazirafka.cz/",
+"typ": "interier",
+"url": "https://www.skolkazirafka.cz/template/img/sekce-3/slide1.jpg",
+"w": 1200
+},
+{
+"alt": "",
+"barva": "#454b40",
+"dh": "d490bc2f67d92d8f",
+"h": 1096,
+"jistota": 0.989,
+"ms": true,
+"soubor": "2.webp",
+"stranka": "https://www.skolkazirafka.cz/",
+"typ": "zahrada",
+"url": "https://www.skolkazirafka.cz/template/img/sekce-4/IMG_3009.jpg",
+"w": 1200
+},
+{
+"alt": "",
+"barva": "#91816e",
+"dh": "d8c8343a8b0a0400",
+"h": 900,
+"jistota": 1.0,
+"ms": true,
+"soubor": "3.webp",
+"stranka": "https://www.skolkazirafka.cz/",
+"typ": "interier",
+"url": "https://www.skolkazirafka.cz/template/img/sekce-4/IMG_2976.jpg",
+"w": 1200
+},
+{
+"alt": "",
+"barva": "#7a8349",
+"dh": "02140603010080c0",
+"h": 1200,
+"jistota": 0.862,
+"ms": true,
+"soubor": "4.webp",
+"stranka": "https://www.skolkazirafka.cz/o-nas/",
+"typ": "hygiena",
+"url": "https://www.skolkazirafka.cz/files/upload/zidenice/img_2987-1.jpg",
+"w": 900
+}
+],
+"materska-skola-plzen-lhota-088720": [
+{
+"alt": "Mateřská škola Plzeň – Lhota, budova, hřiště",
+"barva": "#b7b4a2",
+"dh": "b3239494899d9391",
+"h": 560,
+"jistota": 0.998,
+"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAJABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAQFA//EACEQAAEDBAEFAAAAAAAAAAAAAAIAAQMEBRESMiIjQWFx/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQIE/8QAFxEBAQEBAAAAAAAAAAAAAAAAAQADAv/aAAwDAQACEQMRAD8AbpL3JJc2ilLtkTjrpjX66qDVgQtrJt7YHU2PmtvKzurIExJdaOEtJJerDO+BdCVPkhUasPF//9k=",
+"ms": true,
+"nahled": "1-nahled.webp",
+"soubor": "1.webp",
+"stranka": "https://mslhota.plzen.eu/",
+"typ": "budova",
+"url": "https://mslhota.plzen.eu/images/mslhota-back.png",
+"w": 1200
+}
+],
+"stredni-skola-sumperk-633001": [
+{
+"alt": "",
+"barva": "#b0a5a0",
+"dh": "6b2e243133334733",
+"h": 695,
+"jistota": 0.998,
+"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2NjIpLCBxdWFsaXR5ID0gNzUK/9sAQwASDA0QDQsSEA4QFBMSFRssHRsYGBs2JykgLEA5REM/OT49R1BmV0dLYU09Pll5WmFpbXJzckVVfYZ8b4VmcHJu/9sAQwETFBQbFxs0HR00bkk+SW5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5u/8AAEQgADAAUAwEiAAIRAQMRAf/EABgAAAMBAQAAAAAAAAAAAAAAAAAEBQID/8QAIRABAQACAQMFAQAAAAAAAAAAAQIAAxEEBSESE0FRwdH/xAAWAQEBAQAAAAAAAAAAAAAAAAACAAH/xAAXEQEBAQEAAAAAAAAAAAAAAAAAEgER/9oADAMBAAIRAxEAPwCjo7z0u7TZquqqTkixHMae4vVyzGqZsPLTyH9xvVERCRJIfAZ1JEeQw1p8xOdWm19z13Q8Kr+eMMa2AJwHk+sMy1L/2Q==",
+"ms": false,
+"nahled": "1-nahled.webp",
+"soubor": "1.webp",
+"stranka": "https://www.skolasumperk.cz/areal-skoly",
+"typ": "budova",
+"url": "https://www.skolasumperk.cz/images/albums/391/04.jpg",
+"w": 1200
+},
+{
+"alt": "",
+"barva": "#a59785",
+"dh": "8c425292b27054ca",
+"h": 660,
+"jistota": 1.0,
+"ms": false,
+"soubor": "2.webp",
+"stranka": "https://www.skolasumperk.cz/areal-skoly",
+"typ": "interier",
+"url": "https://www.skolasumperk.cz/images/albums/391/10.jpg",
+"w": 1200
+},
+{
+"alt": "",
+"barva": "#a29c94",
+"dh": "3632343ee6cf1d78",
+"h": 660,
+"jistota": 0.997,
+"ms": false,
+"soubor": "3.webp",
+"stranka": "https://www.skolasumperk.cz/areal-skoly",
+"typ": "interier",
+"url": "https://www.skolasumperk.cz/images/albums/391/07.jpg",
+"w": 1200
+}
+]
+}
