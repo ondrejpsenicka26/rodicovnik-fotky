@@ -20,7 +20,7 @@ PRAVIDLA = [
     ("sauna", "sauna", r"saunov|\bsaun[aeu]\b|do sauny"),
     ("keramika", "keramika", r"keramik|keramick\w* (dilna|pec|krouz|tvoren)"),
     ("anglictina", "anglictina", r"anglictin|anglick\w* (jazyk|krouz|hrav|konverza)|krouz\w* anglic|english (club|time|krouzek|for kids|lessons|with|kids)|hrava anglictina"),
-    ("krouzky", "krouzky", r"krouzk|\bkrouzek"),
+    ("krouzky", "krouzky", r"(?<!medove )(?<!bezlepkove )(?<!klistove )(?<!sedneme si do )(?<!privitani v )(?<!komunikaci v )krouzk(?!\w* (v zs|zs\b|pro zaky|s mlekem))|\bkrouzek"),
     ("telocvicna", "telocvicna", r"telocvicn(?!\w* (narad|jednot))"),
     ("lyze", "lyzovani", r"lyzarsk\w* (vycvik|kurz|skol|skolick|skolk)|lyzovani|na lyzich|na lyze\b"),
     ("brusle", "brusleni", r"bruslen|bruslarsk|na bruslich|na brusle\b"),
