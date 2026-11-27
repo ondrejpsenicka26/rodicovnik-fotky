@@ -21,7 +21,7 @@ PRAVIDLA = [
     ("keramika", "keramika", r"keramik|keramick\w* (dilna|pec|krouz|tvoren)"),
     ("anglictina", "anglictina", r"anglictin|anglick\w* (jazyk|krouz|hrav|konverza)|krouz\w* anglic|english (club|time|krouzek|for kids|lessons|with|kids)|hrava anglictina"),
     ("krouzky", "krouzky", r"krouzk|\bkrouzek"),
-    ("telocvicna", "telocvicna", r"telocvicn"),
+    ("telocvicna", "telocvicna", r"telocvicn(?!\w* (narad|jednot))"),
     ("lyze", "lyzovani", r"lyzarsk\w* (vycvik|kurz|skol|skolick|skolk)|lyzovani|na lyzich|na lyze\b"),
     ("brusle", "brusleni", r"bruslen|bruslarsk|na bruslich|na brusle\b"),
 ]
@@ -30,7 +30,11 @@ NEGACE = re.compile(r"(\btemer\b|\bcastecn\w*|\bne\b|\bneni\b|\bnejsou\b|\bnemam
 MS = re.compile(r"\bms\b|matersk|skolk|predskol|dets\w* skupin|\bds\b")
 # úryvky, které nejsou o školce samotné (nabídky okolí, zprávy obce, pozvánky jiných)
 CIZI = re.compile(r"obecni urad|zastupitel|usneseni|svoz odpadu|pronajem|inzer|prodam|koupim|"
-                  r"ubytovan|ubytovac|archeolog|pro turisty|turistick\w* (informac|cil)|tipy na (vylet|pesi)")
+                  r"ubytovan|ubytovac|archeolog|pro turisty|turistick\w* (informac|cil)|tipy na (vylet|pesi)|"
+                  r"podobne agend|zpracovavame (take |nektere )?(osobni )?udaj|prijemci osobnich|evidenc\w* (pronajm|zajmov)|"
+                  r"nazev zpracovani|zakonnost zpracovani|udaje o zdravotni|pronajm\w* telocvic")
+# životopisy pedagogů (koníčky, studium) – neplatí pro logopedii (logopedický asistent ve sboru je údaj o školce)
+ZIVOTOPIS = re.compile(r"vystudoval|rad[a]? se venuj|venuji se|ve volnem case|zalib|zkousk\w* instruktor|studium anglictin")
 
 
 # zápor za nálezem („Bezbariérový přístup: ne“, „adaptace probíhá bez přítomnosti rodičů“,
@@ -69,6 +73,8 @@ def vyhodnot(rec, zs):
                 if NEGACE.search(pred):
                     continue
                 if PO_ZAPOR.search(b[m.start():m.end() + 40]) or re.search(r"byval\w*\s*$", pred):
+                    continue
+                if vlast != "logoped" and ZIVOTOPIS.search(b[max(0, m.start() - 150):m.end() + 60]):
                     continue
                 if vlast == "bezbarierovy" and BEZBAR_CIZI.search(b[max(0, m.start() - 40):m.end() + 40]):
                     continue
