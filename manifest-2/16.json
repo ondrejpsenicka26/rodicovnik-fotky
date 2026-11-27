@@ -131,34 +131,6 @@
 "materska-skola-morice-000114": [
 {
 "alt": "",
-"barva": "#8e7f60",
-"dh": "1319e96176329903",
-"h": 801,
-"jistota": 0.997,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAANABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEAQX/xAAkEAACAQQBAgcAAAAAAAAAAAABAgMABBEhEjFRFDJBYXGBwf/EABYBAQEBAAAAAAAAAAAAAAAAAAMBBP/EABwRAAIBBQEAAAAAAAAAAAAAAAABAgMREjFBUf/aAAwDAQACEQMRAD8AZFCbRQbZzgdFJzkdviticFzJIwjRuu/LuubaG4bb3GRoY49qsS1ZcMZifbiN0M45aET9HT+Cmk5xIzr3UaoqMaLKpdQp9G+/2is0qrvwqR//2Q==",
-"ms": false,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.morice.cz/",
-"typ": "budova",
-"url": "https://www.morice.cz/image.php?oid=13741986&nid=2039",
-"w": 1200
-},
-{
-"alt": "Mořice_11.jpg",
-"barva": "#727758",
-"dh": "25135169b9e9f91d",
-"h": 675,
-"jistota": 0.999,
-"ms": false,
-"soubor": "2.webp",
-"stranka": "https://www.morice.cz/sportoviste-a-hriste",
-"typ": "zahrada",
-"url": "https://www.morice.cz/file.php?nid=2039&oid=7704238",
-"w": 1200
-},
-{
-"alt": "",
 "barva": "#78694e",
 "dh": "0f1f1b3535171717",
 "h": 801,
@@ -168,19 +140,6 @@
 "stranka": "https://www.morice.cz/",
 "typ": "les",
 "url": "https://www.morice.cz/image.php?oid=13741984&nid=2039",
-"w": 1200
-},
-{
-"alt": "Mořice_51.jpg",
-"barva": "#7d826d",
-"dh": "b9b3d25a741404a2",
-"h": 675,
-"jistota": 0.987,
-"ms": false,
-"soubor": "4.webp",
-"stranka": "https://www.morice.cz/sportoviste-a-hriste",
-"typ": "budova",
-"url": "https://www.morice.cz/file.php?nid=2039&oid=7704239",
 "w": 1200
 }
 ],

@@ -798,23 +798,6 @@
 "w": 1200
 }
 ],
-"materska-skola-mseno-513650": [
-{
-"alt": "Vítá Vás město Mšeno",
-"barva": "#506a8d",
-"dh": "22945f0f4fab7df0",
-"h": 520,
-"jistota": 0.996,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAKABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAQFBv/EACQQAAEEAQMDBQAAAAAAAAAAAAEAAgMEERIhIwUTQUJhYoKS/8QAFgEBAQEAAAAAAAAAAAAAAAAAAwAB/8QAGhEBAAMAAwAAAAAAAAAAAAAAAQACAwQRFP/aAAwDAQACEQMRAD8Anw2a5Le43A9WnfATFmWlHCHV36nEB2CfBVmatBkcMe3wCXbUr5PBF+AleRfsYZlUEZnJOoEPw0xAe6FqmVK5aMwRH6BC30WkY1n/2Q==",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.mestomseno.cz/",
-"typ": "budova",
-"url": "https://www.mestomseno.cz/res/archive/009/013184_61_104568.jpg?seek=1741678062",
-"w": 1024
-}
-],
 "materska-skola-odolena-voda-800746": [
 {
 "alt": "",
@@ -1160,23 +1143,6 @@
 "typ": "budova",
 "url": "https://www.zsamslounovice.cz/data/headerfooter/header_images/thumbnail-1.jpeg",
 "w": 960
-}
-],
-"zakladni-skola-a-materska-skola-nedvedice-615622": [
-{
-"alt": "",
-"barva": "#7f9978",
-"dh": "6234948f868a2630",
-"h": 520,
-"jistota": 0.884,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD//gAmRmlsZSB3cml0dGVuIGJ5IEFkb2JlIFBob3Rvc2hvcKggNS4w/9sAQwASDA0QDQsSEA4QFBMSFRssHRsYGBs2JykgLEA5REM/OT49R1BmV0dLYU09Pll5WmFpbXJzckVVfYZ8b4VmcHJu/9sAQwETFBQbFxs0HR00bkk+SW5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5u/8AAEQgADgAUAwEiAAIRAQMRAf/EABgAAAMBAQAAAAAAAAAAAAAAAAAEBgIF/8QAIxAAAgICAQIHAAAAAAAAAAAAAQIDBAARIRITBQYjMVGBkf/EABYBAQEBAAAAAAAAAAAAAAAAAAMCBP/EABsRAAICAwEAAAAAAAAAAAAAAAEDAAIRITFR/9oADAMBAAIRAxEAPwB2pb9dopnLoGChnA396xiUssPVE8TN7gHgEfuTVG1M9V7M4EhDa0DrjMJ5irsCjU2Da1xJsE4Ys3OjDKlEbrKRPEBGoDqCTzwcM4da6OyO11KvwQDhlizMdmc0V5P/2Q==",
-"ms": true,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.nedvedice.cz/skola/",
-"typ": "budova",
-"url": "https://www.nedvedice.cz/wp-content/uploads/2007/06/skola.jpg",
-"w": 750
 }
 ],
 "zakladni-skola-a-materska-skola-nova-rise-608341": [

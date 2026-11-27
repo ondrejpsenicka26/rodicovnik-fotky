@@ -31,21 +31,6 @@
 ],
 "materska-skola-bordovice-624869": [
 {
-"alt": "",
-"barva": "#7a7b6e",
-"dh": "37366c6461c36965",
-"h": 576,
-"jistota": 0.999,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2NjIpLCBxdWFsaXR5ID0gNzUK/9sAQwASDA0QDQsSEA4QFBMSFRssHRsYGBs2JykgLEA5REM/OT49R1BmV0dLYU09Pll5WmFpbXJzckVVfYZ8b4VmcHJu/9sAQwETFBQbFxs0HR00bkk+SW5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5u/8AAEQgACwAUAwEiAAIRAQMRAf/EABcAAAMBAAAAAAAAAAAAAAAAAAACAwX/xAAlEAACAQMCBQUAAAAAAAAAAAABAgMABBESIQUUMUFhE1GBsdH/xAAWAQEBAQAAAAAAAAAAAAAAAAABAgP/xAAYEQADAQEAAAAAAAAAAAAAAAAAARECEv/aAAwDAQACEQMRAD8AnFfXtjbRIr5MmSquucjGdvyqc5xa4i0jYPsSsRGPnG1JxlFPC5CRuihlPsR3pbSeXkFm1n1AwXV4x081nltKDyicvOh8SG5Ld+tFbMi6iDqcbdmI+qKqDD//2Q==",
-"ms": false,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.bordovice.cz/",
-"typ": "budova",
-"url": "https://www.bordovice.cz/data/multipage/editor/editor-3-36-cs_1_big.jpg?gcm_date=1717491285",
-"w": 1024
-},
-{
 "alt": "og",
 "barva": "#778fb1",
 "dh": "4b089cc3634c6de7",
@@ -77,21 +62,6 @@
 }
 ],
 "materska-skola-otvovice-511592": [
-{
-"alt": "Pohled z boku - foto Jan K,",
-"barva": "#545945",
-"dh": "fc8a2b235e32f79e",
-"h": 571,
-"jistota": 1.0,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2NjIpLCBxdWFsaXR5ID0gNzUK/9sAQwASDA0QDQsSEA4QFBMSFRssHRsYGBs2JykgLEA5REM/OT49R1BmV0dLYU09Pll5WmFpbXJzckVVfYZ8b4VmcHJu/9sAQwETFBQbFxs0HR00bkk+SW5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5u/8AAEQgADwAUAwEiAAIRAQMRAf/EABgAAAMBAQAAAAAAAAAAAAAAAAACAwEE/8QAJBAAAQMDAgcBAAAAAAAAAAAAAQACAwQRIRJhBRMUFSMxgaH/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAQP/xAAYEQEBAAMAAAAAAAAAAAAAAAAAEQESIf/aAAwDAQACEQMRAD8A4+88RkY8OqprE2ALrYUupnmk8ss7WgYtIcH6VgdpGlrnDZK4HN3ErPY6kKiuZcCWYi/vmHP6hMNihKly/9k=",
-"ms": false,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.otvovice.cz/aktualne/zpravodaj-obce/detske-hriste/foto20201029/",
-"typ": "zahrada",
-"url": "https://www.otvovice.cz/data/editor/376cs_2.jpg?gcm_date=1603961743",
-"w": 765
-},
 {
 "alt": "Pohled shora - foto Jan K.",
 "barva": "#535547",

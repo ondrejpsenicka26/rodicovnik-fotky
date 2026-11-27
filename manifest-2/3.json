@@ -2,34 +2,6 @@
 "materska-skola-borovnice-587882": [
 {
 "alt": "",
-"barva": "#6e655f",
-"dh": "672ffec9c949394c",
-"h": 675,
-"jistota": 1.0,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAALABQDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAQBAgP/xAAhEAACAgEEAgMAAAAAAAAAAAABAgADEQQFEiExUUGhsf/EABQBAQAAAAAAAAAAAAAAAAAAAAL/xAAXEQEBAQEAAAAAAAAAAAAAAAABAAIR/9oADAMBAAIRAxEAPwDG3etTWAFoUK3jvOJazdd0dVQXIgx0BnH1EFdh4JHxDWs1XDgxXI9wulkAU3Xao2ZutV298c/sImbrG7ZiTCHkzQX/2Q==",
-"ms": false,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.borovnice.cz/obec/fotogalerie/rekonstrukce-prodejny-2022/",
-"typ": "budova",
-"url": "https://www.borovnice.cz/soubory/alba/2022/2022-07-17_00012_rekonstrukce-prodejny-2022/fotky/img_1658068603_765.jpg",
-"w": 1200
-},
-{
-"alt": "",
-"barva": "#8c8986",
-"dh": "7e7831f676666078",
-"h": 675,
-"jistota": 0.994,
-"ms": false,
-"soubor": "2.webp",
-"stranka": "https://www.borovnice.cz/obec/fotogalerie/rekonstrukce-prodejny-2022/",
-"typ": "interier",
-"url": "https://www.borovnice.cz/soubory/alba/2022/2022-07-17_00012_rekonstrukce-prodejny-2022/fotky/img_1658068403_736.jpg",
-"w": 1200
-},
-{
-"alt": "",
 "barva": "#84744a",
 "dh": "1a9a9839f2926301",
 "h": 675,
@@ -39,19 +11,6 @@
 "stranka": "https://www.borovnice.cz/obec/fotogalerie/rekonstrukce-prodejny-2022/",
 "typ": "les",
 "url": "https://www.borovnice.cz/soubory/alba/2022/2022-07-17_00012_rekonstrukce-prodejny-2022/fotky/img_1658068483_623.jpg",
-"w": 1200
-},
-{
-"alt": "",
-"barva": "#8f8673",
-"dh": "01834616c6060001",
-"h": 675,
-"jistota": 0.999,
-"ms": false,
-"soubor": "4.webp",
-"stranka": "https://www.borovnice.cz/obec/fotogalerie/rekonstrukce-prodejny-2022/",
-"typ": "budova",
-"url": "https://www.borovnice.cz/soubory/alba/2022/2022-07-17_00012_rekonstrukce-prodejny-2022/fotky/img_1658068494_543.jpg",
 "w": 1200
 }
 ],
@@ -82,23 +41,6 @@
 "stranka": "https://www.linet.com/en/about",
 "typ": "budova",
 "url": "https://www.linet.com/-/media/Global/Images/Components/InfoImageText/About-us-page/linet_new.jpg?h=1000&iar=0&mh=1034&mw=1840&w=1626&hash=39BC4A64D3F66FABB86A535F753AB063",
-"w": 1200
-}
-],
-"materska-skola-orechov-615703": [
-{
-"alt": "og",
-"barva": "#787273",
-"dh": "889cd3dbd5c46463",
-"h": 900,
-"jistota": 0.999,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAPABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAABAABA//EACQQAAICAQIFBQAAAAAAAAAAAAECAxEAEiIEBSFRgQYTMUGR/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAL/xAAYEQADAQEAAAAAAAAAAAAAAAAAAREhEv/aAAwDAQACEQMRAD8A4x80ROI6QmZXa9y6SB3vEy81lM5e5IPbShpOpW8fXnBNuAcOylTe3NjQMpAJ6HFyFJJaOk9YsCAvC/Arc9H8rLAtBExtwWPe8sVkco//2Q==",
-"ms": false,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.orechov-ronov.cz/zivot-v-obci/fotogalerie/rok-2026/nova-herni-vez-na-detskem-hristi-v-orechove-185cs.html",
-"typ": "zahrada",
-"url": "https://www.orechov-ronov.cz/evt_image.php?img=5448",
 "w": 1200
 }
 ],

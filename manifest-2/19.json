@@ -135,21 +135,6 @@
 "materska-skola-nove-sedlo-546183": [
 {
 "alt": "",
-"barva": "#717068",
-"dh": "a58626259928bb32",
-"h": 900,
-"jistota": 0.999,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2NjIpLCBxdWFsaXR5ID0gNzUK/9sAQwASDA0QDQsSEA4QFBMSFRssHRsYGBs2JykgLEA5REM/OT49R1BmV0dLYU09Pll5WmFpbXJzckVVfYZ8b4VmcHJu/9sAQwETFBQbFxs0HR00bkk+SW5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5u/8AAEQgADwAUAwEiAAIRAQMRAf/EABgAAAIDAAAAAAAAAAAAAAAAAAABAwQF/8QAJhAAAgEDAgQHAAAAAAAAAAAAAQIEAAMREhMFFCEiIzFBUWGRsf/EABYBAQEBAAAAAAAAAAAAAAAAAAABAv/EABYRAQEBAAAAAAAAAAAAAAAAAAARAf/aAAwDAQACEQMRAD8Az4VuxcS40yYbTA420Qv9mrS2OE8ppEli4Pads4Hx086dtovexjoV1BQdC5I98VE8qMbrMsRWK+oAX8rOSBhYyFkkhLd1DhlYkGigzt0AiISAMDxBRVuEf//Z",
-"ms": false,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.mestonovesedlo.cz/udalosti-ve-meste/kulturni-akce/porcelanovy-jarmark-s-exkurzemi-podzim-2026-1746_799cs.html",
-"typ": "budova",
-"url": "https://www.mestonovesedlo.cz/data/headerfooter/header_images/dji0459.jpg",
-"w": 1200
-},
-{
-"alt": "",
 "barva": "#616575",
 "dh": "e8e4321a530b0840",
 "h": 900,
@@ -159,19 +144,6 @@
 "stranka": "https://www.mestonovesedlo.cz/udalosti-ve-meste/kulturni-akce/porcelanovy-jarmark-s-exkurzemi-podzim-2026-1746_799cs.html",
 "typ": "zahrada",
 "url": "https://www.mestonovesedlo.cz/data/headerfooter/header_images/img20220810115836.jpg",
-"w": 1200
-},
-{
-"alt": "",
-"barva": "#7d7366",
-"dh": "3999b1b9b3681383",
-"h": 900,
-"jistota": 0.898,
-"ms": false,
-"soubor": "3.webp",
-"stranka": "https://www.mestonovesedlo.cz/udalosti-ve-meste/kulturni-akce/porcelanovy-jarmark-s-exkurzemi-podzim-2026-1746_799cs.html",
-"typ": "les",
-"url": "https://www.mestonovesedlo.cz/data/headerfooter/header_images/img20261025140529.jpg",
 "w": 1200
 },
 {
@@ -275,23 +247,6 @@
 "stranka": "https://www.mesto-chlumec.cz/radnice/vedeni-mesta/vybory-komise-a-zrizene-organizace/povodnova-komise-mesta-chlumec/",
 "typ": "les",
 "url": "https://www.mesto-chlumec.cz/data/headerfooter/header_images/dji0768-hdr.jpg",
-"w": 1200
-}
-],
-"materska-skola-velky-tynec-627981": [
-{
-"alt": "Dětská hřiště",
-"barva": "#8a8489",
-"dh": "19437399bd119a76",
-"h": 572,
-"jistota": 1.0,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAKABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAQFAf/EACAQAQABBAICAwAAAAAAAAAAAAECAAMRIQQFElEVIjL/xAAVAQEBAAAAAAAAAAAAAAAAAAACA//EABkRAAMBAQEAAAAAAAAAAAAAAAABAhMDQf/aAAwDAQACEQMRAD8AZh3PHX627ggpo2+qw72zG9LMGW8D44amziFtQM5d0vxwbU8g4aOtelVwktfN8eUpZLulPwUVKhCIOIhv1RQ1aA4P/9k=",
-"ms": false,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.velkytynec.cz/detska-hriste",
-"typ": "zahrada",
-"url": "https://www.velkytynec.cz/temp/menu-hero/tourism_service_category/hriste.jpg?1737145541",
 "w": 1200
 }
 ],

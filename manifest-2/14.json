@@ -136,21 +136,6 @@
 "materska-skola-velke-pavlovice-605074": [
 {
 "alt": "",
-"barva": "#977a6f",
-"dh": "f18799948727270f",
-"h": 600,
-"jistota": 1.0,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAANABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAABQADBP/EACIQAAEEAQQCAwAAAAAAAAAAAAEAAgMEEQUSISIjMUFhgf/EABcBAAMBAAAAAAAAAAAAAAAAAAABAwT/xAAaEQACAgMAAAAAAAAAAAAAAAAAAQMTITFR/9oADAMBAAIRAxEAPwDi0mzWuXWx2m9C045wOPtMVoaLGRSCFrT7JJyQiNHrCKAPLtzpB7wMj9SR6twAouVrBoUC2bvuUg4+ZgPyCecqRc9SKeTe4YJUnaFK6f/Z",
-"ms": false,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.velke-pavlovice.cz/pro-turisty/komplex-skolnich-budov",
-"typ": "budova",
-"url": "https://www.velke-pavlovice.cz/images/file/173065/skoly-04.jpg",
-"w": 900
-},
-{
-"alt": "",
 "barva": "#857a82",
 "dh": "6531714c392387ae",
 "h": 600,
@@ -174,19 +159,6 @@
 "typ": "zahrada",
 "url": "https://www.velke-pavlovice.cz/images/slideshow/025_Velke_Pavlovice_Dagmar_Sedlukov.jpg",
 "w": 1200
-},
-{
-"alt": "",
-"barva": "#565c5b",
-"dh": "2424c22e6263397d",
-"h": 600,
-"jistota": 0.998,
-"ms": false,
-"soubor": "4.webp",
-"stranka": "https://www.velke-pavlovice.cz/pro-turisty/komplex-skolnich-budov",
-"typ": "budova",
-"url": "https://www.velke-pavlovice.cz/images/file/173062/skoly-03.jpg",
-"w": 900
 }
 ],
 "stredni-skola-zaklad-skola-a-mater-skola-545551": [

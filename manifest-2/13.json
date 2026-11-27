@@ -96,64 +96,9 @@
 "typ": "budova",
 "url": "https://www.bukovno.cz/data/headerfooter/header_images/park-a-detske-hriste-ms.jpg",
 "w": 1200
-},
-{
-"alt": "",
-"barva": "#798363",
-"dh": "2d231b1b8f0d4a3e",
-"h": 675,
-"jistota": 0.973,
-"ms": false,
-"nahled": "4-nahled.webp",
-"soubor": "4.webp",
-"stranka": "https://www.bukovno.cz/projekty/realizovane-projekty/rekonstrukce-hriste-v-linech/",
-"typ": "zahrada",
-"url": "https://www.bukovno.cz/data/headerfooter/header_images/lanove-hriste.jpg",
-"w": 1200
 }
 ],
 "materska-skola-hrobcice-568594": [
-{
-"alt": "",
-"barva": "#778687",
-"dh": "86ccdad0c0a298dc",
-"h": 900,
-"jistota": 1.0,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2NjIpLCBxdWFsaXR5ID0gNzUK/9sAQwASDA0QDQsSEA4QFBMSFRssHRsYGBs2JykgLEA5REM/OT49R1BmV0dLYU09Pll5WmFpbXJzckVVfYZ8b4VmcHJu/9sAQwETFBQbFxs0HR00bkk+SW5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5u/8AAEQgADwAUAwEiAAIRAQMRAf/EABgAAAMBAQAAAAAAAAAAAAAAAAAEBQEC/8QAIxAAAgEEAQMFAAAAAAAAAAAAAQIDAAQRMSESQVEFEyJxkf/EABYBAQEBAAAAAAAAAAAAAAAAAAQCA//EABoRAAMBAAMAAAAAAAAAAAAAAAABEQIDBCH/2gAMAwEAAhEDEQA/AGbiSGC6igkYK8ms1yzlwwhzgDa7bWvG6kT+nG4vnNxd5ZycYU/Edh9CnI4bu3GSxkXGOMA/lVrsPXlhnnhSdaK1uipCo6QpxyAO9FZAH9odYy3niijiKf/Z",
-"ms": false,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.hrobcice.cz/obec/projekty-s-dotacni-podporou/rekonstrukce-budovy-cp-51-hrobcice-socialni-bydleni/",
-"typ": "budova",
-"url": "https://www.hrobcice.cz/data/headerfooter/header_images/19-2.jpg",
-"w": 1200
-},
-{
-"alt": "",
-"barva": "#878062",
-"dh": "209296ce0f9d1e93",
-"h": 900,
-"jistota": 0.894,
-"ms": false,
-"soubor": "2.webp",
-"stranka": "https://www.hrobcice.cz/obec/projekty-s-dotacni-podporou/rekonstrukce-budovy-cp-51-hrobcice-socialni-bydleni/",
-"typ": "zahrada",
-"url": "https://www.hrobcice.cz/data/headerfooter/header_images/16-2.jpg",
-"w": 1200
-},
-{
-"alt": "",
-"barva": "#8e8e97",
-"dh": "050d9d9239d94f27",
-"h": 900,
-"jistota": 0.892,
-"ms": false,
-"soubor": "3.webp",
-"stranka": "https://www.hrobcice.cz/obec/projekty-s-dotacni-podporou/rekonstrukce-budovy-cp-51-hrobcice-socialni-bydleni/",
-"typ": "les",
-"url": "https://www.hrobcice.cz/data/headerfooter/header_images/3-3.jpg",
-"w": 1200
-},
 {
 "alt": "",
 "barva": "#8b8b7e",

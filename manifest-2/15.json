@@ -108,47 +108,6 @@
 ],
 "materska-skola-horni-redice-126796": [
 {
-"alt": "Tomáš Pamánek 10",
-"barva": "#65615b",
-"dh": "ab8b0049594bc8ca",
-"h": 794,
-"jistota": 1.0,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAANABQDASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABQYA/8QAIxAAAgEEAgAHAAAAAAAAAAAAAQIDAAQREgUhExQiMWGRof/EABUBAQEAAAAAAAAAAAAAAAAAAAEC/8QAFxEBAQEBAAAAAAAAAAAAAAAAAAESAv/aAAwDAQACEQMRAD8AnbS43uVabMm7BWBY+ofNUttcw+ZjgUtsI2TQLhR2Tn8xUulsIpVYNnVgQCKXfkWNx4yRRowjaMaj2z3mptPMIzHjI55RLORIWJYZPR+q1Gm+glJklskZ27ZtyMmtRpWK/9k=",
-"ms": false,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.horniredice.cz/fotogalerie/mistni-autori/tomas-pamanek",
-"typ": "budova",
-"url": "https://www.horniredice.cz/file/5z/1/DSC_0815.JPG",
-"w": 1200
-},
-{
-"alt": "Tomáš Pamánek 44",
-"barva": "#5c6a54",
-"dh": "3d7e3e3dcd4e365c",
-"h": 794,
-"jistota": 0.987,
-"ms": false,
-"soubor": "2.webp",
-"stranka": "https://www.horniredice.cz/fotogalerie/mistni-autori/tomas-pamanek",
-"typ": "zahrada",
-"url": "https://www.horniredice.cz/file/6w/1/DSC_0864.JPG",
-"w": 1200
-},
-{
-"alt": "Tomáš Pamánek 22",
-"barva": "#859177",
-"dh": "93cfcfc8c8d09302",
-"h": 794,
-"jistota": 0.99,
-"ms": false,
-"soubor": "3.webp",
-"stranka": "https://www.horniredice.cz/fotogalerie/mistni-autori/tomas-pamanek",
-"typ": "budova",
-"url": "https://www.horniredice.cz/file/6a/1/DSC_0832.JPG",
-"w": 1200
-},
-{
 "alt": "Tomáš Pamánek 41",
 "barva": "#6f756d",
 "dh": "36266a4ad78d0d2f",
@@ -160,23 +119,6 @@
 "typ": "zahrada",
 "url": "https://www.horniredice.cz/file/6t/1/DSC_0861.JPG",
 "w": 1200
-}
-],
-"materska-skola-luze-582139": [
-{
-"alt": "",
-"barva": "#887048",
-"dh": "8f239b9a3a3c7c74",
-"h": 768,
-"jistota": 0.994,
-"lqip": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2NjIpLCBxdWFsaXR5ID0gNzUK/9sAQwASDA0QDQsSEA4QFBMSFRssHRsYGBs2JykgLEA5REM/OT49R1BmV0dLYU09Pll5WmFpbXJzckVVfYZ8b4VmcHJu/9sAQwETFBQbFxs0HR00bkk+SW5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5u/8AAEQgADwAUAwEiAAIRAQMRAf/EABgAAAIDAAAAAAAAAAAAAAAAAAAFAQID/8QAIxAAAgEEAQMFAAAAAAAAAAAAAQIDAAQRMRIGEyFCUWFxof/EABcBAAMBAAAAAAAAAAAAAAAAAAECAwT/xAAaEQACAwEBAAAAAAAAAAAAAAAAASExUQIR/9oADAMBAAIRAxEAPwBhFdxyShOyrE7IiyB+0tn6jWC8lt2sEbtMVLB9gHeqpFMsFny5HlKMHPx5pc5hZi4Uczs48nO6y8qaZZqLInvYruZpXtHyT6ZMDH1RW0dtblAWjJJ9gKKecYPFqP/Z",
-"ms": false,
-"nahled": "1-nahled.webp",
-"soubor": "1.webp",
-"stranka": "https://www.luze.cz/urad/projekty-mesta-/2024/venkovni-ucebna-na-skolni-zahrade-zs-luze/",
-"typ": "budova",
-"url": "https://www.luze.cz/data/editor/332cs_2_big.jpg?gcm_date=1722330385",
-"w": 1020
 }
 ],
 "materska-skola-opava-628759": [
