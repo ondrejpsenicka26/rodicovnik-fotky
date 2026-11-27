@@ -30,14 +30,14 @@ NEGACE = re.compile(r"(\btemer\b|\bcastecn\w*|\bne\b|\bneni\b|\bnejsou\b|\bnemam
 MS = re.compile(r"\bms\b|matersk|skolk|predskol|dets\w* skupin|\bds\b")
 # úryvky, které nejsou o školce samotné (nabídky okolí, zprávy obce, pozvánky jiných)
 CIZI = re.compile(r"obecni urad|zastupitel|usneseni|svoz odpadu|pronajem|inzer|prodam|koupim|"
-                  r"ubytovan|ubytovac|archeolog|pro turisty|turistick\w* (informac|cil)|tipy na (vylet|pesi)|cyklostez")
+                  r"ubytovan|ubytovac|archeolog|pro turisty|turistick\w* (informac|cil)|tipy na (vylet|pesi)")
 
 
 # zápor za nálezem („Bezbariérový přístup: ne“, „adaptace probíhá bez přítomnosti rodičů“,
 # „výjezdy se letos neuskuteční“, „bývalá sauna“)
-PO_ZAPOR = re.compile(r"^[^.!?]{0,30}(:\s*ne\b|\bbez pritomnost|neuskutecn|\bnebud|\bnelze)|bez pritomnost|byval")
+PO_ZAPOR = re.compile(r"^[^.!?]{0,30}(:\s*ne\b|\bbez pritomnost|neuskutecn|\bnebud|\bnelze)|bez pritomnost")
 # bezbariérové něco jiného než budova školky (byty, WC, sprcha, pergola, mapa, ubytování)
-BEZBAR_CIZI = re.compile(r"\bbyt\w*|\bwc\b|sprchov|pergol|mapa|ubytov|pokoj|nemocnic|dilnu|dilna|nejsme|\bje barierov")
+BEZBAR_CIZI = re.compile(r"\bbyt[uye]\b|\bbytech\b|\bbytov|\bwc\b|sprchov|pergol|mapa|ubytov|pokoj|nemocnic|dilnu|dilna|nejsme|\bje barierov")
 HISTORIE = re.compile(r"histori|kronik")
 ZS_URL = re.compile(r"/zakladni-skol|/zs(/|-|$)|/zs\b|/druhy-stupen|/prvni-stupen|/zaci|/pro-zaky")
 NA_AKCI = re.compile(r"bezbarierov\w* vstup na akci|vstup na akci")
